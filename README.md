@@ -4,7 +4,8 @@
 
 # BenchAtlas
 
-### What are we testing AI on, and where is that frontier moving?
+### Watch the frontier sketched by benchmarks.
+
 
 <a href="README.md"><img src="https://img.shields.io/badge/EN-9c3c20?style=for-the-badge" alt="EN"></a>
 <a href="README.zh.md"><img src="https://img.shields.io/badge/ZH-cdbb95?style=for-the-badge" alt="ZH"></a>
@@ -25,12 +26,15 @@
 </div>
 
 ## Why an atlas
+A Benchmark measure a capability of LLM. 
 
-Every benchmark is a question someone thought worth measuring. A score tells you how one model answered it. Put the questions side by side and you can see where people are looking, what has just appeared, and what has gone quiet.
+But what about thousands of them?
 
-That picture is getting hard to see. We count 9,790 evaluation repositories created on Hugging Face in 2025, and 28,005 in 2026 up to 22 December. No one can read them all, and a list sorted by downloads shows only the most popular.
+We see a field by throwing particles into it. \
+We see a distribution by Monte-Carlo sample it. \
+LLM capability is the same: One benchmark is just a point, but tens of thousands of them trace the frontier—showing where models are actually growing, and exposing our hidden and common thought of what the frontier should be. \
+Benchmarks don't just score AI; together, they map something behind it.
 
-BenchAtlas reads their metadata and a sample of their questions, then draws them as a sea chart. Similar tasks lie close together. A mountain rises as more publishers take on the same task. Play the years to watch the land grow, or zoom in until you reach a single repository and the questions behind it.
 
 <table>
 <tr>
@@ -43,7 +47,7 @@ BenchAtlas reads their metadata and a sample of their questions, then draws them
 </tr>
 </table>
 
-## Always current
+## Update Frequency
 
 **We crawl Hugging Face every day and redraw the terrain every week.** Between two redraws every place keeps its position, so you can find it again.
 
@@ -54,9 +58,9 @@ BenchAtlas reads their metadata and a sample of their questions, then draws them
 | Learn again what each task looks like, and look for new fields | | ✓ |
 | Redraw the terrain | | ✓ |
 
-## For benchmark authors: how to get indexed
+## For benchmark authors
 
-There is no form to fill in. If your benchmark is a public dataset on Hugging Face, the daily crawl can find it by itself. Three things make that reliable and help it land in the right place.
+PRs for adding a benchmark are welcome (see next section). Besides, if your benchmark is a public dataset on Hugging Face, the daily crawl can find it by itself. Three things make that reliable and help it land in the right place.
 
 **1. Add the `benchmark` tag.** This is the surest signal. Without it we rely on the repository name (`…Bench`) or a sentence in the card such as “a benchmark for…”, and may miss you. An [`eval.yaml`](https://huggingface.co/docs/hub/eval-results#registering-a-benchmark) file works too.
 
@@ -95,8 +99,6 @@ Each question gives a sheet and a wrong formula, and asks for the correct one.
 Good to know:
 
 - Changes to the card are picked up by the next daily run.
-- Questions are read once. If we could not read them, we try again after 30 days. If you changed them after we read them, [open an issue](https://github.com/OtterLLM/BenchAtlas/issues/new).
-- For safety, security, medicine and similar topics we do not index questions. The card alone decides the place.
 - Is your benchmark in the wrong place, or is its field missing from the map? [Open an issue](https://github.com/OtterLLM/BenchAtlas/issues/new) with the repository link, or send a pull request.
 
 ## Contribute
@@ -173,16 +175,6 @@ To run the crawler or host your own copy, see [pipeline and storage](docs/pipeli
 
 </details>
 
-## Citation
-
-```bibtex
-@misc{benchatlas2026,
-  title        = {BenchAtlas: A Living Map of AI Evaluation},
-  author       = {{OtterLLM}},
-  year         = {2026},
-  howpublished = {\url{https://github.com/OtterLLM/BenchAtlas}}
-}
-```
 
 ## Credits and data terms
 
