@@ -1,12 +1,13 @@
+import { whenIdle } from './idle.js'
 // The only transport boundary. Failed requests can be retried without reloading.
 // Shards carry the snapshot version, so a cached page never mixes two snapshots.
 const pending = new Map()
 let version = ''
-function fetchResource(key) {
+function fetchResource(key, priority = 'auto') {
   if (!pending.has(key))
     pending.set(
       key,
-      fetch('./api/v1/' + key + '.json' + (version ? '?v=' + version : ''), version ? {} : { cache: 'no-cache' })
+      fetch('./api/v1/' + key + '.json' + (version ? '?v=' + version : ''), version ? { priority } : { cache: 'no-cache' })
         .then((response) => {
           if (!response.ok) throw Error('HTTP ' + response.status + ' ' + key)
           return response.json()
@@ -59,12 +60,21 @@ function ingest([j, id, d, i, e, likes, dl, g, x, y, anchor, c, lang, tag, yaml,
   return r
 }
 let ready = false,
-  loading
-async function loadCatalog() {
+  loading,
+  hurry = false
+const pause = () => new Promise((go) => whenIdle(go, 200))
+/** With `ahead` the catalogue loads behind the map: low priority, unpacked in idle moments.
+    An ordinary call, even halfway through, finishes the rest without pauses. */
+async function loadCatalog(ahead) {
+  if (!ahead) hurry = true
   if (!loading)
-    loading = Promise.all(Y.map((y) => fetchResource('catalog/' + y)))
-      .then((parts) => {
-        for (const page of parts) for (const row of page) ingest(row)
+    loading = Promise.all(Y.map((y) => fetchResource('catalog/' + y, ahead ? 'low' : 'auto')))
+      .then(async (parts) => {
+        for (const page of parts)
+          for (let k = 0; k < page.length; k++) {
+            if (k % 1000 === 0 && !hurry) await pause()
+            ingest(page[k])
+          }
         const unique = new Set()
         for (const r of rows)
           if (r.key && !unique.has(r.key)) {

@@ -43,6 +43,7 @@ function pointLayer() {
     selectedRepo = null,
     filter = 'all',
     fieldKey = '',
+    planned = null,
     lastLegend = '',
     field = null
   const cell = (i, j) => i + 1024 * j
@@ -59,17 +60,32 @@ function pointLayer() {
   }
 
   /** Stars and cloud for one choice of period and filters. Panning and zooming reuse it. */
-  function prepare({ yr, mode, basis, chosen }) {
-    if (!order) {
-      order = [...rows].map((r) => ((r.fame = fame(r)), r)).sort((a, b) => b.fame - a.fame || a.j - b.j)
-      sprites = INK.map(glowSprite)
-    }
+  function prepare(view) {
+    const job = plan(view)
+    while (job && !job.next().done);
+    return field
+  }
+  /** The same in idle moments, a slice at a time. Whatever is left when the layer opens is done then. */
+  function warm(view, idle) {
+    const job = ready && plan(view)
+    while (job && idle.timeRemaining() > 3) if (job.next().done) return true
+    return !job
+  }
+  function plan({ yr, mode, basis, chosen }) {
     const task = chosen.a || chosen,
       domain = +$('#repoDomain').value,
       scope = $('#repoScope').value,
       key = [yr, mode, basis, filter, filter === 'task' ? task.id : '', domain, scope].join('/')
-    if (key === fieldKey) return field
-    fieldKey = key
+    if (key === fieldKey) return null
+    if (key !== planned?.key) planned = { key, work: sift(key, { yr, mode, basis, task, domain, scope }) }
+    return planned.work
+  }
+  function* sift(key, { yr, mode, basis, task, domain, scope }) {
+    if (!order) {
+      order = [...rows].map((r) => ((r.fame = fame(r)), r)).sort((a, b) => b.fame - a.fame || a.j - b.j)
+      sprites = INK.map(glowSprite)
+      yield
+    }
     const threshold = { official: 0, registered: 1, marked: 2, all: Infinity }[scope]
     const allowed = order.filter(
       (r) =>
@@ -83,7 +99,9 @@ function pointLayer() {
     // that room is wide enough on screen, so the field keeps one density at every zoom.
     const grid = new Map(),
       stars = new Map()
+    let done = 0
     for (const r of allowed) {
+      if (++done % 500 === 0) yield
       const i = Math.floor(r.x / 8),
         j = Math.floor(r.v / 8)
       let room = REACH
@@ -100,11 +118,13 @@ function pointLayer() {
       if (!stars.has(block)) stars.set(block, [])
       stars.get(block).push([r, room])
     }
-    paintCloud(allowed)
-    return (field = { stars, total: allowed.length })
+    yield
+    yield* paintCloud(allowed)
+    fieldKey = key
+    field = { stars, total: allowed.length }
   }
 
-  function paintCloud(allowed) {
+  function* paintCloud(allowed) {
     const w = W / GRAIN,
       h = Math.ceil(H / GRAIN),
       layers = [new Float32Array(w * h), new Float32Array(w * h)]
@@ -132,6 +152,7 @@ function pointLayer() {
       for (const radius of [1, 1, 2]) {
         blur(layer, spare, w, 1, h, w, radius)
         blur(spare, layer, h, w, w, 1, radius)
+        yield
       }
     cloud.width = w
     cloud.height = h
@@ -328,6 +349,7 @@ function pointLayer() {
   return {
     draw,
     mist,
+    warm,
     hit,
     tooltip,
     select,

@@ -29,6 +29,7 @@ import { placeFor, parchment, openWater, typeface } from './chart.js'
 import { purpose, descriptions } from './catalogue.js'
 import { L, levels, selectLayer, randFor } from './layers.js'
 import { volcanicScene } from './volcano.js'
+import { whenIdle, cancelIdle } from './idle.js'
 import { pointLayer, POINT_ZOOM, CLOUD_ZOOM } from './points.js'
 import { seaSection } from './sea.js'
 import { cosmosLayer } from './cosmos.js'
@@ -179,6 +180,19 @@ const coast = (() => {
     }
     requestIdleCallback(next, { timeout: 4000 })
   }
+  // The repository layer needs the whole catalogue, 1.7 MB. It loads once the map is up, and its
+  // stars are laid out in idle moments, so that the layer opens at once. Readers who save data
+  // or have a slow line fetch it when they reach for the layer.
+  let stocking = 0
+  function stockUp() {
+    cancelIdle(stocking)
+    const line = navigator.connection
+    if (!ready && (line?.saveData || /2g|3g/.test(line?.effectiveType))) return
+    const lay = (idle) => {
+      if (!markers.warm({ yr, mode, basis, chosen }, idle)) stocking = whenIdle(lay)
+    }
+    stocking = whenIdle(() => loadCatalog(true).then(() => (stocking = whenIdle(lay)), () => {}), 4000)
+  }
   // The badge stays on top of the panel: every number below it describes a sample.
   function badge() {
     const s = mode === 'all' ? survey.until[yr] : survey.years[yr]
@@ -228,6 +242,7 @@ const coast = (() => {
     ).join('')
     panel()
     draw()
+    stockUp()
   }
   function change(y, keep = false, run = false) {
     if (!run) stop()
@@ -1874,6 +1889,10 @@ const coast = (() => {
     }
     glideRaf = requestAnimationFrame(run)
   }
+  for (const reach of ['pointerover', 'focusin'])
+    $('#nomenclature').addEventListener(reach, (e) => {
+      if (e.target.closest('[data-grain="3"]')) loadCatalog(true).catch(() => {})
+    })
   $('#nomenclature').onclick = (e) => {
     const b = e.target.closest('[data-grain]')
     if (!b) return
