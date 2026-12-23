@@ -1,0 +1,638 @@
+/* Second voyage: Latin type, language switch, evidence switch, sample seal and the inked frame. */
+@font-face {
+  font-family: 'Atlas Display';
+  src: url('../fonts/fell.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Atlas Text';
+  src: url('../fonts/garamond.woff2') format('woff2');
+  font-weight: 400 800;
+  font-display: swap;
+}
+:root {
+  --cjk: 'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', STSong, SimSun, serif;
+  --serif: 'Atlas Text', Georgia, var(--cjk);
+  --display: 'Atlas Display', 'Atlas Text', Georgia, var(--cjk);
+  --wax: #8f2f1c;
+  --read: #1d6354;
+  --card: #b98f4c;
+}
+body,
+button,
+input,
+select,
+dialog {
+  font-family: var(--serif);
+  font-variant-numeric: lining-nums;
+}
+.brand,
+#sTop h1,
+#sYears strong,
+.oTitle,
+html[data-lang='en'] #sHeading strong,
+html[data-lang='en'] dialog h2 {
+  font-family: var(--display);
+}
+.brand {
+  font-weight: 400;
+  font-size: 1.86rem;
+  letter-spacing: 0;
+}
+html[data-lang='en'] {
+  font-size: 104%;
+}
+html[data-lang='en'] nav button {
+  letter-spacing: 0;
+}
+
+/* Language */
+#language {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  gap: 0;
+  border: 1px solid #b99a69;
+  border-radius: 3px;
+  background: #f7ebcd;
+  line-height: 1;
+}
+#language [data-lang-zh],
+#language [data-lang-en] {
+  min-width: 29px;
+  padding: 5px 6px;
+  text-align: center;
+  color: #765b36;
+  font-size: 0.86rem;
+}
+html[data-lang='zh'] #language [data-lang-zh],
+html[data-lang='en'] #language [data-lang-en] {
+  background: #69411f;
+  color: #fff2d2;
+  border-radius: 2px;
+}
+
+/* Filter beside the name levels */
+#basis {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-left: 13px;
+  border-left: 1px solid #b0854c80;
+}
+/* The seal that says: this column is a sample */
+#sampleBadge {
+  position: relative;
+  flex: none;
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  gap: 13px;
+  align-items: center;
+  padding: 15px var(--padx) 13px;
+  background:
+    repeating-linear-gradient(135deg, #8f2f1c0b 0 5px, transparent 5px 11px),
+    linear-gradient(100deg, #f2dfb5, #f9eccb);
+  border-bottom: 1px solid #c2a374;
+}
+#sampleBadge::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 -4px;
+  height: 1px;
+  background: #c2a37480;
+}
+.seal {
+  transform: rotate(-9deg);
+}
+.seal svg {
+  display: block;
+  width: 62px;
+  height: 62px;
+  overflow: visible;
+  filter: drop-shadow(0 1.5px 1px #51200f55);
+}
+.seal path {
+  fill: var(--wax);
+  stroke: #6d1f10;
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+}
+.seal circle {
+  fill: none;
+  stroke: #f8dfb1;
+  stroke-width: 1.1;
+  stroke-dasharray: 2.4 1.7;
+}
+.seal text {
+  fill: #ffeec9;
+  text-anchor: middle;
+  font: 700 14px var(--serif);
+  letter-spacing: 0.06em;
+}
+html[data-lang='en'] .seal text {
+  font-size: 8.8px;
+  letter-spacing: 0.03em;
+}
+.sampleText strong {
+  display: block;
+  color: #6d2414;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.sampleText p {
+  margin: 2px 0 7px;
+  color: #4c3920;
+  font-size: 0.9rem;
+  line-height: 1.42;
+}
+.sampleText p b {
+  font-size: 1.06em;
+}
+.sampleBar {
+  display: flex;
+  height: 9px;
+  overflow: hidden;
+  border: 1px solid #a0804f;
+  background: #f6e9ca;
+}
+.sampleBar i {
+  height: 100%;
+  background: var(--read);
+}
+.sampleBar i + i {
+  background: repeating-linear-gradient(115deg, var(--card) 0 2px, #ead09b 2px 4.5px);
+}
+.sampleBar i.off {
+  opacity: 0.28;
+}
+.sampleKey {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  align-items: center;
+  margin-top: 6px;
+  color: #614a2b;
+  font-size: 0.8rem;
+}
+.sampleKey span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.sampleKey i {
+  width: 9px;
+  height: 9px;
+  background: var(--read);
+}
+.sampleKey span:nth-child(3) i {
+  background: none;
+  outline: 1px solid #a0804f;
+  outline-offset: -1px;
+}
+.sampleKey span.off {
+  opacity: 0.45;
+}
+.sampleKey span:nth-child(2) i {
+  background: repeating-linear-gradient(115deg, var(--card) 0 2px, #ead09b 2px 4px);
+  outline: 1px solid #b9935a;
+  outline-offset: -1px;
+}
+.sampleKey button {
+  margin-left: auto;
+  color: var(--wax);
+  font-size: 0.82rem;
+  text-decoration: underline;
+  text-decoration-color: #8f2f1c70;
+  text-underline-offset: 3px;
+}
+#seek {
+  margin-top: 16px;
+}
+
+/* Grades of evidence */
+.grade {
+  display: inline-block;
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-right: 7px;
+  transform: rotate(45deg);
+  border: 1.4px solid var(--read);
+}
+.grade.g1 {
+  background: var(--read);
+}
+.grade.g2 {
+  background: linear-gradient(45deg, var(--read) 50%, transparent 50%);
+}
+.grade.g3 {
+  border-color: #a37432;
+  border-radius: 50%;
+}
+.gradeLine {
+  display: flex;
+  align-items: center;
+  margin: 0 0 8px;
+  color: #6b5334;
+  font-size: 0.84rem;
+}
+.repoLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.relatedO .grade {
+  margin-right: 9px;
+}
+.oCard.quiet {
+  background: #f6e9ca;
+  border-style: dashed;
+}
+.cardFoot button {
+  color: var(--wax);
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-decoration-color: #8f2f1c60;
+  text-underline-offset: 3px;
+}
+.cardFoot {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.oCard blockquote,
+.live blockquote {
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-left: 3px double #a9763b;
+  background: #fbf1d8;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.oCard .liveNote,
+.liveNote {
+  margin: 4px 0 8px;
+  color: #725a38;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+.cardOnly {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 3px 14px;
+  padding: 8px 0;
+}
+.cardOnly a {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.86rem;
+}
+.oTable table {
+  font-size: 0.86rem;
+}
+.oTable th {
+  white-space: normal;
+  line-height: 1.25;
+  vertical-align: bottom;
+}
+.oTable th,
+.oTable td {
+  padding: 8px 5px;
+}
+/* English domain names are longer: the bar moves under the name. */
+html[data-lang='en'] .rank {
+  position: relative;
+}
+html[data-lang='en'] .rank .name {
+  flex: 1;
+  width: auto;
+  text-align: left;
+}
+html[data-lang='en'] .rank .bar {
+  position: absolute;
+  left: 27px;
+  right: 10px;
+  bottom: 2px;
+  height: 3px;
+}
+/* These buttons already carry an English word. */
+html[data-lang='en'] #scalePicker button span {
+  display: none;
+}
+tr.sum td {
+  border-top: 3px double #b0905f;
+  font-weight: 700;
+}
+#mapStamp {
+  white-space: nowrap;
+}
+:focus-visible {
+  outline: 2px solid var(--wax);
+  outline-offset: 2px;
+}
+#plotTools,
+#nomenclature,
+#basis {
+  white-space: nowrap;
+}
+html[data-lang='en'] #plotTools {
+  gap: 13px;
+}
+:root {
+  --mono: var(--serif);
+}
+/* Real code keeps a typewriter face. */
+pre,
+code {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+#language {
+  width: auto;
+  min-width: max-content;
+}
+#language span {
+  display: inline-block !important;
+}
+/* Between phone and wide desktop the toolbar leaves the subtitle alone. */
+@media (min-width: 641px) and (max-width: 1340px) {
+  #ocean #plotTools {
+    left: auto;
+    right: var(--pad);
+    transform: none;
+  }
+}
+@media (min-width: 641px) and (max-width: 1100px) {
+  #ocean #plotTools {
+    top: 104px;
+  }
+  #ocean #repoBar {
+    top: 143px;
+  }
+}
+@media (max-width: 640px) {
+  #language [data-lang-zh],
+  #language [data-lang-en] {
+    font-size: 0.8rem;
+    padding: 4px;
+    min-width: 25px;
+  }
+  #ocean #plotTools {
+    flex-wrap: wrap;
+    width: max-content;
+    max-width: calc(100% - 26px);
+    row-gap: 3px;
+  }
+  #ocean #plotTools {
+    justify-content: center;
+    column-gap: 9px;
+  }
+  #ocean #nomenclature {
+    gap: 11px;
+  }
+  #ocean #basis {
+    padding-left: 9px;
+  }
+  html[data-lang='en'] #ocean #basis {
+    padding-left: 0;
+    border-left: 0;
+  }
+  #ocean #repoBar {
+    top: 162px;
+  }
+}
+/* .paper is also a one-line link elsewhere; as a card it stacks. */
+section.paper {
+  display: block;
+  margin: 0;
+  color: var(--text);
+}
+section.paper .between {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+section.paper button {
+  text-align: left;
+}
+/* The side view stacks three sheets: terrain and water, living pixels, names. */
+#cosmos,
+#toponyms {
+  pointer-events: none;
+}
+#water:focus-visible,
+#eruption:focus-visible {
+  outline: 2px solid #8f3017;
+  outline-offset: -9px;
+}
+/* Repository layer: the same three colours as the bar in the side panel. */
+.starKey {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 3px;
+  font-weight: 600;
+  color: #3d2c17;
+}
+.starKey i {
+  width: 9px;
+  height: 9px;
+  margin: 0 5px 0 0;
+  border-radius: 50%;
+  background: #17604f;
+  box-shadow: 0 0 5px 1px #17604f8c;
+}
+.starKey i:nth-of-type(n + 2) {
+  margin-left: 13px;
+}
+.starKey i:nth-of-type(2) {
+  background: #b07422;
+  box-shadow: 0 0 5px 1px #b0742299;
+}
+.starKey i:nth-of-type(3) {
+  background: #7c6c52a6;
+  box-shadow: none;
+}
+/* The filter reads as something you add: a plus until it is on, then a tick. */
+#screened {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px 3px 8px;
+  border: 1px dashed #8a6236;
+  border-radius: 99px;
+  color: #5d4526;
+}
+#screened:before {
+  content: '+';
+  font-size: 1.1em;
+  line-height: 1;
+  color: var(--read);
+}
+#screened:hover {
+  border-style: solid;
+  background: #fbf1d8;
+}
+#screened[aria-pressed='true'] {
+  border: 1px solid var(--read);
+  background: var(--read);
+  color: #fdf3d6;
+}
+#screened[aria-pressed='true']:before {
+  content: '✓';
+  font-size: 0.95em;
+  color: #f2c25e;
+}
+/* The toolbar is two plates, so that the magma shows between them. */
+#ocean[data-side] #sFoot,
+#ocean.repoView #sFoot {
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+.plate {
+  display: flex;
+  align-items: center;
+  gap: clamp(9px, 1.2vw, 18px);
+}
+#ocean[data-side] .plate,
+#ocean.repoView .plate {
+  pointer-events: auto;
+  padding: 4px 9px;
+  border-radius: 2px;
+  background: #f5e8c9f2;
+  box-shadow: 0 1px 4px #2a100a66;
+}
+.plate .toolset {
+  pointer-events: auto;
+  align-items: center;
+}
+#ocean #sFoot #grip button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: auto;
+  padding: 0 10px 0 8px;
+}
+#ocean #sFoot #grip button.active {
+  background: var(--read);
+  color: #fdf3d6;
+}
+#zoomRate {
+  min-width: 41px;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  border-left: 1px solid #cdb994;
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+#zoomRate + button {
+  border-left: 1px solid #cdb994;
+}
+/* The compass turns and tilts the map in both views, and shows how it lies. */
+#compass {
+  position: absolute;
+  top: 100px;
+  left: calc(var(--pad) - 12px);
+  width: 124px;
+  display: grid;
+  justify-items: center;
+  perspective: 420px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+#compass:active {
+  cursor: grabbing;
+}
+#dial {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  filter: drop-shadow(0 2px 4px #4a2a1766);
+}
+#dial svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#dial svg:first-child {
+  opacity: 0.72;
+  transition: opacity 0.2s;
+}
+#compass:hover #dial svg:first-child,
+#compass:focus-visible #dial svg:first-child {
+  opacity: 1;
+}
+#compass:hover #rose circle:first-child {
+  fill: #fffaea;
+}
+#compass small {
+  margin-top: -8px;
+  padding: 1px 9px 2px;
+  border: 1px solid #a9804e;
+  border-radius: 2px;
+  background: #f9eed3f2;
+  color: #5d3b1c;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+@media (max-width: 1340px) {
+  #ocean #sFoot #still {
+    font-size: 0;
+    gap: 0;
+  }
+}
+@media (max-width: 1100px) {
+  #compass {
+    top: 134px;
+    left: calc(var(--pad) - 2px);
+    width: 104px;
+  }
+  #dial {
+    width: 104px;
+    height: 104px;
+  }
+}
+@media (max-width: 1130px) {
+  #ocean[data-side] #grip svg,
+  #ocean[data-side] #zoomRate {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  #compass {
+    top: 128px;
+    left: 14px;
+    width: 72px;
+  }
+  #dial {
+    width: 72px;
+    height: 72px;
+  }
+  #compass small {
+    display: none;
+  }
+  html[data-lang='en'] #compass {
+    top: 154px;
+  }
+  #ocean #sFoot #grip button {
+    padding: 0 7px;
+    font-size: 0.8rem;
+  }
+  #ocean #grip svg,
+  #ocean[data-side] #seazm,
+  #ocean[data-side] #seazp,
+  #zoomRate {
+    display: none;
+  }
+}

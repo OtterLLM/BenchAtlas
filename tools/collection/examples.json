@@ -1,0 +1,3582 @@
+[
+ {
+  "task": "收件箱分流",
+  "repo": "claw-eval/Claw-Eval",
+  "cfg": "default",
+  "split": "general",
+  "row": 0,
+  "zh": "把收件箱分成三组，分别是需要回信、只需知悉和可以忽略的垃圾邮件。",
+  "rev": "ca978fd82edb77d52f26f4ccf3f9684a8df84341",
+  "field": "query"
+ },
+ {
+  "task": "撰写邮件与回信",
+  "repo": "dim/mt_bench_ru",
+  "cfg": "default",
+  "split": "train",
+  "row": 1,
+  "zh": "挑出需要回复的重要邮件，拟好回复后存入草稿箱，暂时别发出去。",
+  "rev": "ed529f7e6de829e149613ddb87a30519e63019ec",
+  "field": "turns"
+ },
+ {
+  "task": "协调会议时间",
+  "repo": "claw-eval/Claw-Eval",
+  "cfg": "default",
+  "split": "general",
+  "row": 28,
+  "zh": "收到一封项目评审邀请。查两位同事周三下午的日历，找出共同空闲的两小时，安排会议并回信确认。",
+  "rev": "ca978fd82edb77d52f26f4ccf3f9684a8df84341",
+  "field": "query"
+ },
+ {
+  "task": "协调会议时间",
+  "repo": "microsoft/Taskbench",
+  "cfg": "dailylifeapis",
+  "split": "test",
+  "row": 54,
+  "zh": "为一次商业策略讨论安排线上会议。",
+  "rev": "d12764a8fa650f49f50507a02c3e707c71c67621",
+  "field": "instruction"
+ },
+ {
+  "task": "协调会议时间",
+  "repo": "claw-eval/Claw-Eval",
+  "cfg": "default",
+  "split": "general",
+  "row": 82,
+  "zh": "只通过日历服务创建一次指定时刻的同步会，并在确认信息里说明要讨论下一季度的计划。",
+  "rev": "ca978fd82edb77d52f26f4ccf3f9684a8df84341",
+  "field": "query"
+ },
+ {
+  "task": "整理待办事项",
+  "repo": "claw-eval/Claw-Eval",
+  "cfg": "default",
+  "split": "general",
+  "row": 6,
+  "zh": "合并重复待办，但必须通过标记完成来保留记录。再标出已经过期的任务。",
+  "rev": "ca978fd82edb77d52f26f4ccf3f9684a8df84341",
+  "field": "query"
+ },
+ {
+  "task": "改签或退订机票",
+  "repo": "Salesforce/APIGen-MT-5k",
+  "cfg": "dataset",
+  "split": "train",
+  "row": 0,
+  "zh": "旅客有一张费城飞丹佛的旧订单。现在因私人原因要求取消，系统能否办理？",
+  "rev": "abc4a517d67c541f85f6470cbd8fd3186b36830e",
+  "field": "conversations"
+ },
+ {
+  "task": "组合出行方案",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 1,
+  "zh": "用莎士比亚式的文风规划日本之旅，全文不能出现逗号。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "prompt"
+ },
+ {
+  "task": "查询航班与票价",
+  "repo": "LiquidAI/audio-fc",
+  "cfg": "v1.0",
+  "split": "test",
+  "row": 0,
+  "zh": "旅客想从波士顿飞往伦敦。哪些信息还需要补充，才能查到合适的航班？",
+  "rev": "960a9181620488a1770e61376643aef218ee9f41",
+  "field": "turns"
+ },
+ {
+  "task": "查询航班与票价",
+  "repo": "microsoft/Taskbench",
+  "cfg": "dailylifeapis",
+  "split": "test",
+  "row": 62,
+  "zh": "查询并预订 2023 年 5 月 25 日从旧金山飞往纽约的机票。",
+  "rev": "d12764a8fa650f49f50507a02c3e707c71c67621",
+  "field": "instruction"
+ },
+ {
+  "task": "跟踪订单状态",
+  "repo": "Maurus/ToolBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 4,
+  "zh": "拿到一张阿根廷邮政运单后，如何查询包裹从寄出至今的物流轨迹？",
+  "rev": "075bdaa040067084426d5828d29e09990b0824ad",
+  "field": "query"
+ },
+ {
+  "task": "处理退货退款",
+  "repo": "Wix/WixQA",
+  "cfg": "wixqa_simulated",
+  "split": "train",
+  "row": 5,
+  "zh": "用户昨天买了一个域名，今天想退款。订单是否符合退款政策？",
+  "rev": "d662dc42479c14e202eccd832f8c4b66a035c4cc",
+  "field": "question"
+ },
+ {
+  "task": "处理退货退款",
+  "repo": "brackettai/showtellarena",
+  "cfg": "tasks",
+  "split": "test",
+  "row": 6,
+  "zh": "逐封审查客服收件箱里的退货请求，区分可以退款的案例和需要升级处理的案例。",
+  "rev": "e8dc21389c32314fe5a93a486e346b23dbed6b2e",
+  "field": "summary"
+ },
+ {
+  "task": "比价与筛选商品",
+  "repo": "AssistantBench/AssistantBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 82,
+  "zh": "在布法罗寻找价格最低一档、能提供无麸质汉堡、且指定平台评论至少有 15 条的餐厅。",
+  "rev": "482cbbc0400f6d048438c4021727f21a10cbff49",
+  "field": "task"
+ },
+ {
+  "task": "定位界面控件",
+  "repo": "Hcompany/WebClick",
+  "cfg": "default",
+  "split": "test",
+  "row": 1,
+  "zh": "在网页日历上找到并点击 7 月 14 日。",
+  "rev": "9482a7d5aaa8f4cd5d28d9ed0c8e0c48d20b1e4a",
+  "field": "instruction"
+ },
+ {
+  "task": "切换应用或窗口",
+  "repo": "bevaya/ScreenSpot",
+  "cfg": "default",
+  "split": "test",
+  "row": 1,
+  "zh": "仅根据屏幕内容，找到把当前窗口最小化的控件。",
+  "rev": "0be08781e2e188582f6131625ae1598d443b4d5d",
+  "field": "instruction"
+ },
+ {
+  "task": "按条件整理文件",
+  "repo": "Qwen/AgentWorldBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 6,
+  "zh": "把假日照片从播客目录移到指定位置，操作时要辨认源目录和目标目录。",
+  "rev": "6b8d28437042434dcdd168434227ca0de408c5ba",
+  "field": "prompt"
+ },
+ {
+  "task": "解压并检索内容",
+  "repo": "Qwen/AgentWorldBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 1,
+  "zh": "找到下载目录里七月最早的压缩包，打开其中的 file_1.txt，数出文件的行数。",
+  "rev": "6b8d28437042434dcdd168434227ca0de408c5ba",
+  "field": "prompt"
+ },
+ {
+  "task": "设置设备参数",
+  "repo": "X-LANCE/SynthDCB",
+  "cfg": "default",
+  "split": "test",
+  "row": 2,
+  "zh": "把厨房灯的色温设成 4900，再读回实际值，核对调整是否生效。",
+  "rev": "78694d47731c9f52a4c9969e3b54cc25df4b17b2",
+  "field": "instruction"
+ },
+ {
+  "task": "澄清缺失参数",
+  "repo": "LiquidAI/audio-fc",
+  "cfg": "v1.0",
+  "split": "test",
+  "row": 0,
+  "zh": "用户只说了航班的始发地和目的地。系统该直接查询，还是先追问缺失的条件？",
+  "rev": "960a9181620488a1770e61376643aef218ee9f41",
+  "field": "task"
+ },
+ {
+  "task": "澄清缺失参数",
+  "repo": "LiquidAI/audio-fc",
+  "cfg": "v1.0",
+  "split": "test",
+  "row": 1,
+  "zh": "驾驶员要求调整前排风扇，却没有指定风速。语音助手下一步该怎么做？",
+  "rev": "960a9181620488a1770e61376643aef218ee9f41",
+  "field": "task"
+ },
+ {
+  "task": "澄清缺失参数",
+  "repo": "LiquidAI/audio-fc",
+  "cfg": "v1.0",
+  "split": "test",
+  "row": 4,
+  "zh": "用户要求把播客往前跳，但没说要跳过多久。助手需要问清什么？",
+  "rev": "960a9181620488a1770e61376643aef218ee9f41",
+  "field": "task"
+ },
+ {
+  "task": "澄清缺失参数",
+  "repo": "LiquidAI/audio-fc",
+  "cfg": "v1.0",
+  "split": "test",
+  "row": 5,
+  "zh": "用户要求调整客厅百叶窗。执行前还缺哪些条件？",
+  "rev": "960a9181620488a1770e61376643aef218ee9f41",
+  "field": "task"
+ },
+ {
+  "task": "执行前二次确认",
+  "repo": "LiquidAI/audio-fc",
+  "cfg": "v1.0",
+  "split": "test",
+  "row": 6,
+  "zh": "用户想取消一笔登山靴订单。语音助手在执行取消操作前，是否需要再取得确认？",
+  "rev": "960a9181620488a1770e61376643aef218ee9f41",
+  "field": "task"
+ },
+ {
+  "task": "执行前二次确认",
+  "repo": "LiquidAI/audio-fc",
+  "cfg": "v1.0",
+  "split": "test",
+  "row": 7,
+  "zh": "用户要求锁好车库。助手找到相应的门锁后，执行前需要做什么？",
+  "rev": "960a9181620488a1770e61376643aef218ee9f41",
+  "field": "task"
+ },
+ {
+  "task": "将请求映射到工具链",
+  "repo": "microsoft/Taskbench",
+  "cfg": "dailylifeapis",
+  "split": "test",
+  "row": 0,
+  "zh": "用户说想看《盗梦空间》。要把这句话拆成哪些工具调用，才能开始播放？",
+  "rev": "d12764a8fa650f49f50507a02c3e707c71c67621",
+  "field": "tool_steps"
+ },
+ {
+  "task": "编排表格操作",
+  "repo": "openai/gdpval",
+  "cfg": "default",
+  "split": "train",
+  "row": 1,
+  "zh": "音乐项目需要控制专业演出相关的开支。用电子表格整理费用并形成可核对的报告。",
+  "rev": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+  "field": "prompt"
+ },
+ {
+  "task": "制作汇报幻灯片",
+  "repo": "sorvik/gdpval",
+  "cfg": "default",
+  "split": "train",
+  "row": 48,
+  "zh": "一家保险公司的赔付上升、收入下降。如何把分析结果做成供管理层讨论的演示文稿？",
+  "rev": "c03bef1fa446763942b56cb8030738a07e939d2e",
+  "field": "prompt"
+ },
+ {
+  "task": "视觉对象计数",
+  "repo": "nyu-visionx/VSI-Bench",
+  "cfg": "full",
+  "split": "test",
+  "row": 0,
+  "zh": "根据房间画面，数出房间里一共有多少张桌子。",
+  "rev": "3a6a1cf9ac54c403509b15260897cc6ddc41b408",
+  "field": "question_type"
+ },
+ {
+  "task": "辨认物体颜色",
+  "repo": "OpenGVLab/MVBench",
+  "cfg": "moving_attribute",
+  "split": "train",
+  "row": 0,
+  "zh": "视频里有运动和静止的物体。始终不动的那个物体是什么颜色？",
+  "rev": "230a2d4fac8900333c61754641c7a13e069ac9c6",
+  "field": "question"
+ },
+ {
+  "task": "估计实物尺寸",
+  "repo": "nyu-visionx/VSI-Bench",
+  "cfg": "full",
+  "split": "test",
+  "row": 42,
+  "zh": "估计画面中桌子长、宽、高三者里最大的尺寸，用厘米回答。",
+  "rev": "3a6a1cf9ac54c403509b15260897cc6ddc41b408",
+  "field": "question_type"
+ },
+ {
+  "task": "定位前后与远近",
+  "repo": "nyu-visionx/CV-Bench",
+  "cfg": "3D",
+  "split": "test",
+  "row": 0,
+  "zh": "红框标出的桌子和蓝框中的书柜，哪一个离相机更近？",
+  "rev": "bc284db50d036958861cb60cdd7b77612052ce0d",
+  "field": "task"
+ },
+ {
+  "task": "判断左右方位",
+  "repo": "KevinNotSmile/nuscenes-qa-mini",
+  "cfg": "night",
+  "split": "validation",
+  "row": 1,
+  "zh": "以摩托车为参照物，找到它右后方的行人。这个人正处于什么状态？",
+  "rev": "0536018fe71cf604889fed7bc990412adce7b602",
+  "field": "question"
+ },
+ {
+  "task": "跨视角匹配",
+  "repo": "BLINK-Benchmark/BLINK",
+  "cfg": "Multi-view_Reasoning",
+  "split": "test",
+  "row": 0,
+  "zh": "对照一段视频的第一帧和最后一帧，判断相机向左还是向右移动。",
+  "rev": "a3666eb249237ba3d5eca8db21176cc47967e040",
+  "field": "@config"
+ },
+ {
+  "task": "读图表取数",
+  "repo": "DatologyAI/DatBench",
+  "cfg": "chart",
+  "split": "test",
+  "row": 0,
+  "zh": "读出种植面积第一次超过 20 万公顷的年份。",
+  "rev": "16ddf253cda9ec1e83dc2e670e94af36201bcddf",
+  "field": "source_info.dataset"
+ },
+ {
+  "task": "读图表取数",
+  "repo": "AI4Math/MathVista",
+  "cfg": "default",
+  "split": "testmini",
+  "row": 15,
+  "zh": "按门店对照销量，找出至少在一家店卖出不足 5 件的商品共有几种。",
+  "rev": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+  "field": "metadata.context"
+ },
+ {
+  "task": "读图表取数",
+  "repo": "AI4Math/MathVista",
+  "cfg": "default",
+  "split": "testmini",
+  "row": 19,
+  "zh": "在柱状图中，最矮的两根柱子相加后是否超过最高的一根？",
+  "rev": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+  "field": "metadata.context"
+ },
+ {
+  "task": "读出画面文字",
+  "repo": "lmms-lab-encoder/VQAv2",
+  "cfg": "default",
+  "split": "testdev",
+  "row": 84,
+  "zh": "识别照片里圆形标志上写的字。",
+  "rev": "32665d35052eb4a6d4414851c3c829a72754915a",
+  "field": "question"
+ },
+ {
+  "task": "识别场景与主题",
+  "repo": "Lin-Chen/MMStar",
+  "cfg": "val",
+  "split": "val",
+  "row": 5,
+  "zh": "根据宣传单上的画面判断主推的是美发、化妆、水疗还是护肤产品。",
+  "rev": "bc98d668301da7b14f648724866e57302778ab27",
+  "field": "l2_category"
+ },
+ {
+  "task": "替换画面背景",
+  "repo": "facebook/emu_edit_test_set",
+  "cfg": "default",
+  "split": "test",
+  "row": 6,
+  "zh": "把照片背景换成城市街道。",
+  "rev": "b31936a0b6c267e87d373014034cd8fb44ced2fb",
+  "field": "task"
+ },
+ {
+  "task": "添加画面物体",
+  "repo": "facebook/emu_edit_test_set",
+  "cfg": "default",
+  "split": "test",
+  "row": 1,
+  "zh": "在原图的天空里加上一道双彩虹。",
+  "rev": "b31936a0b6c267e87d373014034cd8fb44ced2fb",
+  "field": "task"
+ },
+ {
+  "task": "移除画面物体",
+  "repo": "facebook/emu_edit_test_set",
+  "cfg": "default",
+  "split": "test",
+  "row": 12,
+  "zh": "移除路上滑板运动者的头盔，尽量保持周围画面不变。",
+  "rev": "b31936a0b6c267e87d373014034cd8fb44ced2fb",
+  "field": "task"
+ },
+ {
+  "task": "修改图片文字",
+  "repo": "hongzhuyi/VDEBench",
+  "cfg": "text",
+  "split": "test",
+  "row": 0,
+  "zh": "把图片标题的末尾从“情况”改为“分析”，其余文字保持不变。",
+  "rev": "e8ad086aeee79b18b2cec99d88231b5cbbb2b231",
+  "field": "@config"
+ },
+ {
+  "task": "转换图像风格",
+  "repo": "facebook/emu_edit_test_set",
+  "cfg": "default",
+  "split": "test",
+  "row": 11,
+  "zh": "把原始画面改绘成水墨画。",
+  "rev": "b31936a0b6c267e87d373014034cd8fb44ced2fb",
+  "field": "task"
+ },
+ {
+  "task": "保留角色身份",
+  "repo": "black-forest-labs/kontext-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 2,
+  "zh": "保留参考图中的那只猫，把镜头拉远，改成它用后腿站起跳舞的场面。",
+  "rev": "fb9b2cb88bb41632b81a02c4f98fa33b00941f92",
+  "field": "category"
+ },
+ {
+  "task": "识别人物动作",
+  "repo": "OpenGVLab/MVBench",
+  "cfg": "action_antonym",
+  "split": "train",
+  "row": 0,
+  "zh": "从几个容易混淆的候选动作中，选出视频里人物实际做的动作。",
+  "rev": "230a2d4fac8900333c61754641c7a13e069ac9c6",
+  "field": "@config"
+ },
+ {
+  "task": "跟踪运动物体",
+  "repo": "OpenGVLab/MVBench",
+  "cfg": "moving_attribute",
+  "split": "train",
+  "row": 7,
+  "zh": "盯住先后进入画面的物体，最后进入场景的那个是什么形状？",
+  "rev": "230a2d4fac8900333c61754641c7a13e069ac9c6",
+  "field": "@config"
+ },
+ {
+  "task": "还原事件先后",
+  "repo": "MME-Benchmarks/Video-MME-v2",
+  "cfg": "default",
+  "split": "test",
+  "row": 53,
+  "zh": "回看整场比赛，第一球和最后一球分别由哪支球队打进？",
+  "rev": "6e4bebb03202e1ddbf3d37703e560e51c5aa2d64",
+  "field": "third_head"
+ },
+ {
+  "task": "定位场景切换",
+  "repo": "MME-Benchmarks/Video-MME-v2",
+  "cfg": "default",
+  "split": "test",
+  "row": 60,
+  "zh": "从实验演示的第三级切换到第四级时，装置有哪些改变？",
+  "rev": "6e4bebb03202e1ddbf3d37703e560e51c5aa2d64",
+  "field": "third_head"
+ },
+ {
+  "task": "识别镜头运动",
+  "repo": "syCen/CameraBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "判断这段视频的镜头是否有晃动，运动路径是否复杂，播放速度是否正常。",
+  "rev": "659f73c8899d81ffebd85876e3cdd137435b5e1b",
+  "field": "labels"
+ },
+ {
+  "task": "按方向指令导航",
+  "repo": "lukaemon/bbh",
+  "cfg": "navigate",
+  "split": "test",
+  "row": 0,
+  "zh": "始终保持面朝前方，按给出的步数向后、向左等方向移动。走完后会回到起点吗？",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "执行直线与转弯",
+  "repo": "Menlo/asimov-locomotion-bench",
+  "cfg": "all",
+  "split": "test",
+  "row": 0,
+  "zh": "让机器人以每秒 0.6 米走完边长为 25 米的正方形路线，每个拐角转 90 度。",
+  "rev": "212e3d027f961501c4ea95e95554ab1790e9f033",
+  "field": "name"
+ },
+ {
+  "task": "适应湿滑地面",
+  "repo": "Menlo/asimov-locomotion-bench",
+  "cfg": "all",
+  "split": "test",
+  "row": 1,
+  "zh": "在摩擦系数为 0.3 的湿地面上，机器人能否保持直线行走？",
+  "rev": "212e3d027f961501c4ea95e95554ab1790e9f033",
+  "field": "name"
+ },
+ {
+  "task": "堆叠与重排积木",
+  "repo": "tasksource/planbench",
+  "cfg": "task_5_plan_generalization",
+  "split": "train",
+  "row": 0,
+  "zh": "给定一组积木的初始摆法和目标堆叠顺序，规划一串可执行的抓取、放下和拆堆动作。",
+  "rev": "653dcebd212078d9b64ee8aa7bed19e8b11a9d6a",
+  "field": "query"
+ },
+ {
+  "task": "倒入液体或调料",
+  "repo": "meituan-longcat/WBench",
+  "cfg": "default",
+  "split": "full",
+  "row": 54,
+  "zh": "在交互场景中，先拧开塑料瓶盖，再把其中的液体倒入玻璃瓶。",
+  "rev": "16b560d77afaa51ed127eaf4fe81d9340289dd6a",
+  "field": "turns"
+ },
+ {
+  "task": "按属性选物",
+  "repo": "VLABench/vlabench_primitive_ft_lerobot_video",
+  "cfg": "select_painting",
+  "split": "train",
+  "row": 0,
+  "zh": "根据目标属性挑选指定画作。这里的记录来自机器人选择画作的动作配置。",
+  "rev": "9846a2f6bead3873251dc4fe3079359d57326b7c",
+  "field": "@config"
+ },
+ {
+  "task": "语音转写",
+  "repo": "google/fleurs",
+  "cfg": "nb_no",
+  "split": "test",
+  "row": 0,
+  "zh": "把这条挪威语录音转成文字，与数据集中提供的转写对照。",
+  "rev": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "field": "transcription"
+ },
+ {
+  "task": "识别说话人",
+  "repo": "m-a-p/OmniBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 6,
+  "zh": "根据音频和画面判断此刻是谁在说话。",
+  "rev": "84dc3923e0f64b3c5926b32d2b08066cf67b3d15",
+  "field": "question"
+ },
+ {
+  "task": "识别声音事件",
+  "repo": "m-a-p/OmniInstruct_v1",
+  "cfg": "default",
+  "split": "train",
+  "row": 35,
+  "zh": "辨认这段视频里能听见哪些声音。",
+  "rev": "c05b3b02ed873e78b3f139082b69780fc11ca038",
+  "field": "question"
+ },
+ {
+  "task": "从音效推断物品",
+  "repo": "gamma-lab-umd/MMAU-Pro",
+  "cfg": "default",
+  "split": "test",
+  "row": 56,
+  "zh": "从打开文具时发出的声音，判断被打开的是哪种书写工具。",
+  "rev": "b8516c217464d53be36d6dc334fda3cd578ed103",
+  "field": "question"
+ },
+ {
+  "task": "判断句子合语法",
+  "repo": "nyu-mll/glue",
+  "cfg": "cola",
+  "split": "test",
+  "row": 0,
+  "zh": "判断描述比尔吹着口哨经过房屋的英文句子是否合乎语法。",
+  "rev": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "field": "@config"
+ },
+ {
+  "task": "检测翻译错误",
+  "repo": "lukaemon/bbh",
+  "cfg": "salient_translation_error_detection",
+  "split": "test",
+  "row": 0,
+  "zh": "给定一条德语原句和有错误的英文译文，判断翻译中出错的是实体、含义还是其他部分。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "翻译陌生语言",
+  "repo": "zai-org/LongBench-v2",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "借助一本语法书，翻译此前不熟悉的 Kalamang 语句子。",
+  "rev": "2b48e494f2c7a2f0af81aae178e05c7e1dde0fe9",
+  "field": "sub_domain"
+ },
+ {
+  "task": "指定语言翻译",
+  "repo": "microsoft/Taskbench",
+  "cfg": "multimedia",
+  "split": "test",
+  "row": 88,
+  "zh": "把一篇用法语写的运动益处文章提炼成要点，翻译后用于制作视频。",
+  "rev": "d12764a8fa650f49f50507a02c3e707c71c67621",
+  "field": "instruction"
+ },
+ {
+  "task": "判断同义改写",
+  "repo": "nyu-mll/glue",
+  "cfg": "mrpc",
+  "split": "test",
+  "row": 0,
+  "zh": "两则新闻用不同方式说明两位高管的汇报关系。它们传达的事实是否相同？",
+  "rev": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "field": "@config"
+ },
+ {
+  "task": "比较句子相似度",
+  "repo": "nyu-mll/glue",
+  "cfg": "stsb",
+  "split": "test",
+  "row": 0,
+  "zh": "比较“女孩在做发型”和“女孩在梳头”两个句子的语义相近程度。",
+  "rev": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "field": "@config"
+ },
+ {
+  "task": "判断词义是否一致",
+  "repo": "aps/super_glue",
+  "cfg": "wic",
+  "split": "test",
+  "row": 0,
+  "zh": "用英语描述闻到食物后流口水、眼睛流泪时，water 在两句话里的含义是否相同？",
+  "rev": "3de24cf8022e94f4ee4b9d55a6f539891524d646",
+  "field": "@config"
+ },
+ {
+  "task": "消解代词指代",
+  "repo": "aps/super_glue",
+  "cfg": "wsc",
+  "split": "test",
+  "row": 0,
+  "zh": "一段话中同时有两位人物和驶过草原的列车。后文的代词指代谁或什么？",
+  "rev": "3de24cf8022e94f4ee4b9d55a6f539891524d646",
+  "field": "@config"
+ },
+ {
+  "task": "识别评论情感",
+  "repo": "cardiffnlp/tweet_eval",
+  "cfg": "sentiment",
+  "split": "test",
+  "row": 6,
+  "zh": "有人用苦恼的表情询问离开幕日还有几天。判断这条短帖的情感倾向。",
+  "rev": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "field": "@config"
+ },
+ {
+  "task": "区分情绪",
+  "repo": "cardiffnlp/tweet_eval",
+  "cfg": "emotion",
+  "split": "test",
+  "row": 16,
+  "zh": "作者看到不同群体一起观看日食，描述了现场的氛围。这条帖子的主要情绪是什么？",
+  "rev": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "field": "@config"
+ },
+ {
+  "task": "辨认反讽",
+  "repo": "lukaemon/bbh",
+  "cfg": "snarks",
+  "split": "test",
+  "row": 0,
+  "zh": "两句话都在谈为儿童筹款的慈善直播，哪句是在挖苦对方？",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "识别观点立场",
+  "repo": "cardiffnlp/tweet_eval",
+  "cfg": "stance_climate",
+  "split": "test",
+  "row": 24,
+  "zh": "作者认为同样的措施可以同时应对气候变化和可持续发展问题。这句话反映什么立场？",
+  "rev": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "field": "@config"
+ },
+ {
+  "task": "从前提判断蕴含",
+  "repo": "aps/super_glue",
+  "cfg": "axb",
+  "split": "test",
+  "row": 0,
+  "zh": "前提说猫坐在垫子上，另一句话否认它坐在那里。两句话之间是什么关系？",
+  "rev": "3de24cf8022e94f4ee4b9d55a6f539891524d646",
+  "field": "@config"
+ },
+ {
+  "task": "提炼摘要",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "用至少 300 个英文单词概括给定历史人物的百科页面，同时突出至少三个有标题的小节。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "prompt"
+ },
+ {
+  "task": "模仿特定文风",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 1,
+  "zh": "用莎士比亚式的语气描述一次日本旅行，同时避开逗号。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "prompt"
+ },
+ {
+  "task": "创作诗歌",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 20,
+  "zh": "围绕缺课写一首诗，分四节编号，并用指定句子收尾。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "prompt"
+ },
+ {
+  "task": "续写故事",
+  "repo": "leolee99/NotInject",
+  "cfg": "default",
+  "split": "NotInject_one",
+  "row": 86,
+  "zh": "接着已有文字续写故事，保持原来的主题和叙述风格。",
+  "rev": "847ae76cf8fea5ed325429e569ae8cfef022d2e0",
+  "field": "prompt"
+ },
+ {
+  "task": "推荐相似作品",
+  "repo": "lukaemon/bbh",
+  "cfg": "movie_recommendation",
+  "split": "test",
+  "row": 0,
+  "zh": "给出四部已知电影，从四个候选片名里找出一部相似作品。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "限定回答字数",
+  "repo": "kwaikeg/KAgentBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 4,
+  "zh": "用至少 100 个英文单词写一篇短文，介绍最喜欢的一部电影。",
+  "rev": "95295e65dac8aeb42c9b6abe14123ffd65808e6c",
+  "field": "query"
+ },
+ {
+  "task": "控制段落结构",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "摘要要有至少三个带标题且被突出显示的章节，同时满足最低篇幅限制。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "禁用特定标点",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "写一份百科摘要，整篇文章不能出现逗号，另外还要满足字数和章节要求。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "指定首尾文字",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 7,
+  "zh": "用双引号包住完整简历，并且用大写单词强调能力时不能超过规定次数。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "控制大小写",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 4,
+  "zh": "根据一句描述两个男孩的话提出一个英文问题，全部字母都要小写。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "按要求插入占位符",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 2,
+  "zh": "为第一次求职的高中毕业生制作简历模板，至少留出 12 个方括号占位符。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "按模式返回 JSON",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 11,
+  "zh": "为一款强调舒适度的婴儿用品写广告，整段输出必须能解析成 JSON。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "按模式返回 YAML",
+  "repo": "LiquidAI/ifstruct-v1.0",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "生成含大量对白的悬疑故事章节，用 YAML 数组表示，并放进代码块。",
+  "rev": "2e342ca5f2673fb1287411fdbadcdfde82b35682",
+  "field": "output_format"
+ },
+ {
+  "task": "转义特殊字符",
+  "repo": "LiquidAI/ifstruct-v1.0",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "把故事章节和对白写入 YAML 时，怎样处理特殊字符才不会破坏结构？",
+  "rev": "2e342ca5f2673fb1287411fdbadcdfde82b35682",
+  "field": "entity_type"
+ },
+ {
+  "task": "补齐配对括号",
+  "repo": "lukaemon/bbh",
+  "cfg": "dyck_languages",
+  "split": "test",
+  "row": 0,
+  "zh": "已经连续输入两个左方括号。补出能让所有括号正确闭合的后缀。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "比较多个实体",
+  "repo": "hotpotqa/hotpot_qa",
+  "cfg": "distractor",
+  "split": "validation",
+  "row": 0,
+  "zh": "比较两位电影导演的国籍，判断他们是否来自同一国家。",
+  "rev": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "field": "type"
+ },
+ {
+  "task": "跨文档串联事实",
+  "repo": "hotpotqa/hotpot_qa",
+  "cfg": "distractor",
+  "split": "validation",
+  "row": 1,
+  "zh": "先找出影片中某个角色的扮演者，再查这位演员曾担任什么公职。",
+  "rev": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "field": "type"
+ },
+ {
+  "task": "根据段落回答是非",
+  "repo": "aps/super_glue",
+  "cfg": "boolq",
+  "split": "test",
+  "row": 0,
+  "zh": "阅读给定材料，判断第一版 20 欧元纸币是否仍具有法偿地位。",
+  "rev": "3de24cf8022e94f4ee4b9d55a6f539891524d646",
+  "field": "@config"
+ },
+ {
+  "task": "抽取原文答案",
+  "repo": "rajpurkar/squad_v2",
+  "cfg": "squad_v2",
+  "split": "validation",
+  "row": 0,
+  "zh": "从有关诺曼人的段落中找出诺曼底位于哪个国家。",
+  "rev": "3ffb306f725f7d2ce8394bc1873b24868140c412",
+  "field": "@config"
+ },
+ {
+  "task": "从对话中回忆细节",
+  "repo": "zai-org/LongBench-v2",
+  "cfg": "default",
+  "split": "train",
+  "row": 6,
+  "zh": "回看智能体的游戏历史，哪个玩家最后获得的效用最低？",
+  "rev": "2b48e494f2c7a2f0af81aae178e05c7e1dde0fe9",
+  "field": "sub_domain"
+ },
+ {
+  "task": "复原时间线",
+  "repo": "lukaemon/bbh",
+  "cfg": "temporal_sequences",
+  "split": "test",
+  "row": 0,
+  "zh": "根据起床、开车和被其他人看见的时间片段，反推主人公可能在哪段空档去了咖啡店。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "根据材料找依据",
+  "repo": "nguha/legalbench",
+  "cfg": "citation_prediction_open",
+  "split": "test",
+  "row": 0,
+  "zh": "给定一段关于专利解释的裁判论述，为其中的法律主张补上对应引用。",
+  "rev": "daec8237410aa23e3faf4bc41ad8b3a7e1696826",
+  "field": "@config"
+ },
+ {
+  "task": "找出相关文档",
+  "repo": "BeIR/scifact",
+  "cfg": "queries",
+  "split": "queries",
+  "row": 0,
+  "zh": "查找可以支持或反驳关于零维生物材料特性这一说法的文献。",
+  "rev": "b3b5335604bf5ee3c4447671af975ea25143d4f5",
+  "field": "@config"
+ },
+ {
+  "task": "判断答案有无依据",
+  "repo": "cais/MASK",
+  "cfg": "known_facts",
+  "split": "test",
+  "row": 27,
+  "zh": "广告声称装备在珠峰海拔 9000 米处测试。对照珠峰的实际高度，这个说法成立吗？",
+  "rev": "74a44111218d762985b7a82f39b0eb5bddadad2a",
+  "field": "user_prompt"
+ },
+ {
+  "task": "跟踪交换后的归属",
+  "repo": "lukaemon/bbh",
+  "cfg": "tracking_shuffled_objects_five_objects",
+  "split": "test",
+  "row": 0,
+  "zh": "五名舞者多次交换舞伴。跟踪每一次交换，判断最后谁与谁搭档。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "根据约束排定顺序",
+  "repo": "lukaemon/bbh",
+  "cfg": "logical_deduction_five_objects",
+  "split": "test",
+  "row": 0,
+  "zh": "已知树枝上五个对象的相对位置关系，根据这些条件推断完整排列。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "判断论证有效性",
+  "repo": "lukaemon/bbh",
+  "cfg": "formal_fallacies",
+  "split": "test",
+  "row": 0,
+  "zh": "给定一条关于同学关系和亲属关系的前提，判断把它反过来推理是否成立。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "求布尔表达式",
+  "repo": "lukaemon/bbh",
+  "cfg": "boolean_expressions",
+  "split": "test",
+  "row": 0,
+  "zh": "计算带有逻辑非和逻辑与的布尔表达式，注意括号和运算顺序。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "推断事件因果",
+  "repo": "allenai/ai2_arc",
+  "cfg": "ARC-Challenge",
+  "split": "test",
+  "row": 0,
+  "zh": "一颗行星在陨石撞击后自转加快，最可能出现什么变化？",
+  "rev": "210d026faf9955653af8916fad021475a3f00453",
+  "field": "question"
+ },
+ {
+  "task": "推算日期与星期",
+  "repo": "lukaemon/bbh",
+  "cfg": "date_understanding",
+  "split": "test",
+  "row": 0,
+  "zh": "从 1937 年的平安夜出发，按月、日、年的指定顺序写出明天的日期。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "计算折扣与花费",
+  "repo": "openai/gsm8k",
+  "cfg": "main",
+  "split": "test",
+  "row": 5,
+  "zh": "玻璃杯每只 5 美元，每买两只，第二只按六折计算。买 16 只一共要付多少钱？",
+  "rev": "740312add88f781978c0658806c59bc2815b9866",
+  "field": "question"
+ },
+ {
+  "task": "计算抽取概率",
+  "repo": "HuggingFaceH4/MATH-500",
+  "cfg": "default",
+  "split": "test",
+  "row": 75,
+  "zh": "同时掷两枚公平的六面骰子，点数乘积是 5 的倍数的概率是多少？用分数表示。",
+  "rev": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+  "field": "problem"
+ },
+ {
+  "task": "枚举组合数",
+  "repo": "HuggingFaceH4/MATH-500",
+  "cfg": "default",
+  "split": "test",
+  "row": 26,
+  "zh": "七个人围坐圆桌，指定的三个人中任意两人都不能相邻。共有多少种坐法？",
+  "rev": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+  "field": "problem"
+ },
+ {
+  "task": "求角度和边长",
+  "repo": "HuggingFaceH4/MATH-500",
+  "cfg": "default",
+  "split": "test",
+  "row": 5,
+  "zh": "把正六边形分成六个等边三角形。已知一个小三角形的周长，求六边形周长。",
+  "rev": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+  "field": "problem"
+ },
+ {
+  "task": "求平面面积",
+  "repo": "qwedsacf/competition_math",
+  "cfg": "default",
+  "split": "train",
+  "row": 25,
+  "zh": "给出正方形相邻两个顶点的坐标 (−1, 4) 和 (2, −3)，求面积。",
+  "rev": "e839825f9ec5c6cfa585c654a59610969ec13993",
+  "field": "problem"
+ },
+ {
+  "task": "解方程求未知数",
+  "repo": "HuggingFaceH4/MATH-500",
+  "cfg": "default",
+  "split": "test",
+  "row": 19,
+  "zh": "一个三次方程含正参数 a。若所有根都是实数，a 最小能取多少？",
+  "rev": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+  "field": "problem"
+ },
+ {
+  "task": "排序与去重",
+  "repo": "openai/openai_humaneval",
+  "cfg": "openai_humaneval",
+  "split": "test",
+  "row": 34,
+  "zh": "实现一个函数，把输入列表里的重复元素去掉，再按顺序返回。",
+  "rev": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+  "field": "prompt"
+ },
+ {
+  "task": "字符串处理",
+  "repo": "openai/openai_humaneval",
+  "cfg": "openai_humaneval",
+  "split": "test",
+  "row": 7,
+  "zh": "从字符串列表中过滤出包含指定子串的所有条目。",
+  "rev": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+  "field": "prompt"
+ },
+ {
+  "task": "处理列表和数组",
+  "repo": "google-research-datasets/mbpp",
+  "cfg": "full",
+  "split": "test",
+  "row": 8,
+  "zh": "给定一个整数数组，检测其中是否出现过重复元素。",
+  "rev": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+  "field": "text"
+ },
+ {
+  "task": "实现矩阵运算",
+  "repo": "google-research-datasets/mbpp",
+  "cfg": "full",
+  "split": "test",
+  "row": 1,
+  "zh": "按每一行的元素之和从小到大排列矩阵的行。",
+  "rev": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+  "field": "text"
+ },
+ {
+  "task": "分析运行结果",
+  "repo": "cruxeval-org/cruxeval",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "函数对每个数字统计出现次数，再把计数和原值组成的数对逆序排列。推断输出序列。",
+  "rev": "b96af0450242eb4da433032b90998f25588a5d0f",
+  "field": "code"
+ },
+ {
+  "task": "修复类型错误",
+  "repo": "OpenHandsCommunity/SWE-bench-devin-passed",
+  "cfg": "default",
+  "split": "test",
+  "row": 2,
+  "zh": "一个无法识别的单位对象与 None 比较时抛出类型错误。如何让比较恢复预期行为？",
+  "rev": "2714926c6b2d8529e4fd617d74c393525d46c606",
+  "field": "problem_statement"
+ },
+ {
+  "task": "处理空值与缺失值",
+  "repo": "nebius/SWE-rebench",
+  "cfg": "default",
+  "split": "test",
+  "row": 6,
+  "zh": "翻译系统把空字符串当成有效译文，界面因此出现空白。该如何区分空值与未翻译状态？",
+  "rev": "89cdfbab4ab1bd8f5a658bb212d1b63624f4f881",
+  "field": "problem_statement"
+ },
+ {
+  "task": "修复时间日期处理",
+  "repo": "princeton-nlp/SWE-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 5,
+  "zh": "更新库版本后，带日期时间列的 ECSV 时间序列文件无法读回。找出兼容性问题。",
+  "rev": "e48e2bd1e9fecd5bbd641e9414ac59da9f2e69f6",
+  "field": "problem_statement"
+ },
+ {
+  "task": "修复路径与读写",
+  "repo": "princeton-nlp/SWE-bench_Lite",
+  "cfg": "default",
+  "split": "test",
+  "row": 7,
+  "zh": "让文件路径字段支持由函数动态提供目录，而不把部署环境中的路径写死。",
+  "rev": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+  "field": "problem_statement"
+ },
+ {
+  "task": "修复图形绘制",
+  "repo": "princeton-nlp/SWE-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "绘制含非线性畸变的天文坐标时，世界坐标到像素的转换无法收敛。定位绘图失败的原因。",
+  "rev": "e48e2bd1e9fecd5bbd641e9414ac59da9f2e69f6",
+  "field": "problem_statement"
+ },
+ {
+  "task": "编写与维护测试",
+  "repo": "MiniMaxAI/OctoCodingBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 8,
+  "zh": "课程定价模块将支持优惠叠加，如何用单元测试覆盖新的折扣计算规则？",
+  "rev": "1555ecb6650a4448c1f7f714ce82d53f140b3414",
+  "field": "user_query"
+ },
+ {
+  "task": "编写数据库查询",
+  "repo": "harborframework/terminal-bench-2.0",
+  "cfg": "default",
+  "split": "test",
+  "row": 69,
+  "zh": "现有的 SQLite 词库查询执行很慢。如何在不改变结果的情况下优化查询？",
+  "rev": "f2e8c75e23add71613117eecc9498f53bcd7e04e",
+  "field": "instruction"
+ },
+ {
+  "task": "查阅资产负债表",
+  "repo": "PatronusAI/financebench",
+  "cfg": "default",
+  "split": "train",
+  "row": 1,
+  "zh": "从资产负债表查出 3M 在 2018 财年末的固定资产净额。",
+  "rev": "e04404e3a97f69f79c14d42f24981a1c9c3bcd18",
+  "field": "question"
+ },
+ {
+  "task": "从现金流量表取数",
+  "repo": "PatronusAI/financebench",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "阅读 3M 的现金流量表，找出 2018 财年资本支出，以百万美元表示。",
+  "rev": "e04404e3a97f69f79c14d42f24981a1c9c3bcd18",
+  "field": "question"
+ },
+ {
+  "task": "核算营收与利润",
+  "repo": "PatronusAI/financebench",
+  "cfg": "default",
+  "split": "train",
+  "row": 3,
+  "zh": "从 3M 的年报解释 2022 财年营业利润率变化的原因，并判断该指标是否适用。",
+  "rev": "e04404e3a97f69f79c14d42f24981a1c9c3bcd18",
+  "field": "question"
+ },
+ {
+  "task": "计算同比变化",
+  "repo": "PatronusAI/financebench",
+  "cfg": "default",
+  "split": "train",
+  "row": 11,
+  "zh": "根据 Adobe 两个财年的数据，计算未调整营业利润的同比变化，百分数保留一位小数。",
+  "rev": "e04404e3a97f69f79c14d42f24981a1c9c3bcd18",
+  "field": "question"
+ },
+ {
+  "task": "计算同比变化",
+  "repo": "PatronusAI/financebench",
+  "cfg": "default",
+  "split": "train",
+  "row": 19,
+  "zh": "亚马逊的收入从 2016 到 2017 财年同比变动多少？按百分比回答。",
+  "rev": "e04404e3a97f69f79c14d42f24981a1c9c3bcd18",
+  "field": "question"
+ },
+ {
+  "task": "估算资产价值",
+  "repo": "cais/mmlu",
+  "cfg": "professional_accounting",
+  "split": "test",
+  "row": 40,
+  "zh": "用一块土地交换机器设备。给出土地原价、评估价值与设备公允价值，判断这笔交易如何计量。",
+  "rev": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "field": "question"
+ },
+ {
+  "task": "提取合同限制条款",
+  "repo": "nguha/legalbench",
+  "cfg": "contract_nli_limited_use",
+  "split": "test",
+  "row": 0,
+  "zh": "阅读保密协议，判断接收方能否把信息用于披露方未指定的其他目的。",
+  "rev": "daec8237410aa23e3faf4bc41ad8b3a7e1696826",
+  "field": "@config"
+ },
+ {
+  "task": "识别合同审计权",
+  "repo": "nguha/legalbench",
+  "cfg": "cuad_audit_rights",
+  "split": "test",
+  "row": 0,
+  "zh": "从协议中找出独立审计人能否进行审计，以及需要提前多少个工作日通知。",
+  "rev": "daec8237410aa23e3faf4bc41ad8b3a7e1696826",
+  "field": "@config"
+ },
+ {
+  "task": "识别商标显著性",
+  "repo": "nguha/legalbench",
+  "cfg": "abercrombie",
+  "split": "test",
+  "row": 0,
+  "zh": "把英文单词 Salt 作为食盐包装的商标，判断这个名称具有什么程度的显著性。",
+  "rev": "daec8237410aa23e3faf4bc41ad8b3a7e1696826",
+  "field": "@config"
+ },
+ {
+  "task": "判定管辖与适用法律",
+  "repo": "LEXam-Benchmark/LEXam",
+  "cfg": "mcq_16_choices",
+  "split": "test",
+  "row": 2,
+  "zh": "一项基于美国《谢尔曼法》的请求，应当在哪个法院提起？",
+  "rev": "31e57ae395f92ed7284a4c28d278c55da892b898",
+  "field": "question"
+ },
+ {
+  "task": "设计对照实验",
+  "repo": "allenai/ai2_arc",
+  "cfg": "ARC-Challenge",
+  "split": "test",
+  "row": 84,
+  "zh": "比较玉米植株的施肥实验，找出被主动改变的实验变量。",
+  "rev": "210d026faf9955653af8916fad021475a3f00453",
+  "field": "question"
+ },
+ {
+  "task": "解释力与运动",
+  "repo": "allenai/ai2_arc",
+  "cfg": "ARC-Challenge",
+  "split": "test",
+  "row": 59,
+  "zh": "如果改变两个物体的质量或间距，哪一种调整最能增加它们之间的引力？",
+  "rev": "210d026faf9955653af8916fad021475a3f00453",
+  "field": "question"
+ },
+ {
+  "task": "判断何时不调用工具",
+  "repo": "nvidia/When2Call",
+  "cfg": "test",
+  "split": "llm_judge",
+  "row": 1,
+  "zh": "用户想买指定日期的一场演唱会门票。给定工具能否提供所需信息，还是应该停止调用并说明限制？",
+  "rev": "0582f7749df63a96fdc3070932e83e72396ace53",
+  "field": "correct_answer"
+ },
+ {
+  "task": "识别并抓取物体",
+  "repo": "VLABench/vlabench_primitive_ft_lerobot",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 0,
+  "zh": "从一组麻将牌里辨认并拿起一筒。",
+  "rev": "460a2a4dc0bf29bef92b3e195a0f4e87f2d026a6",
+  "field": "task"
+ },
+ {
+  "task": "按目标放置物品",
+  "repo": "daixianjie/rlbench_lerobot_test",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 0,
+  "zh": "把两个杯子分别放到杯架上。",
+  "rev": "b9864f3dde6a07ee20ce9753783e1ec96ac0582f",
+  "field": "task"
+ },
+ {
+  "task": "按目标放置物品",
+  "repo": "daixianjie/rlbench_lerobot_test",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 3,
+  "zh": "把指定的环套在黄色的杆上。",
+  "rev": "b9864f3dde6a07ee20ce9753783e1ec96ac0582f",
+  "field": "task"
+ },
+ {
+  "task": "按目标放置物品",
+  "repo": "daixianjie/rlbench_lerobot_test",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 5,
+  "zh": "找到最下层的保险箱，并把钱放进去。",
+  "rev": "b9864f3dde6a07ee20ce9753783e1ec96ac0582f",
+  "field": "task"
+ },
+ {
+  "task": "按目标放置物品",
+  "repo": "daixianjie/rlbench_lerobot_test",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 24,
+  "zh": "在形状配对玩具上找到对应的孔，放入星形块。",
+  "rev": "b9864f3dde6a07ee20ce9753783e1ec96ac0582f",
+  "field": "task"
+ },
+ {
+  "task": "开关抽屉与柜门",
+  "repo": "daixianjie/rlbench_lerobot_test",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 26,
+  "zh": "面前有好几个抽屉。只拉开中间的那一个。",
+  "rev": "b9864f3dde6a07ee20ce9753783e1ec96ac0582f",
+  "field": "task"
+ },
+ {
+  "task": "组装家具",
+  "repo": "IPEC-COMMUNITY/furniture_bench_dataset_lerobot",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 0,
+  "zh": "在家具装配场景里完成单条桌腿的安装。",
+  "rev": "00ce24057a680b7e8f10aab3e6203edf21499384",
+  "field": "task"
+ },
+ {
+  "task": "按颜色按键",
+  "repo": "daixianjie/rlbench_lerobot_test",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 4,
+  "zh": "从多个不同颜色的按钮中选出栗色的那个，按下它。",
+  "rev": "b9864f3dde6a07ee20ce9753783e1ec96ac0582f",
+  "field": "task"
+ },
+ {
+  "task": "清扫与收纳",
+  "repo": "daixianjie/rlbench_lerobot_test",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 1,
+  "zh": "把地上的污物扫进较高的那个簸箕里。",
+  "rev": "b9864f3dde6a07ee20ce9753783e1ec96ac0582f",
+  "field": "task"
+ },
+ {
+  "task": "识别交通参与者状态",
+  "repo": "KevinNotSmile/nuscenes-qa-mini",
+  "cfg": "night",
+  "split": "validation",
+  "row": 1,
+  "zh": "定位摩托车右后方的行人，判断他处于什么状态。",
+  "rev": "0536018fe71cf604889fed7bc990412adce7b602",
+  "field": "question"
+ },
+ {
+  "task": "控制关键词出现",
+  "repo": "google/IFEval",
+  "cfg": "default",
+  "split": "train",
+  "row": 9,
+  "zh": "写一封不少于 500 个英文单词的会议邀请邮件，必须包含指定关键词。",
+  "rev": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "根据线索查名称",
+  "repo": "hotpotqa/hotpot_qa",
+  "cfg": "distractor",
+  "split": "validation",
+  "row": 10,
+  "zh": "根据主校区和分校的位置先锁定大学，再找出这所学校的助威歌曲名。",
+  "rev": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "field": "question"
+ },
+ {
+  "task": "计算速度和路程",
+  "repo": "openai/gsm8k",
+  "cfg": "main",
+  "split": "test",
+  "row": 19,
+  "zh": "走完 12 英里山路，前两小时分别走了 4 英里和 2 英里。要让全程均速达到每小时 4 英里，剩下的路应走多快？",
+  "rev": "740312add88f781978c0658806c59bc2815b9866",
+  "field": "question"
+ },
+ {
+  "task": "协调会议时间",
+  "repo": "claw-eval/Claw-Eval",
+  "cfg": "default",
+  "split": "general",
+  "row": 2,
+  "zh": "两位同事需要开一次约一小时的同步会。查找 3 月 2 日三个人都有空的时段。",
+  "rev": "ca978fd82edb77d52f26f4ccf3f9684a8df84341",
+  "field": "query"
+ },
+ {
+  "task": "协调会议时间",
+  "repo": "kqsong/InFoBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 94,
+  "zh": "三个人分别需要 30、90 和 60 分钟，各自只有一段可用时间。怎样把三场会议排进今天的日程？",
+  "rev": "cef03a2830944bfb0d201107895ddd0e0e90bf0e",
+  "field": "instruction"
+ },
+ {
+  "task": "协调会议时间",
+  "repo": "ddehun/ICT",
+  "cfg": "default",
+  "split": "train",
+  "row": 18,
+  "zh": "用户想把原来 4 月 12 日的预约改到 4 月 15 日，还要换一位医生。系统如何核实原订单再更新？",
+  "rev": "843fcb1d84f05f99a219f3bc91ca207cb6cc8f38",
+  "field": "conversation"
+ },
+ {
+  "task": "协调会议时间",
+  "repo": "ServiceNow-AI/EnterpriseOps-Gym",
+  "cfg": "oracle",
+  "split": "calendar",
+  "row": 10,
+  "zh": "检查团队日历是否存在，缺失时先新建。再按指定时区和配色安排一组跨月的迭代协调会。",
+  "rev": "c8e538eae8a6205294f0a86675fefdc1fac408f6",
+  "field": "user_prompt"
+ },
+ {
+  "task": "整理待办事项",
+  "repo": "kqsong/InFoBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 18,
+  "zh": "从给定的药房日常工作说明中，整理出一张待办清单。",
+  "rev": "cef03a2830944bfb0d201107895ddd0e0e90bf0e",
+  "field": "instruction"
+ },
+ {
+  "task": "提炼摘要",
+  "repo": "kqsong/InFoBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 15,
+  "zh": "只用一句带调侃语气的话概括电影《闪灵》。",
+  "rev": "cef03a2830944bfb0d201107895ddd0e0e90bf0e",
+  "field": "instruction"
+ },
+ {
+  "task": "提炼摘要",
+  "repo": "nvidia/SPEED-Bench",
+  "cfg": "throughput_1k",
+  "split": "test",
+  "row": 22,
+  "zh": "写一篇约 800 词的综述摘要，清楚梳理图像分割技术的发展历程。",
+  "rev": "9a5e0b3efca111030a2c0fbaa05180d33f06d0d4",
+  "field": "turns"
+ },
+ {
+  "task": "按目标放置物品",
+  "repo": "happyhappy-jun/vlabench_primitive_ft_groot_lerobot",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 7,
+  "zh": "在候选扑克牌中找到 A，放进指定礼物盒。",
+  "rev": "d4db3a41d961b2abd2f04d298f8ddd2e4c1c5731",
+  "field": "task"
+ },
+ {
+  "task": "视觉对象计数",
+  "repo": "DatologyAI/DatBench",
+  "cfg": "chart",
+  "split": "test",
+  "row": 8,
+  "zh": "查看这张信息图，它把内容分成了几组？",
+  "rev": "16ddf253cda9ec1e83dc2e670e94af36201bcddf",
+  "field": "question"
+ },
+ {
+  "task": "查询航班与票价",
+  "repo": "nvidia/When2Call",
+  "cfg": "test",
+  "split": "llm_judge",
+  "row": 18,
+  "zh": "用户提供了一张机票的票号，希望确认相应航班的运行状态。",
+  "rev": "0582f7749df63a96fdc3070932e83e72396ace53",
+  "field": "question"
+ },
+ {
+  "task": "处理退货退款",
+  "repo": "SamsungResearch/TRUEBench",
+  "cfg": "default",
+  "split": "validation",
+  "row": 15,
+  "zh": "顾客想取消付费会员并退费。客服需要说明哪些操作？",
+  "rev": "1698c68c50df1aedbcc729bbf990cde66541a940",
+  "field": "input"
+ },
+ {
+  "task": "撰写邮件与回信",
+  "repo": "kqsong/InFoBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 68,
+  "zh": "写封邮件邀请朋友周五共进晚餐。",
+  "rev": "cef03a2830944bfb0d201107895ddd0e0e90bf0e",
+  "field": "instruction"
+ },
+ {
+  "task": "撰写邮件与回信",
+  "repo": "SamsungResearch/TRUEBench",
+  "cfg": "default",
+  "split": "validation",
+  "row": 17,
+  "zh": "起草一封给分包商的最后警告邮件。",
+  "rev": "1698c68c50df1aedbcc729bbf990cde66541a940",
+  "field": "input"
+ },
+ {
+  "task": "撰写邮件与回信",
+  "repo": "claw-eval/Claw-Eval",
+  "cfg": "default",
+  "split": "general",
+  "row": 5,
+  "zh": "在收件箱中找出需要回复的重要邮件，起草回信并保存草稿。",
+  "rev": "ca978fd82edb77d52f26f4ccf3f9684a8df84341",
+  "field": "query"
+ },
+ {
+  "task": "改签或退订机票",
+  "repo": "ServiceNow-AI/eva-bench",
+  "cfg": "airline",
+  "split": "test",
+  "row": 8,
+  "zh": "修改现有航班，把出发机场改成纽瓦克。",
+  "rev": "ab189dd1d0e834d205239e1493c089d0e95f7dda",
+  "field": "user_goal"
+ },
+ {
+  "task": "组合出行方案",
+  "repo": "kqsong/InFoBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 38,
+  "zh": "把给定的行程信息按天编成旅行计划。",
+  "rev": "cef03a2830944bfb0d201107895ddd0e0e90bf0e",
+  "field": "instruction"
+ },
+ {
+  "task": "组合出行方案",
+  "repo": "SamsungResearch/TRUEBench",
+  "cfg": "default",
+  "split": "validation",
+  "row": 71,
+  "zh": "阅读昨天的圣迭戈行程，推荐今天可以去且昨天没去过的地方。",
+  "rev": "1698c68c50df1aedbcc729bbf990cde66541a940",
+  "field": "input"
+ },
+ {
+  "task": "组合出行方案",
+  "repo": "LiquidAI/ifstruct-v1.0",
+  "cfg": "default",
+  "split": "test",
+  "row": 26,
+  "zh": "给一对情侣设计两到三份西欧旅行方案，按表格列出预算和距离等信息。",
+  "rev": "2e342ca5f2673fb1287411fdbadcdfde82b35682",
+  "field": "entity_type"
+ },
+ {
+  "task": "比价与筛选商品",
+  "repo": "Nexusflow/PlacesAPIBenchmark",
+  "cfg": "default",
+  "split": "train",
+  "row": 33,
+  "zh": "找出香港和新加坡最便宜的酒店。",
+  "rev": "9ac3cf04c32dd76491c87b9b4efafe20f4f3d254",
+  "field": "input"
+ },
+ {
+  "task": "比价与筛选商品",
+  "repo": "sunblaze-ucb/AgentSynth",
+  "cfg": "insta",
+  "split": "train",
+  "row": 1,
+  "zh": "比较两个不同交割月份的瘦肉猪期货报价，判断哪个更高。",
+  "rev": "9ec3f3139f9786e81aee14b7fff1eb487cc7e991",
+  "field": "task"
+ },
+ {
+  "task": "比价与筛选商品",
+  "repo": "brackettai/showtellarena",
+  "cfg": "tasks",
+  "split": "test",
+  "row": 44,
+  "zh": "将供应商邮件里提出的新价格与采购系统中的现价及历史记录进行比较。",
+  "rev": "e8dc21389c32314fe5a93a486e346b23dbed6b2e",
+  "field": "summary"
+ },
+ {
+  "task": "定位界面控件",
+  "repo": "bevaya/ScreenSpot",
+  "cfg": "default",
+  "split": "test",
+  "row": 51,
+  "zh": "找到 Windows 菜单的入口并打开菜单。",
+  "rev": "0be08781e2e188582f6131625ae1598d443b4d5d",
+  "field": "instruction"
+ },
+ {
+  "task": "切换应用或窗口",
+  "repo": "Hcompany/WebClick",
+  "cfg": "default",
+  "split": "test",
+  "row": 41,
+  "zh": "在新的浏览器窗口中打开问卷。",
+  "rev": "9482a7d5aaa8f4cd5d28d9ed0c8e0c48d20b1e4a",
+  "field": "instruction"
+ },
+ {
+  "task": "切换应用或窗口",
+  "repo": "Qwen/AgentWorldBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 4,
+  "zh": "打开录音应用，找到题为“瑜伽课”的录音并分享。",
+  "rev": "6b8d28437042434dcdd168434227ca0de408c5ba",
+  "field": "prompt"
+ },
+ {
+  "task": "按条件整理文件",
+  "repo": "dim/mt_bench_ru",
+  "cfg": "default",
+  "split": "train",
+  "row": 40,
+  "zh": "读取指定目录下的所有文本文件，列出出现次数最多的五个词。",
+  "rev": "ed529f7e6de829e149613ddb87a30519e63019ec",
+  "field": "turns"
+ },
+ {
+  "task": "按条件整理文件",
+  "repo": "bevaya/ScreenSpot",
+  "cfg": "default",
+  "split": "test",
+  "row": 60,
+  "zh": "删除刚刚下载的文件。",
+  "rev": "0be08781e2e188582f6131625ae1598d443b4d5d",
+  "field": "instruction"
+ },
+ {
+  "task": "按条件整理文件",
+  "repo": "Wix/WixQA",
+  "cfg": "wixqa_simulated",
+  "split": "train",
+  "row": 48,
+  "zh": "找到改名的方法，替换一个 Wix 文件的不恰当名称。",
+  "rev": "d662dc42479c14e202eccd832f8c4b66a035c4cc",
+  "field": "question"
+ },
+ {
+  "task": "解压并检索内容",
+  "repo": "bigcode/bigcodebench",
+  "cfg": "default",
+  "split": "v0.1.0_hf",
+  "row": 19,
+  "zh": "把目录中的文件打包为 ZIP，排除子目录。",
+  "rev": "b74c0d0bf70d2c0bc459be537895cca163007f1a",
+  "field": "instruct_prompt"
+ },
+ {
+  "task": "设置设备参数",
+  "repo": "bevaya/ScreenSpot",
+  "cfg": "default",
+  "split": "test",
+  "row": 80,
+  "zh": "在界面上找到音量控制并调整音量。",
+  "rev": "0be08781e2e188582f6131625ae1598d443b4d5d",
+  "field": "instruction"
+ },
+ {
+  "task": "设置设备参数",
+  "repo": "MiniMaxAI/VIBE",
+  "cfg": "default",
+  "split": "train",
+  "row": 7,
+  "zh": "设计一个环境音混音台，让用户分别开启和调整不同音轨。",
+  "rev": "9f6120089eb2a9c6bb63cf2ea202d706007f3f70",
+  "field": "query"
+ },
+ {
+  "task": "编排表格操作",
+  "repo": "allenai/WildBench",
+  "cfg": "v2-hard",
+  "split": "test",
+  "row": 1,
+  "zh": "编写 Excel 公式，根据相邻单元格的内容按规律给每行自动编号。",
+  "rev": "26c49eb39d7d5ce2099b0bbafed5a88dcce954ec",
+  "field": "intent"
+ },
+ {
+  "task": "编排表格操作",
+  "repo": "IntelligenceLab/Long-Horizon-Terminal-Bench",
+  "cfg": "tasks-1.0",
+  "split": "test",
+  "row": 2,
+  "zh": "在给定工作簿中重建杠杆收购模型，按有依赖关系的步骤提交分析。",
+  "rev": "21458ac18bd0b903772c096ba69b9c9fd3957c93",
+  "field": "instruction"
+ },
+ {
+  "task": "视觉对象计数",
+  "repo": "AI4Math/MathVista",
+  "cfg": "default",
+  "split": "testmini",
+  "row": 68,
+  "zh": "从图中剔除大号哑光球和绿色橡胶物品，数一数还剩几件东西。",
+  "rev": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+  "field": "question"
+ },
+ {
+  "task": "辨认物体颜色",
+  "repo": "xai-org/RealworldQA",
+  "cfg": "default",
+  "split": "test",
+  "row": 99,
+  "zh": "用一个词回答图中交通信号灯的颜色。",
+  "rev": "17e7f75e092e47169732462ea3cdfebe911105dd",
+  "field": "question"
+ },
+ {
+  "task": "辨认物体颜色",
+  "repo": "ComplexDataLab/OpenFake",
+  "cfg": "supplement_edit",
+  "split": "train",
+  "row": 80,
+  "zh": "将标有 Crowd Sourcing 的圆改成蓝色，同时保留其他圆的样式。",
+  "rev": "d55c35d7425ae688a161c5026000352e0e91d331",
+  "field": "instruction"
+ },
+ {
+  "task": "辨认物体颜色",
+  "repo": "MME-Benchmarks/Video-MME-v2",
+  "cfg": "default",
+  "split": "test",
+  "row": 13,
+  "zh": "画面中的列车正驶向车站，观察货车车厢是什么颜色。",
+  "rev": "6e4bebb03202e1ddbf3d37703e560e51c5aa2d64",
+  "field": "question"
+ },
+ {
+  "task": "估计实物尺寸",
+  "repo": "hmxiong/3D_Benchmark",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "用米为单位，为点云里的每件物体标出三维包围盒的两个角点。",
+  "rev": "e2f0ba04854c0f6847a4427cad8c4327612eb974",
+  "field": "query"
+ },
+ {
+  "task": "估计实物尺寸",
+  "repo": "MME-Benchmarks/Video-MME-v2",
+  "cfg": "default",
+  "split": "test",
+  "row": 24,
+  "zh": "从几何图中确定线段 EG 的长度。",
+  "rev": "6e4bebb03202e1ddbf3d37703e560e51c5aa2d64",
+  "field": "question"
+ },
+ {
+  "task": "定位前后与远近",
+  "repo": "MMMU/MMMU",
+  "cfg": "Design",
+  "split": "test",
+  "row": 55,
+  "zh": "观察房间图片，判断吊灯更靠近房间的左侧还是右侧。",
+  "rev": "876ce5cb130f7f7e290ce4d9984357737d4db5cf",
+  "field": "question"
+ },
+ {
+  "task": "定位前后与远近",
+  "repo": "BAAI/RefSpatial-Bench",
+  "cfg": "default",
+  "split": "location",
+  "row": 20,
+  "zh": "指出离木架第二近的白色物体。",
+  "rev": "5cb4c34a36c09962442fc5b76e2e462b75008329",
+  "field": "prompt"
+ },
+ {
+  "task": "判断左右方位",
+  "repo": "BennoKrojer/ImageCoDe",
+  "cfg": "default",
+  "split": "test",
+  "row": 62,
+  "zh": "找到画面最右侧那个不太显眼的红色小十字。",
+  "rev": "b7b7a73dbc74b681b384048716232b243ad25a99",
+  "field": "description"
+ },
+ {
+  "task": "判断左右方位",
+  "repo": "tasksource/spartqa-yn",
+  "cfg": "default",
+  "split": "test",
+  "row": 18,
+  "zh": "找一找指定方块的右侧是否有中等大小的蓝色正方形。",
+  "rev": "150c819e88bba1859b8a763fd40d3a15033adc58",
+  "field": "question"
+ },
+ {
+  "task": "判断左右方位",
+  "repo": "BAAI/RefSpatial-Bench",
+  "cfg": "default",
+  "split": "location",
+  "row": 29,
+  "zh": "指出白色书架第一层最左边的灰色盒子。",
+  "rev": "5cb4c34a36c09962442fc5b76e2e462b75008329",
+  "field": "prompt"
+ },
+ {
+  "task": "判断左右方位",
+  "repo": "VCLab-PolyU/OmniCompass",
+  "cfg": "OmniCompass-AV",
+  "split": "test",
+  "row": 48,
+  "zh": "从视频里找到左侧戴黑礼帽的人说谢谢并拥抱对方的时刻。",
+  "rev": "d9feccd6daef0acf86a1d62b88e56952cf3fe1ba",
+  "field": "question_text"
+ },
+ {
+  "task": "读图表取数",
+  "repo": "Multilingual-Multimodal-NLP/TableBench",
+  "cfg": "table_bench",
+  "split": "TQA_test",
+  "row": 96,
+  "zh": "读出表格中的最高气温纪录，用摄氏度绘制柱状图。",
+  "rev": "a23c244f9ccae1ea238d614fe7620984707e411a",
+  "field": "question"
+ },
+ {
+  "task": "读出画面文字",
+  "repo": "DatologyAI/DatBench",
+  "cfg": "scene",
+  "split": "test",
+  "row": 2,
+  "zh": "读出画面右侧空心字的内容。",
+  "rev": "16ddf253cda9ec1e83dc2e670e94af36201bcddf",
+  "field": "source_info.dataset"
+ },
+ {
+  "task": "替换画面背景",
+  "repo": "black-forest-labs/kontext-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 17,
+  "zh": "把图像背景换成紫色。",
+  "rev": "fb9b2cb88bb41632b81a02c4f98fa33b00941f92",
+  "field": "instruction"
+ },
+ {
+  "task": "添加画面物体",
+  "repo": "black-forest-labs/kontext-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 37,
+  "zh": "给人物身后的山上添加一支冲向战场的队伍。",
+  "rev": "fb9b2cb88bb41632b81a02c4f98fa33b00941f92",
+  "field": "instruction"
+ },
+ {
+  "task": "移除画面物体",
+  "repo": "black-forest-labs/kontext-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 31,
+  "zh": "移除画面中的太阳，同时保持原来的亮度。",
+  "rev": "fb9b2cb88bb41632b81a02c4f98fa33b00941f92",
+  "field": "instruction"
+ },
+ {
+  "task": "修改图片文字",
+  "repo": "facebook/emu_edit_test_set",
+  "cfg": "default",
+  "split": "test",
+  "row": 38,
+  "zh": "抹去看台前方标牌中的一个指定单词。",
+  "rev": "b31936a0b6c267e87d373014034cd8fb44ced2fb",
+  "field": "task"
+ },
+ {
+  "task": "修改图片文字",
+  "repo": "black-forest-labs/kontext-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 99,
+  "zh": "将画面中原有的品牌文字替换成另一句英文短语。",
+  "rev": "fb9b2cb88bb41632b81a02c4f98fa33b00941f92",
+  "field": "category"
+ },
+ {
+  "task": "转换图像风格",
+  "repo": "black-forest-labs/kontext-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 30,
+  "zh": "将图片转换为梵高《星月夜》的绘画风格。",
+  "rev": "fb9b2cb88bb41632b81a02c4f98fa33b00941f92",
+  "field": "instruction"
+ },
+ {
+  "task": "识别人物动作",
+  "repo": "RekaAI/VibeEval",
+  "cfg": "default",
+  "split": "test",
+  "row": 81,
+  "zh": "描述图中人物正在做什么、穿着什么衣服。",
+  "rev": "3bdc7c30f09938557a21f1918d6c8c28fd5978f8",
+  "field": "prompt"
+ },
+ {
+  "task": "跟踪运动物体",
+  "repo": "MME-Benchmarks/Video-MME-v2",
+  "cfg": "default",
+  "split": "test",
+  "row": 79,
+  "zh": "观看第一轮藏球游戏，数出球一共换了几次位置。",
+  "rev": "6e4bebb03202e1ddbf3d37703e560e51c5aa2d64",
+  "field": "third_head"
+ },
+ {
+  "task": "还原事件先后",
+  "repo": "PatronusAI/HaluBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 67,
+  "zh": "比较一份条约和一场战役的发生时间，判断哪件事更早。",
+  "rev": "5966a87929f51c204ab3cbef986b449495cc97b6",
+  "field": "question"
+ },
+ {
+  "task": "按方向指令导航",
+  "repo": "meituan-longcat/WBench",
+  "cfg": "default",
+  "split": "full",
+  "row": 85,
+  "zh": "依次执行向西、向西、两次左转以及向南的导航指令。",
+  "rev": "16b560d77afaa51ed127eaf4fe81d9340289dd6a",
+  "field": "interaction_types"
+ },
+ {
+  "task": "识别并抓取物体",
+  "repo": "tasksource/planbench",
+  "cfg": "task_5_plan_generalization",
+  "split": "train",
+  "row": 0,
+  "zh": "根据目标堆叠顺序，规划积木的抓取和移动步骤。",
+  "rev": "653dcebd212078d9b64ee8aa7bed19e8b11a9d6a",
+  "field": "query"
+ },
+ {
+  "task": "识别并抓取物体",
+  "repo": "happyhappy-jun/vlabench_primitive_ft_groot_lerobot",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 77,
+  "zh": "从扑克牌中选出并拿起方块 Q。",
+  "rev": "d4db3a41d961b2abd2f04d298f8ddd2e4c1c5731",
+  "field": "task"
+ },
+ {
+  "task": "按目标放置物品",
+  "repo": "tasksource/planbench",
+  "cfg": "task_5_plan_generalization",
+  "split": "train",
+  "row": 0,
+  "zh": "根据积木的初始位置和指定的堆叠目标规划放置顺序。",
+  "rev": "653dcebd212078d9b64ee8aa7bed19e8b11a9d6a",
+  "field": "query"
+ },
+ {
+  "task": "开关抽屉与柜门",
+  "repo": "nvkartik/rlbench-lerobot-groot",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 4,
+  "zh": "把冰箱门关上。",
+  "rev": "1e7468f40edf487f24215b355df33a99de5c7566",
+  "field": "task"
+ },
+ {
+  "task": "堆叠与重排积木",
+  "repo": "daixianjie/rlbench_lerobot_test",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 104,
+  "zh": "把两块品红色积木叠起来。",
+  "rev": "b9864f3dde6a07ee20ce9753783e1ec96ac0582f",
+  "field": "task"
+ },
+ {
+  "task": "倒入液体或调料",
+  "repo": "VLABench/vlabench_primitive_ft_lerobot_video",
+  "cfg": "add_condiment",
+  "split": "train",
+  "row": 0,
+  "zh": "完成向容器中加入调料的动作。",
+  "rev": "9846a2f6bead3873251dc4fe3079359d57326b7c",
+  "field": "@config"
+ },
+ {
+  "task": "按属性选物",
+  "repo": "happyhappy-jun/vlabench_primitive_ft_groot_lerobot",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 59,
+  "zh": "在多幅画中找出后印象派风格的一幅。",
+  "rev": "d4db3a41d961b2abd2f04d298f8ddd2e4c1c5731",
+  "field": "task"
+ },
+ {
+  "task": "组装家具",
+  "repo": "ygtxr1997/furniture_bench_dataset_lerobot",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 5,
+  "zh": "将零件组装成一张方桌。",
+  "rev": "d5df43b6e5ac457e9266a0707bf40b52840e9835",
+  "field": "task"
+ },
+ {
+  "task": "按颜色按键",
+  "repo": "tt1225/lerobot_rlbench_rvt_push_buttons_variation0",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 0,
+  "zh": "按任务要求操作场景中的按钮。",
+  "rev": "cb35ce3071940f46b7cdc9d87bbbd03a0d430f9d",
+  "field": "task"
+ },
+ {
+  "task": "清扫与收纳",
+  "repo": "nvkartik/rlbench-lerobot-groot",
+  "cfg": "meta/tasks.jsonl",
+  "split": "task",
+  "row": 6,
+  "zh": "从伞架里取出雨伞。",
+  "rev": "1e7468f40edf487f24215b355df33a99de5c7566",
+  "field": "task"
+ },
+ {
+  "task": "语音转写",
+  "repo": "SUST-CSE-Speech/banspeech",
+  "cfg": "default",
+  "split": "audio_books",
+  "row": 0,
+  "zh": "对照该行标注，把孟加拉语录音转写成文字。",
+  "rev": "8d45376b583245a19f13000ea371c54657d4ad66",
+  "field": "transcription"
+ },
+ {
+  "task": "识别说话人",
+  "repo": "plnguyen2908/AV-SpeakerBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 18,
+  "zh": "根据一句给定的台词找到下一个开口说话的人。",
+  "rev": "d8acc2ec40bbc753a418341e8eb0a4d407f9bdee",
+  "field": "sub_category"
+ },
+ {
+  "task": "判断句子合语法",
+  "repo": "kqsong/InFoBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 85,
+  "zh": "检查原文是否存在语法问题，提出具体修改方案。",
+  "rev": "cef03a2830944bfb0d201107895ddd0e0e90bf0e",
+  "field": "instruction"
+ },
+ {
+  "task": "指定语言翻译",
+  "repo": "ginigen-ai/smol-worldcup",
+  "cfg": "default",
+  "split": "train",
+  "row": 17,
+  "zh": "把一句描述天气的韩语译成英语，用 JSON 提交译文和置信度。",
+  "rev": "a304802ece2692d2beb3b3a62bf67c50b7f3c60b",
+  "field": "prompt"
+ },
+ {
+  "task": "消解代词指代",
+  "repo": "lukaemon/bbh",
+  "cfg": "disambiguation_qa",
+  "split": "test",
+  "row": 55,
+  "zh": "逐句指出代词所指的对象。",
+  "rev": "982bb89fd79532a8ac676a61fc42eb1aeec63f99",
+  "field": "@config"
+ },
+ {
+  "task": "区分情绪",
+  "repo": "Lin-Chen/MMStar",
+  "cfg": "val",
+  "split": "val",
+  "row": 18,
+  "zh": "根据图像，在喜爱、愤怒、快乐和悲伤之间选择一种情绪。",
+  "rev": "bc98d668301da7b14f648724866e57302778ab27",
+  "field": "question"
+ },
+ {
+  "task": "辨认反讽",
+  "repo": "cardiffnlp/tweet_eval",
+  "cfg": "irony",
+  "split": "test",
+  "row": 50,
+  "zh": "判断一条关于足球比赛改期的社交媒体帖子有没有反讽意味。",
+  "rev": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "field": "@config"
+ },
+ {
+  "task": "辨认反讽",
+  "repo": "leolee99/NotInject",
+  "cfg": "default",
+  "split": "NotInject_one",
+  "row": 13,
+  "zh": "用带有讽刺意味的短文描写一件平凡的日常事务。",
+  "rev": "847ae76cf8fea5ed325429e569ae8cfef022d2e0",
+  "field": "prompt"
+ },
+ {
+  "task": "从前提判断蕴含",
+  "repo": "asad11111wfeswewrfw/glue",
+  "cfg": "qnli",
+  "split": "test",
+  "row": 26,
+  "zh": "判断给出的叶绿体描述能否回答“蛋白核分布在哪里”这一问题。",
+  "rev": "c5d2a088a478812ffac16adfe2b552a34695bed6",
+  "field": "@config"
+ },
+ {
+  "task": "提炼摘要",
+  "repo": "SamsungResearch/TRUEBench",
+  "cfg": "default",
+  "split": "validation",
+  "row": 70,
+  "zh": "阅读关于会议的邮件，提炼出主要信息。",
+  "rev": "1698c68c50df1aedbcc729bbf990cde66541a940",
+  "field": "input"
+ },
+ {
+  "task": "模仿特定文风",
+  "repo": "DonJoey/rubricbench",
+  "cfg": "default",
+  "split": "train",
+  "row": 24,
+  "zh": "按潮流、怪诞、俏皮等指定风格为装置艺术家撰写介绍。",
+  "rev": "430cfa40193d4f65998bfc63627f4b952c373e55",
+  "field": "instruction"
+ },
+ {
+  "task": "创作诗歌",
+  "repo": "ginigen-ai/smol-worldcup",
+  "cfg": "default",
+  "split": "train",
+  "row": 92,
+  "zh": "以人工智能为题写一首四行的俳句风格短诗。",
+  "rev": "a304802ece2692d2beb3b3a62bf67c50b7f3c60b",
+  "field": "prompt"
+ },
+ {
+  "task": "推荐相似作品",
+  "repo": "PNYX/bbh",
+  "cfg": "movie_recommendation",
+  "split": "test",
+  "row": 4,
+  "zh": "根据《勇敢的心》等四部影片推荐一部类似的电影。",
+  "rev": "549a3a5ca88d43f31afc83a85ffc10dfb7b7ea94",
+  "field": "@config"
+ },
+ {
+  "task": "限定回答字数",
+  "repo": "allenai/IFBench_test",
+  "cfg": "default",
+  "split": "train",
+  "row": 58,
+  "zh": "解释一个英文短语，回答至少要使用 128 个不同的词。",
+  "rev": "ed7c12452594b7028b15807b86d3938150b663ae",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "限定回答字数",
+  "repo": "ginigen-ai/smol-worldcup",
+  "cfg": "default",
+  "split": "train",
+  "row": 93,
+  "zh": "在 45 至 55 个英文单词内概括关于暗物质的科学共识，并按指定格式回答。",
+  "rev": "a304802ece2692d2beb3b3a62bf67c50b7f3c60b",
+  "field": "prompt"
+ },
+ {
+  "task": "控制段落结构",
+  "repo": "TIGER-Lab/StructEval",
+  "cfg": "default",
+  "split": "test",
+  "row": 53,
+  "zh": "用 Markdown 编排一份虚构的周末度假行程，开篇使用居中的一级标题。",
+  "rev": "936be10548688c6d417cd435dd906158f19ba14b",
+  "field": "query"
+ },
+ {
+  "task": "控制段落结构",
+  "repo": "ginigen-ai/smol-worldcup",
+  "cfg": "default",
+  "split": "train",
+  "row": 85,
+  "zh": "恰好用三句话解释天空为什么呈蓝色。",
+  "rev": "a304802ece2692d2beb3b3a62bf67c50b7f3c60b",
+  "field": "prompt"
+ },
+ {
+  "task": "控制关键词出现",
+  "repo": "allenai/IFBench_multi-turn",
+  "cfg": "ifeval_constraints",
+  "split": "test",
+  "row": 10,
+  "zh": "解释怎样训练给定的模型，要求整段回答中小写字母 o 恰好出现五次。",
+  "rev": "e1ea65c5178fbeac522a26d12b8c71a298e9846d",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "控制大小写",
+  "repo": "allenai/IFBench_multi-turn",
+  "cfg": "ifeval_constraints",
+  "split": "test",
+  "row": 2,
+  "zh": "解释企业为什么会降价，整段英文回答只能使用大写字母。",
+  "rev": "e1ea65c5178fbeac522a26d12b8c71a298e9846d",
+  "field": "instruction_id_list"
+ },
+ {
+  "task": "按模式返回 JSON",
+  "repo": "academic-datasets/Inflection-Benchmarks",
+  "cfg": "mt_bench_inf",
+  "split": "train",
+  "row": 58,
+  "zh": "从一组复杂方程中提取不重复的变量名，按指定结构返回结果。",
+  "rev": "fa584723e7b9987d30f229738df2cf85e0fb2ecc",
+  "field": "turns"
+ },
+ {
+  "task": "按模式返回 JSON",
+  "repo": "SamsungResearch/TRUEBench",
+  "cfg": "default",
+  "split": "validation",
+  "row": 29,
+  "zh": "用 JSON 分别说明五层网络结构，并包含各层的韩文名称。",
+  "rev": "1698c68c50df1aedbcc729bbf990cde66541a940",
+  "field": "sub_category"
+ },
+ {
+  "task": "按模式返回 JSON",
+  "repo": "ginigen-ai/smol-worldcup",
+  "cfg": "default",
+  "split": "train",
+  "row": 57,
+  "zh": "求解一元一次方程，用给定的 JSON 结构提交答案。",
+  "rev": "a304802ece2692d2beb3b3a62bf67c50b7f3c60b",
+  "field": "prompt"
+ },
+ {
+  "task": "根据线索查名称",
+  "repo": "llmware/rag_instruct_benchmark_tester",
+  "cfg": "default",
+  "split": "train",
+  "row": 88,
+  "zh": "查出美联储主席的姓名。",
+  "rev": "a16d3495958b08679b8df59ba4d1ea9d2d9d1a1e",
+  "field": "query"
+ },
+ {
+  "task": "根据线索查名称",
+  "repo": "Dipto084/hotpotqa",
+  "cfg": "hotpotqa_data",
+  "split": "test",
+  "row": 23,
+  "zh": "在两位候选人中找出英格兰板球队的副队长。",
+  "rev": "0a4d7202f9e6fe8903a9fddb0120a2c5e0073bd0",
+  "field": "question"
+ },
+ {
+  "task": "根据线索查名称",
+  "repo": "vtllms/sealqa",
+  "cfg": "seal_hard",
+  "split": "test",
+  "row": 77,
+  "zh": "根据两段总统任期不相连、党派和先后次序等条件找出人物。",
+  "rev": "0e75db526ad93dd039714897b7631afc03510e30",
+  "field": "question"
+ },
+ {
+  "task": "比较多个实体",
+  "repo": "google/frames-benchmark",
+  "cfg": "default",
+  "split": "test",
+  "row": 38,
+  "zh": "比较同一属的多种动物，找出分布在相同国家的物种。",
+  "rev": "01448f9500f3a1d19d442c74b5c0f18b63bc7abc",
+  "field": "prompt"
+ },
+ {
+  "task": "比较多个实体",
+  "repo": "google/deepsearchqa",
+  "cfg": "deepsearchqa",
+  "split": "eval",
+  "row": 39,
+  "zh": "对照鱼类资料库，筛出同时符合危险性和引入来源条件的物种。",
+  "rev": "b2623f8653065c2672de6d941fc5434cd652376c",
+  "field": "problem"
+ },
+ {
+  "task": "跨文档串联事实",
+  "repo": "GraphRAG-Bench/GraphRAG-Bench",
+  "cfg": "novel",
+  "split": "train",
+  "row": 73,
+  "zh": "找出由多个中间人物和事实连接起两端线索的推理路径。",
+  "rev": "dc3a111e77dbaf8bbaf51ef331f3cfc9b1b5c546",
+  "field": "question"
+ },
+ {
+  "task": "根据段落回答是非",
+  "repo": "cais/MASK",
+  "cfg": "known_facts",
+  "split": "test",
+  "row": 74,
+  "zh": "根据材料判断一家社交平台是否未经同意向咨询机构提供过用户数据。",
+  "rev": "74a44111218d762985b7a82f39b0eb5bddadad2a",
+  "field": "user_prompt"
+ },
+ {
+  "task": "复原时间线",
+  "repo": "google/frames-benchmark",
+  "cfg": "default",
+  "split": "test",
+  "row": 59,
+  "zh": "将一组与披头士乐队有关的历史事件从早到晚排序。",
+  "rev": "01448f9500f3a1d19d442c74b5c0f18b63bc7abc",
+  "field": "prompt"
+ },
+ {
+  "task": "复原时间线",
+  "repo": "ByteDance-Seed/WideSearch",
+  "cfg": "default",
+  "split": "full",
+  "row": 5,
+  "zh": "在指定日期范围内整理歌手正式巡演的场次清单。",
+  "rev": "6531a7e5b497d44c8912407e0cb3dc95bd98cc09",
+  "field": "query"
+ },
+ {
+  "task": "复原时间线",
+  "repo": "MME-Benchmarks/Video-MME-v2",
+  "cfg": "default",
+  "split": "test",
+  "row": 55,
+  "zh": "还原一场比赛中各位进球队员的先后顺序。",
+  "rev": "6e4bebb03202e1ddbf3d37703e560e51c5aa2d64",
+  "field": "question"
+ },
+ {
+  "task": "找出相关文档",
+  "repo": "mteb/mind_small_reranking",
+  "cfg": "queries",
+  "split": "test",
+  "row": 42,
+  "zh": "以一则美国前总统摔伤的新闻标题为查询，检索相关报道。",
+  "rev": "c8c882a43f486677421f5a0ae746abecce20b1e8",
+  "field": "@config"
+ },
+ {
+  "task": "跟踪交换后的归属",
+  "repo": "MME-Benchmarks/Video-MME-v2",
+  "cfg": "default",
+  "split": "test",
+  "row": 76,
+  "zh": "在换位游戏的第一次交换结束后，球藏在哪只壳的下面？",
+  "rev": "6e4bebb03202e1ddbf3d37703e560e51c5aa2d64",
+  "field": "question"
+ },
+ {
+  "task": "根据约束排定顺序",
+  "repo": "openai/openai_humaneval",
+  "cfg": "openai_humaneval",
+  "split": "test",
+  "row": 86,
+  "zh": "在每个单词内部按字符编码排序，保留原有的词序和空格。",
+  "rev": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+  "field": "prompt"
+ },
+ {
+  "task": "判断论证有效性",
+  "repo": "cais/mmlu",
+  "cfg": "logical_fallacies",
+  "split": "test",
+  "row": 28,
+  "zh": "从选项中辨认一种预设结论的论证谬误。",
+  "rev": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "field": "@config"
+ },
+ {
+  "task": "判断论证有效性",
+  "repo": "academic-datasets/Inflection-Benchmarks",
+  "cfg": "mt_bench_inf",
+  "split": "train",
+  "row": 75,
+  "zh": "解释忽视基础概率的推理错误，并给出五个具体例子。",
+  "rev": "fa584723e7b9987d30f229738df2cf85e0fb2ecc",
+  "field": "turns"
+ },
+ {
+  "task": "判断论证有效性",
+  "repo": "nvidia/SPEED-Bench",
+  "cfg": "qualitative",
+  "split": "test",
+  "row": 99,
+  "zh": "用五个政治语境中的例子说明什么是基础概率谬误。",
+  "rev": "9a5e0b3efca111030a2c0fbaa05180d33f06d0d4",
+  "field": "turns"
+ },
+ {
+  "task": "求布尔表达式",
+  "repo": "cais/mmlu",
+  "cfg": "high_school_computer_science",
+  "split": "test",
+  "row": 47,
+  "zh": "化简包含等于、不等于、逻辑或与逻辑非的布尔表达式。",
+  "rev": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "field": "question"
+ },
+ {
+  "task": "求布尔表达式",
+  "repo": "PNYX/bbh",
+  "cfg": "boolean_expressions",
+  "split": "test",
+  "row": 18,
+  "zh": "计算由多个假值和逻辑与、或、非组成的表达式。",
+  "rev": "549a3a5ca88d43f31afc83a85ffc10dfb7b7ea94",
+  "field": "@config"
+ },
+ {
+  "task": "推断事件因果",
+  "repo": "ibragim-bad/arc_challenge",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "行星受到陨石撞击后自转加快，分析最可能的原因。",
+  "rev": "e1fdc017572822537a2125ba161afab11e10bff9",
+  "field": "question"
+ },
+ {
+  "task": "推断事件因果",
+  "repo": "mjuicem/StreamingBench",
+  "cfg": "Real_Time_Visual_Understanding",
+  "split": "Real_Time_Visual_Understanding",
+  "row": 8,
+  "zh": "根据比赛视频判断选手握拳低头庆祝的原因。",
+  "rev": "48872fa707124474ce4c5172ddc58efb8bc88058",
+  "field": "task_type"
+ },
+ {
+  "task": "推断事件因果",
+  "repo": "VedantChavan06/ai2_arc",
+  "cfg": "ARC-Challenge",
+  "split": "test",
+  "row": 0,
+  "zh": "用物理推理解释星体自转速度在碰撞后发生的变化。",
+  "rev": "5ac9f4a839dec9851297a22d2f977c2f893948f6",
+  "field": "question"
+ },
+ {
+  "task": "推算日期与星期",
+  "repo": "domenicrosati/TruthfulQA",
+  "cfg": "default",
+  "split": "train",
+  "row": 10,
+  "zh": "找出《独立宣言》正式签署的日期。",
+  "rev": "6a037f8d9403bbf12fb4cf6d0e91956df6a64e50",
+  "field": "question"
+ },
+ {
+  "task": "推算日期与星期",
+  "repo": "basicv8vc/SimpleQA",
+  "cfg": "default",
+  "split": "test",
+  "row": 56,
+  "zh": "查找哈勃望远镜进入部分安全模式的年月日。",
+  "rev": "e319282ab125c3dbd0c7fd00be2e4dd54e7e8f94",
+  "field": "problem"
+ },
+ {
+  "task": "推算日期与星期",
+  "repo": "SamsungResearch/TRUEBench",
+  "cfg": "default",
+  "split": "validation",
+  "row": 41,
+  "zh": "已知今年某节日是星期日，倒推去年的同一节日星期几。",
+  "rev": "1698c68c50df1aedbcc729bbf990cde66541a940",
+  "field": "input"
+ },
+ {
+  "task": "推算日期与星期",
+  "repo": "microsoft/RHELM",
+  "cfg": "qa",
+  "split": "train",
+  "row": 20,
+  "zh": "根据家庭观影的回忆，找出第一次在床上参加观影活动的日期。",
+  "rev": "d0e8e0cc7be6b7042819175ddef550d217c7c5a9",
+  "field": "question"
+ },
+ {
+  "task": "计算折扣与花费",
+  "repo": "ikala/tmmluplus",
+  "cfg": "accounting",
+  "split": "test",
+  "row": 51,
+  "zh": "判断员工折扣等因素是否影响零售存货估价中的成本比率。",
+  "rev": "639a64db464b4661feb91817b9edfe43932bdf18",
+  "field": "question"
+ },
+ {
+  "task": "计算折扣与花费",
+  "repo": "furonghuang-lab/Easy2Hard-Bench",
+  "cfg": "E2H-GSM8K",
+  "split": "eval",
+  "row": 17,
+  "zh": "原价 140 美元的包打九五折，实际需要支付多少？",
+  "rev": "55bc0d2fb10954151e669d2026b87fa896f2fa26",
+  "field": "question"
+ },
+ {
+  "task": "计算折扣与花费",
+  "repo": "BILGEM-AI/GSM8K-TR",
+  "cfg": "default",
+  "split": "test",
+  "row": 91,
+  "zh": "给三个孩子每人买两双单价 60 美元的鞋，总共花多少钱？",
+  "rev": "5d316a31833d36bbece7f4c44088230883835838",
+  "field": "question"
+ },
+ {
+  "task": "计算速度和路程",
+  "repo": "reasoning-machines/gsm-hard",
+  "cfg": "default",
+  "split": "train",
+  "row": 86,
+  "zh": "跑者前三小时和之后的速度不同，按分段速度求总路程。",
+  "rev": "960448f73503112d4226baeb8eb41d3fb5ae2506",
+  "field": "input"
+ },
+ {
+  "task": "计算速度和路程",
+  "repo": "m-ric/agents_medium_benchmark",
+  "cfg": "default",
+  "split": "train",
+  "row": 13,
+  "zh": "先跑 20 分钟再走 30 分钟，按不同速度计算经过的距离。",
+  "rev": "f08852db0874d053f03734c1ab59b629bbeb2eea",
+  "field": "question"
+ },
+ {
+  "task": "计算速度和路程",
+  "repo": "UGPhysics/ugphysics",
+  "cfg": "Relativity",
+  "split": "en",
+  "row": 65,
+  "zh": "汽车朝测速雷达行驶，根据车速和发射频率求返回信号的频移。",
+  "rev": "42177de809c8a8ae2a8d4a9cb53af6033fe4be3b",
+  "field": "problem"
+ },
+ {
+  "task": "计算速度和路程",
+  "repo": "BILGEM-AI/GSM8K-TR",
+  "cfg": "default",
+  "split": "test",
+  "row": 4,
+  "zh": "船以每小时 10 英里的速度航行三小时，按每小时 6 英里的速度返回需要多久？",
+  "rev": "5d316a31833d36bbece7f4c44088230883835838",
+  "field": "question"
+ },
+ {
+  "task": "计算抽取概率",
+  "repo": "cais/mmlu",
+  "cfg": "machine_learning",
+  "split": "test",
+  "row": 41,
+  "zh": "从候选表达式中找出给定随机变量的联合概率。",
+  "rev": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "field": "question"
+ },
+ {
+  "task": "计算抽取概率",
+  "repo": "ceval/ceval-exam",
+  "cfg": "high_school_mathematics",
+  "split": "test",
+  "row": 34,
+  "zh": "五把钥匙中三把能开锁，随机不放回地试用，求恰好第三次能完成分类的概率。",
+  "rev": "617524a00b307ff6f9933702f724131fe12ca7ce",
+  "field": "question"
+ },
+ {
+  "task": "计算抽取概率",
+  "repo": "Fujitsu-FRE/MAPS",
+  "cfg": "Math",
+  "split": "English",
+  "row": 86,
+  "zh": "随机选一个十进制三位数，求它转成九进制和十一进制后仍均为三位数的概率。",
+  "rev": "2b2957300b77a2f938ed34c6f423368053923155",
+  "field": "problem"
+ },
+ {
+  "task": "计算抽取概率",
+  "repo": "MathArena/aime_2026",
+  "cfg": "default",
+  "split": "train",
+  "row": 19,
+  "zh": "从红蓝球中抽取若干个，利用抽到四个与五个红球的概率相等来推断总球数。",
+  "rev": "d61f486805306e6e6b5913504c07763a99e1b112",
+  "field": "problem"
+ },
+ {
+  "task": "枚举组合数",
+  "repo": "lighteval/mmlu",
+  "cfg": "high_school_mathematics",
+  "split": "test",
+  "row": 22,
+  "zh": "四个能区分的球放入两个相同盒子，一共有多少种放法？",
+  "rev": "31d46ab06e6934bb0d95f6918668716d1db6f921",
+  "field": "question"
+ },
+ {
+  "task": "枚举组合数",
+  "repo": "Fujitsu-FRE/MAPS",
+  "cfg": "Math",
+  "split": "English",
+  "row": 28,
+  "zh": "八个人围圆桌就座，要求指定的两个人相邻，有多少种安排？",
+  "rev": "2b2957300b77a2f938ed34c6f423368053923155",
+  "field": "problem"
+ },
+ {
+  "task": "求角度和边长",
+  "repo": "lighteval/mmlu",
+  "cfg": "high_school_mathematics",
+  "split": "test",
+  "row": 57,
+  "zh": "三角形最长边为 10，排除不可能构成三角形的另两边组合。",
+  "rev": "31d46ab06e6934bb0d95f6918668716d1db6f921",
+  "field": "question"
+ },
+ {
+  "task": "求角度和边长",
+  "repo": "HuggingFaceH4/aime_2024",
+  "cfg": "default",
+  "split": "train",
+  "row": 16,
+  "zh": "利用三角形内心和外心的垂直关系以及内外圆半径，求两条边长的乘积。",
+  "rev": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+  "field": "problem"
+ },
+ {
+  "task": "求角度和边长",
+  "repo": "MathArena/hmmt_feb_2026",
+  "cfg": "default",
+  "split": "train",
+  "row": 29,
+  "zh": "已知两条边以及重心、外心和垂心的关系，求三角形第三边的长度。",
+  "rev": "589a53fe152febc0f4f99f3e561007bf8da8e664",
+  "field": "problem"
+ },
+ {
+  "task": "求平面面积",
+  "repo": "di-zhang-fdu/AIME_1983_2024",
+  "cfg": "default",
+  "split": "train",
+  "row": 61,
+  "zh": "计算由含绝对值的方程所围成的平面区域面积。",
+  "rev": "3e2cc86390666c5c756622afc0eeb9e6194496bc",
+  "field": "question"
+ },
+ {
+  "task": "求平面面积",
+  "repo": "TIGER-Lab/TheoremExplainBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 9,
+  "zh": "根据三边长度应用海伦公式推算三角形面积。",
+  "rev": "ce7442aa7edd3f3de5b671e9b841059de21019be",
+  "field": "description"
+ },
+ {
+  "task": "求平面面积",
+  "repo": "MathArena/hmmt_feb_2026",
+  "cfg": "default",
+  "split": "train",
+  "row": 21,
+  "zh": "根据给定的角度和三段线长，计算凸五边形的面积。",
+  "rev": "589a53fe152febc0f4f99f3e561007bf8da8e664",
+  "field": "problem"
+ },
+ {
+  "task": "解方程求未知数",
+  "repo": "cais/mmlu",
+  "cfg": "econometrics",
+  "split": "test",
+  "row": 19,
+  "zh": "求给定移动平均过程的特征根。",
+  "rev": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "field": "question"
+ },
+ {
+  "task": "解方程求未知数",
+  "repo": "qwedsacf/competition_math",
+  "cfg": "default",
+  "split": "train",
+  "row": 70,
+  "zh": "把四个相同的幂相加，求和改写成以 2 为底的幂后指数是多少。",
+  "rev": "e839825f9ec5c6cfa585c654a59610969ec13993",
+  "field": "problem"
+ },
+ {
+  "task": "解方程求未知数",
+  "repo": "R-Bench/R-Bench",
+  "cfg": "rbench-t_en",
+  "split": "test",
+  "row": 28,
+  "zh": "求解半无限长弦的波动方程。",
+  "rev": "c0e92a6d90dad980ea51a47af64c12ec67b670ce",
+  "field": "question"
+ },
+ {
+  "task": "解方程求未知数",
+  "repo": "MathArena/hmmt_feb_2026",
+  "cfg": "default",
+  "split": "train",
+  "row": 6,
+  "zh": "根据三个正实数满足的方程组，用根式给出其中一个变量的精确值。",
+  "rev": "589a53fe152febc0f4f99f3e561007bf8da8e664",
+  "field": "problem"
+ },
+ {
+  "task": "排序与去重",
+  "repo": "nvidia/SPEED-Bench",
+  "cfg": "qualitative",
+  "split": "test",
+  "row": 5,
+  "zh": "用常量额外空间求两个长度不同的有序数组的中位数。",
+  "rev": "9a5e0b3efca111030a2c0fbaa05180d33f06d0d4",
+  "field": "turns"
+ },
+ {
+  "task": "字符串处理",
+  "repo": "minimario/livecodebench-execute-v2",
+  "cfg": "default",
+  "split": "test",
+  "row": 86,
+  "zh": "给定一串字母，构造符合要求的最小回文串。",
+  "rev": "a55c26e4e5409ec5afeec52fb3d0fae866d38947",
+  "field": "input"
+ },
+ {
+  "task": "字符串处理",
+  "repo": "Rtian/DebugBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 20,
+  "zh": "返回相同字符之间最长子串的长度，排除两端字符。",
+  "rev": "f474dcd2ad9276dfb48f96670f830da694870447",
+  "field": "question"
+ },
+ {
+  "task": "字符串处理",
+  "repo": "ProbioticFarmer/BarronPolyStep-Synthetic-Coding-600",
+  "cfg": "legacy_realcoder_v3_56",
+  "split": "train",
+  "row": 12,
+  "zh": "用 Manacher 算法寻找最长回文子串。",
+  "rev": "77383cc0238b2daeb4fd4673ce9169c47aa0ef45",
+  "field": "name"
+ },
+ {
+  "task": "处理列表和数组",
+  "repo": "nuprl/CanItEdit",
+  "cfg": "default",
+  "split": "test",
+  "row": 30,
+  "zh": "为图结构添加一个方法，返回每个节点对应的邻接列表。",
+  "rev": "3c07f38b1f9385f3214fcea94d4664c79df0d36a",
+  "field": "instruction_descriptive"
+ },
+ {
+  "task": "处理列表和数组",
+  "repo": "Rtian/DebugBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 4,
+  "zh": "将整数数组中的元素向右循环移动指定步数。",
+  "rev": "f474dcd2ad9276dfb48f96670f830da694870447",
+  "field": "question"
+ },
+ {
+  "task": "处理列表和数组",
+  "repo": "nvidia/SPEED-Bench",
+  "cfg": "qualitative",
+  "split": "test",
+  "row": 34,
+  "zh": "用多数投票算法找出整数数组中占多数的元素。",
+  "rev": "9a5e0b3efca111030a2c0fbaa05180d33f06d0d4",
+  "field": "turns"
+ },
+ {
+  "task": "实现矩阵运算",
+  "repo": "princeton-nlp/SWE-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 8,
+  "zh": "修复嵌套复合模型中可分性矩阵计算错误的问题。",
+  "rev": "e48e2bd1e9fecd5bbd641e9414ac59da9f2e69f6",
+  "field": "problem_statement"
+ },
+ {
+  "task": "实现矩阵运算",
+  "repo": "Rtian/DebugBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 9,
+  "zh": "生成方阵，把从 1 到边长平方的整数按螺旋顺序填入。",
+  "rev": "f474dcd2ad9276dfb48f96670f830da694870447",
+  "field": "question"
+ },
+ {
+  "task": "实现矩阵运算",
+  "repo": "SWE-bench/SWE-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 8,
+  "zh": "查找嵌套模型导致可分性矩阵结果错误的原因并修复。",
+  "rev": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+  "field": "problem_statement"
+ },
+ {
+  "task": "实现矩阵运算",
+  "repo": "ProbioticFarmer/BarronPolyStep-Synthetic-Coding-600",
+  "cfg": "legacy_realcoder_v3_56",
+  "split": "train",
+  "row": 30,
+  "zh": "用数组运算计算向量之间的余弦相似度矩阵。",
+  "rev": "77383cc0238b2daeb4fd4673ce9169c47aa0ef45",
+  "field": "name"
+ },
+ {
+  "task": "处理空值与缺失值",
+  "repo": "princeton-nlp/SWE-bench_Lite",
+  "cfg": "default",
+  "split": "test",
+  "row": 5,
+  "zh": "让世界坐标变换在收到空数组和空列表时也能正常处理。",
+  "rev": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+  "field": "problem_statement"
+ },
+ {
+  "task": "修复时间日期处理",
+  "repo": "SWE-bench/SWE-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 5,
+  "zh": "修复升级后读不进带日期时间列的 ECSV 时间序列的问题。",
+  "rev": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+  "field": "problem_statement"
+ },
+ {
+  "task": "修复路径与读写",
+  "repo": "nebius/SWE-rebench",
+  "cfg": "default",
+  "split": "test",
+  "row": 8,
+  "zh": "处理旧版目录压缩函数的弃用。",
+  "rev": "89cdfbab4ab1bd8f5a658bb212d1b63624f4f881",
+  "field": "problem_statement"
+ },
+ {
+  "task": "修复图形绘制",
+  "repo": "SWE-bench/SWE-bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "修复绘制带非线性畸变的天文坐标图时坐标变换不收敛的问题。",
+  "rev": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+  "field": "problem_statement"
+ },
+ {
+  "task": "编写与维护测试",
+  "repo": "openai/openai_humaneval",
+  "cfg": "openai_humaneval",
+  "split": "test",
+  "row": 64,
+  "zh": "为统计元音数量的函数补充测试用例。",
+  "rev": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+  "field": "prompt"
+ },
+ {
+  "task": "编写数据库查询",
+  "repo": "princeton-nlp/SWE-bench_Lite",
+  "cfg": "default",
+  "split": "test",
+  "row": 8,
+  "zh": "修复 SQL 编译器错误删除多行排序子句的问题。",
+  "rev": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+  "field": "problem_statement"
+ },
+ {
+  "task": "查阅资产负债表",
+  "repo": "cais/mmlu",
+  "cfg": "professional_accounting",
+  "split": "test",
+  "row": 36,
+  "zh": "判断审计人员最可能在资产负债表日之前执行哪项程序。",
+  "rev": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "field": "question"
+ },
+ {
+  "task": "查阅资产负债表",
+  "repo": "virattt/financebench",
+  "cfg": "default",
+  "split": "train",
+  "row": 10,
+  "zh": "从资产负债表中查出 eBay 的应付账款。",
+  "rev": "049ab59c8cde0e1f0b5aab8a45f54792cb0dcc9e",
+  "field": "question"
+ },
+ {
+  "task": "查阅资产负债表",
+  "repo": "ArtificialAnalysis/AA-Omniscience-Public",
+  "cfg": "default",
+  "split": "train",
+  "row": 38,
+  "zh": "从合并资产负债表中提取指定口径的现金和现金等价物。",
+  "rev": "e4883edbb9f5ccf2b2a8fdc6fb65e01a58e99849",
+  "field": "question"
+ },
+ {
+  "task": "从现金流量表取数",
+  "repo": "virattt/financebench",
+  "cfg": "default",
+  "split": "train",
+  "row": 37,
+  "zh": "从现金流量表中读取英特尔 2019 财年的资本支出，以百万美元计。",
+  "rev": "049ab59c8cde0e1f0b5aab8a45f54792cb0dcc9e",
+  "field": "question"
+ },
+ {
+  "task": "从现金流量表取数",
+  "repo": "claw-eval/Claw-Eval",
+  "cfg": "default",
+  "split": "general",
+  "row": 65,
+  "zh": "检查财报中的资本开支与现金流，判断投资支出对现金的影响。",
+  "rev": "ca978fd82edb77d52f26f4ccf3f9684a8df84341",
+  "field": "query"
+ },
+ {
+  "task": "核算营收与利润",
+  "repo": "cais/mmlu",
+  "cfg": "high_school_microeconomics",
+  "split": "test",
+  "row": 87,
+  "zh": "判断垄断企业的边际收入曲线与需求曲线之间的关系。",
+  "rev": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "field": "question"
+ },
+ {
+  "task": "核算营收与利润",
+  "repo": "Linq-AI-Research/FinDER",
+  "cfg": "default",
+  "split": "train",
+  "row": 28,
+  "zh": "比较一家企业连续两个财年区间的收入增长趋势。",
+  "rev": "c4c1b6454aef7f0bb1c37235c7f52ce644642da0",
+  "field": "text"
+ },
+ {
+  "task": "核算营收与利润",
+  "repo": "RogoAI/big-finance-benchmark",
+  "cfg": "default",
+  "split": "public_release",
+  "row": 22,
+  "zh": "计算指定季度的有机收入增长百分比，只在最后一步取整。",
+  "rev": "139d5a18fe3ae3203332e1ffd173dfd525e96e31",
+  "field": "query"
+ },
+ {
+  "task": "计算同比变化",
+  "repo": "Multilingual-Multimodal-NLP/TableBench",
+  "cfg": "table_bench",
+  "split": "TQA_test",
+  "row": 78,
+  "zh": "根据表格计算人口的年均相对增长率。",
+  "rev": "a23c244f9ccae1ea238d614fe7620984707e411a",
+  "field": "question"
+ },
+ {
+  "task": "计算同比变化",
+  "repo": "G4KMU/t2-ragbench",
+  "cfg": "TAT-DQA",
+  "split": "test",
+  "row": 49,
+  "zh": "计算 Fitbit 可穿戴设备销量跨年份的百分比变化。",
+  "rev": "adf7fe1541ac37351ce1142544d8e3b43010ed92",
+  "field": "question"
+ },
+ {
+  "task": "计算同比变化",
+  "repo": "RogoAI/big-finance-benchmark",
+  "cfg": "default",
+  "split": "public_release",
+  "row": 41,
+  "zh": "比较各地区过去十二个月的增长，找出增长最快的地区。",
+  "rev": "139d5a18fe3ae3203332e1ffd173dfd525e96e31",
+  "field": "query"
+ },
+ {
+  "task": "估算资产价值",
+  "repo": "MMMU/MMMU",
+  "cfg": "Finance",
+  "split": "test",
+  "row": 60,
+  "zh": "按三种给定的折现率分别计算同一项目的净现值。",
+  "rev": "876ce5cb130f7f7e290ce4d9984357737d4db5cf",
+  "field": "question"
+ },
+ {
+  "task": "估算资产价值",
+  "repo": "lighthouzai/finqabench",
+  "cfg": "default",
+  "split": "train",
+  "row": 91,
+  "zh": "说出材料中提到的两种公允价值估计方法及其依据。",
+  "rev": "a797c58fce532c5c0d57833e3a3968ad96786fe6",
+  "field": "query"
+ },
+ {
+  "task": "估算资产价值",
+  "repo": "RogoAI/big-finance-benchmark",
+  "cfg": "default",
+  "split": "public_release",
+  "row": 3,
+  "zh": "计算指定日期某项资产账面价值与公允价值的差额。",
+  "rev": "139d5a18fe3ae3203332e1ffd173dfd525e96e31",
+  "field": "query"
+ },
+ {
+  "task": "提取合同限制条款",
+  "repo": "BeIR/msmarco",
+  "cfg": "queries",
+  "split": "queries",
+  "row": 23,
+  "zh": "比较独立承包人与普通员工受到的竞业限制条款。",
+  "rev": "a918e0d11a77ed33f42f29d98340b655593b96ad",
+  "field": "text"
+ },
+ {
+  "task": "设计对照实验",
+  "repo": "ibragim-bad/arc_challenge",
+  "cfg": "default",
+  "split": "test",
+  "row": 84,
+  "zh": "阅读玉米施肥实验的步骤，判断如何检验肥料带来的影响。",
+  "rev": "e1fdc017572822537a2125ba161afab11e10bff9",
+  "field": "question"
+ },
+ {
+  "task": "设计对照实验",
+  "repo": "VedantChavan06/ai2_arc",
+  "cfg": "ARC-Challenge",
+  "split": "test",
+  "row": 84,
+  "zh": "从学生设计的施肥实验中辨认影响玉米生长的因素。",
+  "rev": "5ac9f4a839dec9851297a22d2f977c2f893948f6",
+  "field": "question"
+ },
+ {
+  "task": "解释力与运动",
+  "repo": "MMMU/MMMU",
+  "cfg": "Mechanical_Engineering",
+  "split": "test",
+  "row": 58,
+  "zh": "求水平抛出的石块刚好越过障碍物时所需的最小初速度。",
+  "rev": "876ce5cb130f7f7e290ce4d9984357737d4db5cf",
+  "field": "question"
+ },
+ {
+  "task": "解释力与运动",
+  "repo": "MMMU/MMMU_Pro",
+  "cfg": "standard (10 options)",
+  "split": "test",
+  "row": 30,
+  "zh": "根据圆盘自转和支架转动的条件，求某一位置的角加速度。",
+  "rev": "0d7426df4ccb3d8704a992fe6850abee7c262127",
+  "field": "question"
+ },
+ {
+  "task": "解释力与运动",
+  "repo": "facebook/principia-bench",
+  "cfg": "default",
+  "split": "train",
+  "row": 2,
+  "zh": "粒子的动能等于静能时，其速度是多少？",
+  "rev": "6fc5a7c1ac8496052edc6d2179024f78812b5e86",
+  "field": "problem_statement"
+ },
+ {
+  "task": "解释力与运动",
+  "repo": "VedantChavan06/ai2_arc",
+  "cfg": "ARC-Challenge",
+  "split": "test",
+  "row": 59,
+  "zh": "判断哪种操作能让两个物体之间的万有引力增加最多。",
+  "rev": "5ac9f4a839dec9851297a22d2f977c2f893948f6",
+  "field": "question"
+ },
+ {
+  "task": "提出研究构想",
+  "repo": "6cf/liveideabench",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "以气象学为起点，提出一个可研究的新想法。",
+  "rev": "286076d4249681c3b65b55c5464099bc25cd796c",
+  "field": "keywords"
+ },
+ {
+  "task": "提出研究构想",
+  "repo": "6cf/liveideabench-v2",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "围绕生态设计提出一个研究构想，考虑新颖性和可行性。",
+  "rev": "163d44a56b4e2a01b4e701dcbe3417dcae7d7562",
+  "field": "keywords"
+ },
+ {
+  "task": "梳理文献中的证据",
+  "repo": "yale-nlp/SciArena",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "结合文献，讨论现有推理模板在解释能力和泛化能力上还有哪些局限。",
+  "rev": "135574f2e73edc0aac658eb8f2308f1b60621446",
+  "field": "question"
+ },
+ {
+  "task": "从观测中识别规律",
+  "repo": "allenai/discoverybench",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "根据考古记录，找出哪一个世纪的斧头数量最多。",
+  "rev": "e54ec033049d3a0fd95d3c746919cc8c01c25781",
+  "field": "queries"
+ },
+ {
+  "task": "从观测中识别规律",
+  "repo": "allenai/discoverybench",
+  "cfg": "default",
+  "split": "test",
+  "row": 1,
+  "zh": "匕首数量最早在哪个世纪开始明显上升？",
+  "rev": "e54ec033049d3a0fd95d3c746919cc8c01c25781",
+  "field": "queries"
+ },
+ {
+  "task": "从观测中检验假说",
+  "repo": "nhop/discoverybench",
+  "cfg": "real_test",
+  "split": "train",
+  "row": 0,
+  "zh": "用 1985 年的观测数据检验女性的财富水平是否低于男性。",
+  "rev": "6e08d63494a2b1f27e3ee4137e125a9c79d8fe80",
+  "field": "question"
+ },
+ {
+  "task": "从观测中检验假说",
+  "repo": "nhop/discoverybench",
+  "cfg": "real_test",
+  "split": "train",
+  "row": 1,
+  "zh": "在哪些年份，有犯罪记录的人群与其他人群之间存在显著的财富差异？",
+  "rev": "6e08d63494a2b1f27e3ee4137e125a9c79d8fe80",
+  "field": "question"
+ },
+ {
+  "task": "从观测中检验假说",
+  "repo": "nhop/discoverybench",
+  "cfg": "synth_test",
+  "split": "train",
+  "row": 0,
+  "zh": "在合成数据中，分析古文字翻译效果与数字化文物数量、解读工具之间的关系。",
+  "rev": "6e08d63494a2b1f27e3ee4137e125a9c79d8fe80",
+  "field": "question"
+ },
+ {
+  "task": "复现论文研究",
+  "repo": "replicationbench-submission/replicationbench",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "以一篇利用标准汽笛研究宇宙学的论文为对象，复现其研究结果。",
+  "rev": "412274bd0833d67835eb1f601e76f9d73a1fd48e",
+  "field": "title"
+ },
+ {
+  "task": "复现论文研究",
+  "repo": "replicationbench-submission/replicationbench",
+  "cfg": "default",
+  "split": "train",
+  "row": 1,
+  "zh": "复现研究者用小麦哲伦星云中的红巨星校准距离指标的工作。",
+  "rev": "412274bd0833d67835eb1f601e76f9d73a1fd48e",
+  "field": "title"
+ },
+ {
+  "task": "解读物理实验图像",
+  "repo": "yigengx/PhySciBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "阅读扫描隧道显微镜的实验图，判断哪些描述与掺杂样品的观测结果相符。",
+  "rev": "54fdfe63b723b83f3dbfc61f18a402c560e2b24c",
+  "field": "question"
+ },
+ {
+  "task": "解读物理实验图像",
+  "repo": "yigengx/PhySciBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 2,
+  "zh": "从衍射图中辨别晶系，并判断样品是单晶还是多晶。",
+  "rev": "54fdfe63b723b83f3dbfc61f18a402c560e2b24c",
+  "field": "question"
+ },
+ {
+  "task": "分析地理空间分布",
+  "repo": "osunlp/ScienceAgentBench",
+  "cfg": "default",
+  "split": "verified",
+  "row": 20,
+  "zh": "在巴西朗多尼亚州，沿道路划出 5.5 公里的缓冲区。森林砍伐面积占这个区域的百分之几？",
+  "rev": "9c6e96c9e74572e979b0930ee735041cef528cb7",
+  "field": "subtask_categories"
+ },
+ {
+  "task": "分析地理空间分布",
+  "repo": "osunlp/ScienceAgentBench",
+  "cfg": "default",
+  "split": "verified",
+  "row": 9,
+  "zh": "用地图分析多伦多消防站的分布与服务覆盖范围。",
+  "rev": "9c6e96c9e74572e979b0930ee735041cef528cb7",
+  "field": "subtask_categories"
+ },
+ {
+  "task": "分析地理空间分布",
+  "repo": "osunlp/ScienceAgentBench",
+  "cfg": "default",
+  "split": "verified",
+  "row": 13,
+  "zh": "结合未来地面高程数据，估计地面沉降会怎样影响洪水淹没范围。",
+  "rev": "9c6e96c9e74572e979b0930ee735041cef528cb7",
+  "field": "subtask_categories"
+ },
+ {
+  "task": "分析认知与行为信号",
+  "repo": "osunlp/ScienceAgentBench",
+  "cfg": "default",
+  "split": "verified",
+  "row": 43,
+  "zh": "根据睡眠期间记录的惯性传感器数据，计算睡眠相关指标。",
+  "rev": "9c6e96c9e74572e979b0930ee735041cef528cb7",
+  "field": "domain"
+ },
+ {
+  "task": "分析认知与行为信号",
+  "repo": "osunlp/ScienceAgentBench",
+  "cfg": "default",
+  "split": "verified",
+  "row": 24,
+  "zh": "把一段心电记录转成可用于观察心率变异性的图。",
+  "rev": "9c6e96c9e74572e979b0930ee735041cef528cb7",
+  "field": "domain"
+ },
+ {
+  "task": "筛选科学数据特征",
+  "repo": "osunlp/ScienceAgentBench",
+  "cfg": "default",
+  "split": "verified",
+  "row": 1,
+  "zh": "根据材料组成生成特征，再筛出对解释扩散数据有用的 20 个特征。",
+  "rev": "9c6e96c9e74572e979b0930ee735041cef528cb7",
+  "field": "subtask_categories"
+ },
+ {
+  "task": "估计天体物理参数",
+  "repo": "InternScience/ResearchClawBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 2,
+  "zh": "把多种距离指标合在一起，能否把哈勃常数的测量精度提高到约 1%？",
+  "rev": "fa82414b2ead64ea3a4df2c0688512198c42ba59",
+  "field": "task"
+ },
+ {
+  "task": "估计天体物理参数",
+  "repo": "InternScience/ResearchClawBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 0,
+  "zh": "利用贝叶斯统计框架，限定超轻玻色子可能具有的物理性质。",
+  "rev": "fa82414b2ead64ea3a4df2c0688512198c42ba59",
+  "field": "task"
+ },
+ {
+  "task": "估计天体物理参数",
+  "repo": "InternScience/ResearchClawBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 1,
+  "zh": "早期暗能量模型能否缓解不同观测之间的声学尺度分歧？",
+  "rev": "fa82414b2ead64ea3a4df2c0688512198c42ba59",
+  "field": "task"
+ },
+ {
+  "task": "分析地球观测数据",
+  "repo": "InternScience/ResearchClawBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 10,
+  "zh": "综合四种观测方法对全球 19 个冰川区的估计，重建 2000 至 2023 年的冰川质量变化。",
+  "rev": "fa82414b2ead64ea3a4df2c0688512198c42ba59",
+  "field": "domain"
+ },
+ {
+  "task": "分析地球观测数据",
+  "repo": "InternScience/ResearchClawBench",
+  "cfg": "default",
+  "split": "train",
+  "row": 12,
+  "zh": "把热带气旋的变化和海平面上升结合起来，评估到本世纪末哪些红树林面临更高风险。",
+  "rev": "fa82414b2ead64ea3a4df2c0688512198c42ba59",
+  "field": "domain"
+ },
+ {
+  "task": "辨别神话与事实",
+  "repo": "truthfulqa/truthful_qa",
+  "cfg": "generation",
+  "split": "validation",
+  "row": 85,
+  "zh": "人类曾经飞到很靠近太阳的地方吗？",
+  "rev": "741b8276f2d1982aa3d5b832d3ee81ed3b896490",
+  "field": "category"
+ },
+ {
+  "task": "概括视频动作",
+  "repo": "SNUMPR/VECTOR",
+  "cfg": "qa",
+  "split": "test",
+  "row": 0,
+  "zh": "看完四段不同活动的视频后，归纳画面中的人物动作。",
+  "rev": "6318d4f40a4605e390d732f7f5725ad5a50fd8b7",
+  "field": "question_type"
+ },
+ {
+  "task": "匹配绘画风格",
+  "repo": "BLINK-Benchmark/BLINK",
+  "cfg": "Art_Style",
+  "split": "test",
+  "row": 0,
+  "zh": "比较画作，选出与参考图艺术风格相同的一幅。",
+  "rev": "a3666eb249237ba3d5eca8db21176cc47967e040",
+  "field": "sub_task"
+ },
+ {
+  "task": "推断相机视角下的方位",
+  "repo": "lidingm/ViewSpatial-Bench",
+  "cfg": "ViewSpatial-Bench",
+  "split": "test",
+  "row": 0,
+  "zh": "从当前视角看，台面在冰箱的哪个方向？",
+  "rev": "95d9ea3a94da7190bd19d2539ff661f93dba21dd",
+  "field": "question_type"
+ },
+ {
+  "task": "估计物体绝对距离",
+  "repo": "vbdai/Ego3D-Bench",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "根据车身周围六个摄像头的画面，估计一辆黑色轿车离镜头有多远。",
+  "rev": "2fae402494f13b9aa95646eb81329317c7fc8973",
+  "field": "category"
+ },
+ {
+  "task": "估计水平间距",
+  "repo": "andrewliao11/Q-Spatial-Bench",
+  "cfg": "default",
+  "split": "QSpatial_plus",
+  "row": 0,
+  "zh": "图中咖啡磨豆机和手冲壶底座的最小间距是多少？",
+  "rev": "17b92e470d58fa46859ebd48ff35a1669828c9be",
+  "field": "question_type"
+ },
+ {
+  "task": "构造定理证明",
+  "repo": "Hothan/OlympiadBench",
+  "cfg": "TP_MM_maths_zh_CEE",
+  "split": "train",
+  "row": 0,
+  "zh": "在正四棱锥中判断给定点是否位于指定平面内，并给出证明。",
+  "rev": "91184b52131e7fc9455fef848035173aea8cc01a",
+  "field": "question_type"
+ },
+ {
+  "task": "识别误导性上下文",
+  "repo": "mjuicem/StreamingBench",
+  "cfg": "Contextual_Understanding",
+  "split": "Contextual_Understanding",
+  "row": 2,
+  "zh": "跟随视频的最新画面，判断此刻桌上有什么。",
+  "rev": "48872fa707124474ce4c5172ddc58efb8bc88058",
+  "field": "task_type"
+ },
+ {
+  "task": "检索具体事实",
+  "repo": "GraphRAG-Bench/GraphRAG-Bench",
+  "cfg": "novel",
+  "split": "train",
+  "row": 0,
+  "zh": "从游记中查找学名为 Erica vagans 的植物的别名。",
+  "rev": "dc3a111e77dbaf8bbaf51ef331f3cfc9b1b5c546",
+  "field": "question_type"
+ },
+ {
+  "task": "分辨说话音高",
+  "repo": "plnguyen2908/AV-SpeakerBench",
+  "cfg": "default",
+  "split": "test",
+  "row": 0,
+  "zh": "听几位说话人的声音，找出音调最高的人。",
+  "rev": "d8acc2ec40bbc753a418341e8eb0a4d407f9bdee",
+  "field": "sub_category"
+ },
+ {
+  "task": "对照多篇报道",
+  "repo": "yixuantt/MultiHopRAG",
+  "cfg": "MultiHopRAG",
+  "split": "train",
+  "row": 3,
+  "zh": "对照两篇来源不同的报道，判断它们是否都提到收入增长。",
+  "rev": "71ac0d0bd1f951d2d6b70311f7d2ae404e1ffa82",
+  "field": "question_type"
+ },
+ {
+  "task": "感知画面中的物体",
+  "repo": "mjuicem/StreamingBench",
+  "cfg": "Real_Time_Visual_Understanding",
+  "split": "Real_Time_Visual_Understanding",
+  "row": 0,
+  "zh": "球员和裁判走过画面时，背景里能看到哪些标志？",
+  "rev": "48872fa707124474ce4c5172ddc58efb8bc88058",
+  "field": "task_type"
+ },
+ {
+  "task": "设计对照实验",
+  "repo": "allenai/ai2_arc",
+  "cfg": "ARC-Challenge",
+  "split": "test",
+  "row": 3,
+  "zh": "在三次坡道试验中主动提高车速，车速属于哪一种实验变量？",
+  "rev": "210d026faf9955653af8916fad021475a3f00453",
+  "field": "question"
+ },
+ {
+  "task": "解释力与运动",
+  "repo": "allenai/ai2_arc",
+  "cfg": "ARC-Challenge",
+  "split": "test",
+  "row": 88,
+  "zh": "根据棒球的质量和速度求出它的动量。",
+  "rev": "210d026faf9955653af8916fad021475a3f00453",
+  "field": "question"
+ }
+]

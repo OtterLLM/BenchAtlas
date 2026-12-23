@@ -1,0 +1,8 @@
+# Exact versions the pipeline was run with. The website itself needs only Python's standard library.
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.8.0
+onnxruntime==1.32.0
+tokenizers==0.21.1
+pyarrow==22.0.0
+requests==2.32.4

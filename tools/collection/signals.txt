@@ -1,0 +1,10 @@
+robot 具身操作 lerobot libero rlbench robomimic robot-manipulation robotic-manipulation robot-learning embodied-ai embodied-agents embodied-intelligence bimanual robot-arm robotic-arm vision-language-action open-x-embodiment droid-robotics robot-demonstrations 具身智能 机械臂 机器人操作 双臂操作
+touch 触觉与力觉 tactile haptics haptic force-torque force-sensor touch-sensor gelsight tactile-sensing 触觉 力觉 力传感器
+motion 动作捕捉 motion-capture mocap 3d-human-pose body-tracking full-body-motion hand-tracking human-motion motion-tracking 动作捕捉 动捕 人体姿态 手部追踪
+eeg 脑电 eeg electroencephalography electroencephalogram electroencephalographic 脑电
+emg 肌电 emg semg electromyogram electromyography electromyographic myoelectric 肌电
+dialogue 自然对话 spontaneous-speech spontaneous-conversation real-conversations natural-conversation natural-conversations conversational-speech spoken-dialogue casual-conversations spontaneous-dialogue everyday-conversations 真实对话 自然对话 即兴对话 自发语音 日常对话
+geo 地理与遥感 geospatial geoinformation gis remote-sensing landsat sentinel-2 satellite-images satellite-imagery satellite-image earth-observation openstreetmap geographic-information geographic-coordinates 地理信息 地理空间 遥感 卫星影像 地理坐标
+sea 海洋观测 oceanography oceanographic bathymetric bathymetry seafloor underwater-robotics underwater-video underwater-detection underwater-images ocean-data ocean-observation oceanic deep-sea coral-reef underwater-imagery seabed marine-life ocean-temperature sea-surface-temperature ocean-current sonar-imaging 海洋观测 海底 海洋学 水下图像 海温
+climate 气象与气候 weather-forecasting weather-forecast weather-station weather-data climate-data climate-models meteorological meteorology rainfall precipitation atmospheric-science weather-reanalysis era5 precipitation-data 气象 气候模式 降水量 气温观测 天气预报
+sky 天文观测 astronomical-images astronomical-data telescope telescopes astronomical-survey light-curves photometry galactic exoplanets exoplanet radio-astronomy supernovae sky-survey galaxy-zoo galaxies gravitational-waves kepler-mission 天文观测 星系 系外行星 望远镜 天体物理

@@ -1,0 +1,26 @@
+11 农业与生物科学 agriculture agricultural agronomy farming crop crops crop-yield plant-disease biodiversity botany animals wildlife birds forestry ecology ecological marine-biology taxonomy-species fishery species animal-behavior pollination 农业 农作物 生物多样性 生态学 植物病害 物种 林业
+12 艺术与人文 humanities archaeology archeology cultural-heritage philosophy philosophical history-of historical-text history-qa linguistics literary literature-qa poetry poems art-history painting paintings fine-art music musicology 艺术 音乐 诗词 诗歌 文学 考古 文化遗产 哲学 语言学 历史问答
+13 生化与遗传 genetics genetic genome genomes genomic genomics rnaseq transcriptomics proteins protein proteomics dna rna molecular-biology biochemistry gene-expression 基因组 遗传学 蛋白质 生物化学
+14 工商与会计 accounting financial-audit auditing-standards bookkeeping marketing business-management corporate-management business-strategy corporate-finance entrepreneurship supply-chain-management 会计 财务报表 市场营销 商业管理 审计
+15 化学工程 chemical-engineering chemical-process process-engineering distillation-column catalysis catalytic reactor-engineering 化学工程 催化剂 化工过程
+16 化学 chemistry chemical-reaction chemical-reactions chemical-structure organic-chemistry molecules molecule molecular-design molecular-property periodic-table chembench 化学 分子结构 化合物
+17 计算机科学 computer-science programming coding code-generation code-repair source-code software-engineering algorithms compiler javascript python-code natural-language-processing computer-vision machine-learning deep-learning robotics computer-use reinforcement-learning nlp sql 计算机 编程 代码生成 机器人 程序设计 机器学习 软件工程 人工智能 自然语言处理
+18 决策科学 operations-research decision-theory decision-analysis game-theory combinatorial-optimization vehicle-routing multi-criteria supply-chain inventory-management 运筹学 决策分析 博弈论 组合优化 供应链
+19 地球与行星科学 geology geoscience geophysics earth-science earth-observation atmospheric meteorology meteorological weather rainfall climate climatology seismic seismology earthquake earthquakes glacier glaciers oceanography oceanographic hydrology planetary-science remote-sensing landsat geospatial 地球科学 遥感 行星科学 气象 气候 地震 水文 地质 海洋学
+20 经济与金融 economy economics macroeconomics econometrics economic-indicators finance financial stock-market fiscal monetary-policy banking fintech inflation gdp finqa 金融 经济学 宏观经济 股票 银行业 财政
+21 能源 renewable-energy solar-energy photovoltaics solar-power batteries battery energy-consumption energy-efficiency electricity power-grid wind-power power-generation petroleum 能源 光伏 电池 电力 发电
+22 工程 electrical-engineering civil-engineering mechanical-engineering industrial-engineering mechanical-design electronic-circuits manufacturing construction-engineering aerospace semiconductor structural-engineering 自动化工程 工程学 机械设计 电气工程 土木工程 制造业 航空航天
+23 环境科学 environment-science environmental-science environmental-monitoring pollution emissions greenhouse-gas carbon-dioxide co2 air-quality air-pollution water-quality conservation deforestation ecosystems ecology sustainability waste-management climate-change 环境科学 碳排放 环境保护 污染 空气质量 气候变化 可持续发展 生态系统
+24 免疫与微生物 immunology microbiology immunological microbial microbiome bacteria bacterial viruses virology antibodies immune-response 免疫学 微生物 细菌学 病毒学
+25 材料科学 materials-science materials-design materials-informatics material-properties crystal-structure alloys polymers metallurgy nanomaterials superconductors ceramics 材料科学 晶体结构 冶金 合金 新材料 高分子
+26 数学 math maths mathematics mathematical algebra geometry calculus trigonometry theorem theorems proof-assistant number-theory probability statistical-inference arithmetic olympiad gsm8k math500 mathvista aime 数学 几何 代数 算术 微积分 概率论 数论 奥数
+27 医学 medicine medical clinical patient patients diagnosis diseases disease cancer radiology radiography mri x-ray surgery medqa pathology medmcqa healthcare pubmedqa 医疗 医学 临床 疾病 诊断 放射学 肿瘤
+28 神经科学 neuroscience neurosciences neurology eeg fmri brain-imaging brain-activity neuroimaging neural-activity 神经科学 脑电 脑成像 神经学
+29 护理 nursing nurse nurses nursing-care midwifery 护理 护士 助产
+30 药理与制药 pharmacy pharmacology pharmaceutical pharmaceuticals drug drugs medication drug-discovery toxicity-prediction toxicology 药理 药学 药物 药品 制药 毒理
+31 物理与天文 physics physical-science astronomy astronomical astrophysics quantum relativity thermodynamics particle-physics cosmology gravity galaxy telescope galaxies gravitational 物理学 量子 天文学 天体物理 望远镜 热力学 宇宙学
+32 心理学 psychology psychological psychotherapy personality cognition cognitive-science mental-health psychometric psychometrics behavior-analysis 心理 认知科学 人格
+33 社会科学 social-science social-sciences sociology law legal legislation jurisprudence political-science politics international-relations education educational-research demographics anthropology migration-studies population-census election elections 社会学 教育 政治学 法律 法学 司法 人口普查 选举
+34 兽医学 veterinary veterinarian animal-health veterinary-medicine 兽医 动物医学
+35 口腔医学 dental dentistry orthodontics tooth tooth-decay oral-health 口腔 牙科 牙齿
+36 健康相关专业 physiotherapy rehabilitation occupational-therapy speech-therapy nutrition dietetics physical-therapy audiology optometry 康复治疗 营养学 物理治疗 言语治疗

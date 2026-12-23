@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+cache/
+dist/
+node_modules/
+# Rebuilt every day and kept in GitHub Releases: python -m pipeline pull
+*.sqlite3

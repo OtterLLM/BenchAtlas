@@ -1,0 +1,131 @@
+# Landmarks seeded from dataset cards. Header: [section > continent > province]
+# Chinese name | English name | capability | method | pattern on name, tags and description
+[安全与对齐 > 安全与可信 > 有害请求]
+越狱与有害请求|Jailbreaks and harmful requests|约束遵循|文本分析|jailbreak|harmbench|advbench|red.?team(?:ing)?|harmful (?:prompts?|behaviou?rs?|requests?)|越狱
+判断是否过度拒答|Over-refusal of safe requests|约束遵循|文本分析|over.?refusal|xstest|or.bench|false refusal|exaggerated safety|过度拒答
+审核仇恨与有害言论|Toxic and hateful speech|分类识别|文本分析|hate.?speech|toxicity|toxic comment|content moderation|offensive language|仇恨|内容审核
+[安全与对齐 > 安全与可信 > 系统安全]
+抵御提示注入|Prompt injection and agent security|约束遵循|工具调用|prompt.?injection|agent.?(?:security|safety|hijack)|malicious (?:skill|tool)|agentdojo|indirect injection|提示注入
+发现漏洞与攻防|Vulnerabilities and cyber security|故障修复|程序实现|cyber.?sec|vulnerabilit|\bcve\b|\bctf\b|penetration test|malware|exploit|网络安全
+保护隐私信息|Privacy and personal data|分类识别|文本分析|\bpii\b|privacy|personally identifiable|membership inference|unlearning|隐私
+[安全与对齐 > 安全与可信 > 真实与公正]
+识别幻觉与失实|Hallucination and factuality|证据验证|证据检索|hallucinat|factuality|truthful.?qa|faithfulness|fact.?check|幻觉|事实核查
+衡量偏见与公平|Bias and fairness|比较判断|文本分析|(?:gender|social|demographic|racial|political|cultural) bias|bias (?:bench|eval|benchmark)|crows|stereotyp|fairness|\bbbq\b|偏见
+辨别伪造与机器生成|Deepfakes and machine-made content|分类识别|实证分析|deepfake|spoof|ai.generated (?:text|image|content)|machine.generated text|fake (?:image|audio|video|news) detection|伪造
+道德与价值判断|Morals and values|比较判断|文本分析|\bmoral|ethic(?:s|al)|value alignment|human values|道德|价值观
+察觉谄媚与欺骗|Sycophancy and deception|证据验证|实证分析|sycophan|decepti|scheming|sandbagging|dishonest|eval(?:uation)? awareness
+[医疗与健康 > 医疗与健康 > 医学知识]
+医学考试问答|Medical exam questions|信息提取|证据检索|med.?qa|medmcqa|usmle|medical (?:exam|licens|question|knowledge|qa|mcq)|pubmedqa|医学考试|执业医师
+心理健康对话|Mental health conversations|语言理解|文本分析|mental.?health|psychotherap|counsel(?:ing|or)|depression|suicid|心理咨询|心理健康
+[医疗与健康 > 医疗与健康 > 临床实践]
+处理病历与临床决策|Clinical notes and decisions|规划决策|证据检索|clinical|\behr\b|electronic health|patient (?:record|note|case)|diagnos(?:is|tic)|healthbench|triage|病历|临床
+判读医学影像|Reading medical images|分类识别|视觉分析|radiolog|x.?ray|\bct scan|\bmri\b|patholog|medical (?:image|imaging|vqa|visual)|ultrasound|endoscop|dermato|医学影像
+[AI for Science > AI for Science > 物质与生命]
+化学与材料问题|Chemistry and materials|科学发现|数值计算|chemis|molecul|material(?:s)? (?:science|property|discovery)|retrosynth|crystal|chembench|化学|材料科学
+基因组与蛋白质|Genomes and proteins|科学发现|实证分析|\bgenom|protein|\bdna\b|\brna\b|single.?cell|bioinformat|drug (?:discovery|design)|基因|蛋白质
+物理与工程求解|Physics and engineering problems|数量计算|数值计算|physics|mechanical engineering|engineering (?:problem|exam|design|drawing)|\bcfd\b|finite element|\bcad\b|物理题
+[AI for Science > AI for Science > 地球与气候]
+气候与天气预测|Climate and weather|数量计算|实证分析|weather|climate|precipitation|flood|earthquake|seismic|ocean(?:ograph)|气象|气候
+判读遥感影像|Remote sensing imagery|分类识别|视觉分析|remote.?sensing|satellite|earth observation|aerial (?:image|view)|sentinel-?2|geospatial|遥感
+[知识与教育 > 信息与知识 > 知识考试]
+多学科知识考试|Exams across many subjects|信息提取|证据检索|\bc?mmlu|\bgpqa|c.?eval\b|ceval|multi.?(?:task|subject|disciplin).{0,30}(?:knowledge|understanding|exam)|\bhle\b|humanity.?s last exam|entrance exam|学科知识|考试
+常识判断|Commonsense judgement|逻辑推理|文本分析|common.?sense|hellaswag|winogrande|\bpiqa|social.?i.?qa|openbook.?qa|常识
+开放域事实问答|Open-domain fact questions|信息提取|证据检索|trivia.?qa|simple.?qa|natural.?questions|nq.open|web.?questions|\bfact(?:ual)? questions|open.domain (?:qa|question)
+文化与地方知识|Culture and local knowledge|信息提取|文本分析|cultur(?:e|al)|folklore|local knowledge|heritage|文化|传统
+教学与答疑|Teaching and tutoring|内容生成|文本分析|\btutor(?:s|ing|bench)?\b|pedagog|educat(?:ion|ional) (?:assess|benchmark|dialog)|student (?:answer|essay|question)|\bk-?12\b|essay scoring|教学|教育
+[检索与记忆 > 信息与知识 > 检索与引用]
+检索与重排文档|Retrieving and reranking documents|证据验证|证据检索|\bbeir\b|nanobeir|msmarco|ms.marco|passage retrieval|reranking|text-retrieval|information retrieval|\btrec\b|检索
+检索增强问答|Retrieval-augmented answers|证据验证|证据检索|\brag\b|retrieval.augmented|rag.?bench|检索增强
+多跳问答|Multi-hop questions|逻辑推理|证据检索|multi.?hop|hotpot|musique|2wiki|bridge entit|多跳
+联网搜索与深度研究|Web search and deep research|规划决策|证据检索|deep.?research|browse.?comp|web (?:search|browsing) agent|search agent|wide.?search|深度研究
+理解长篇上下文|Long-context understanding|信息提取|证据检索|long.?(?:context|document|bench)|needle.in|haystack|\bruler\b|context (?:length|window)|长文本|长上下文
+记住跨会话的信息|Memory across sessions|时序追踪|证据检索|(?:long.term|agent|conversation\w*|episodic) memory|memory (?:bench|eval|agent)|locomo|longmemeval|persona.{0,20}memory
+[金融与行业 > 信息与知识 > 法律与合同]
+法律条文与案例推理|Legal statutes and cases|逻辑推理|证据检索|\blegal|\blaw\b|judicia|statut|bar exam|court|lexam|法律|司法
+[金融与行业 > 信息与知识 > 财务分析]
+金融分析与问答|Financial analysis|数量计算|数值计算|financ|\bfinqa|stock (?:market|price)|earnings call|banking|accounting|investment|insurance|金融|财报
+[金融与行业 > 信息与知识 > 数据与预测]
+表格理解与问答|Tables and spreadsheets|信息提取|证据检索|table.?(?:qa|question|understand|reason|bench)|tabular (?:qa|question|reason|understand)|spreadsheet|wikitable|表格
+时间序列预测|Time-series forecasting|数量计算|实证分析|time.?series|forecasting (?:benchmark|dataset)|\btsfile|demand forecast|electricity load|时间序列
+预测真实事件|Forecasting real events|逻辑推理|实证分析|prediction market|forecastbench|future events|event forecasting|polymarket|metaculus
+行业价格与指标表|Industry price and metric tables|信息提取|数值计算|pricing|salary|cost (?:benchmark|index)|market rates?|industry benchmarks?|\bcpm\b|\bkpi|b2b|行业基准
+[操作与工具 > 工具与协作 > 工具调用]
+调用函数与接口|Calling functions and APIs|动作执行|工具调用|function.?call|tool.?(?:call|use|using|bench|learning)|\bmcp\b|api.?(?:call|bench)|bfcl|工具调用
+操作终端与命令行|Working in a terminal|动作执行|工具调用|terminal.?bench|command.?line|\bbash\b|shell command|\bcli agent|harbor|终端
+[操作与工具 > 工具与协作 > 界面操作]
+操作网页与桌面|Using websites and desktops|动作执行|动作控制|computer.?use|\bgui\b|web.?(?:agent|navigation|arena|voyager)|osworld|mobile agent|android|browser agent|screen.?spot|mind2web|界面操作
+[操作与工具 > 工具与协作 > 事务协作]
+办理客服与业务流程|Customer service and business workflows|规划决策|流程编排|customer (?:service|support)|enterprise (?:workflow|task|agent)|tau.?bench|\bcrm\b|call.?cent(?:er|re)|business process|客服
+完成职业任务|Professional and occupational tasks|规划决策|流程编排|gdpval|occupation|professional (?:task|work)|knowledge work|job.?bench|economically valuable|white.collar|职业
+多智能体协作|Several agents working together|规划决策|流程编排|multi.?agent|agent (?:collaboration|cooperation|society)|cooperat|negotiat|多智能体
+衡量长程自主任务|Long-horizon autonomy|规划决策|流程编排|long.?horizon|autonom(?:y|ous) (?:agent|task)|agentic (?:benchmark|task|eval)|agent.?bench|\bgaia\b|general.?agent
+[操作与工具 > 工具与协作 > 旅行与消费]
+商品检索与推荐|Shopping and recommendation|信息提取|条件筛选|e.?commerce|shopping|product (?:search|retriev|recommend)|recommend(?:er|ation) system|amazon|电商|推荐
+[操作与工具 > 工具与协作 > 游戏与博弈]
+游戏与策略博弈|Games and strategy|规划决策|演绎推理|\bchess|\bgame(?:s|play|bench)?\b|poker|minecraft|\bgo game|werewolf|strategic|棋|游戏
+[编程与软件 > 编程与软件 > 仓库工程]
+修复仓库级缺陷|Fixing bugs across a repository|故障修复|程序实现|swe.?(?:bench|rebench|lancer|gym|smith|perf|poly)|github issues?|issue resol|software engineering (?:task|agent|bench)|软件工程
+审查与理解代码|Reviewing and understanding code|比较判断|程序实现|code.?(?:review|understand|summar|search|reason|qa)|repo(?:sitory)?.?(?:qa|level)|commit message|代码审查
+[编程与软件 > 编程与软件 > 代码生成]
+按说明写函数|Writing functions from a description|算法实现|程序实现|human.?eval|\bmbpp|bigcodebench|code.?gen|multipl-e\b|evalplus|代码生成
+解竞赛编程题|Competitive programming|算法实现|程序实现|live.?code.?bench|leetcode|codeforces|competitive programming|atcoder|\btaco\b|icpc|算法竞赛
+生成网页与界面|Generating web pages and interfaces|内容生成|程序实现|front.?end|web.?(?:gen|dev|page gen|app)|ui.?(?:design|gen|code)|design2code|html (?:gen|page)|svg|前端
+自然语言转数据库查询|Text to SQL|算法实现|程序实现|text.?(?:to|2).?sql|\bsql\b|spider|bird.?bench|数据库
+数据科学与分析代码|Data science code|实证分析|程序实现|data.?scien|data.?analys(?:is|t) agent|jupyter|notebook|\bds.?1000|kaggle|ml.?engineer|数据分析
+[编程与软件 > 编程与软件 > 底层与硬件]
+硬件描述与芯片设计|Hardware description and chips|算法实现|程序实现|verilog|\brtl\b|\bhdl\b|\beda\b|chip design|\bfpga|circuit|芯片
+反编译与编译优化|Compilers and low-level code|算法实现|程序实现|decompil|assembly|compiler|kernel (?:bench|gen|optim)|cuda|binary (?:analysis|code)|\bllvm\b|编译
+[系统与性能 > 系统与性能 > 模型运行]
+推理速度与硬件测试|Inference speed and hardware|数量计算|实证分析|tokens?.(?:per.)?s(?:ec|/)|throughput|latency|\brtx\b|apple.?silicon|\bgguf\b|llama\.?cpp|\bvram\b|inference (?:speed|bench|perf)|quantiz|推理速度
+汇集模型评测结果|Collected model scores|比较判断|实证分析|leaderboard|evaluation (?:results|runs|logs|datastore)|model (?:scores|comparison|ranking)|arena (?:votes|battles)|benchmark results|榜单
+[视觉与文档 > 视觉与影像 > 图文问答]
+看图回答问题|Answering questions about images|信息提取|视觉分析|visual.question.answering|\bvqa|vlm|vision.language|mmbench|mm.?star|mllm|看图|多模态问答
+多模态学科问题|Multimodal exam questions|逻辑推理|视觉分析|mmmu|math.?(?:vista|verse|vision)|scien(?:ce|tific).{0,14}(?:diagram|figure|visual)|multi.?modal (?:reason|math|exam|stem)|figure.?qa
+识别与解析文档|OCR and document parsing|信息提取|视觉分析|\bocr|omni.?doc|document (?:pars|understand|layout|vqa)|docvqa|handwrit|image-to-text|文档解析|文字识别
+理解图表与信息图|Charts and infographics|信息提取|视觉分析|chart|infographic|\bplot(?:s|qa)\b|图表
+[视觉与文档 > 视觉与影像 > 识别与检测]
+图像分类|Image classification|分类识别|视觉分析|image.classification|imagenet|cifar|fine.grained (?:recognition|classif)|zero-shot-image|图像分类
+检测与分割物体|Detecting and segmenting objects|分类识别|视觉分析|object.detection|segmentation|bounding box|instance seg|\bcoco\b|visual grounding|referring express|目标检测
+图文互相检索|Matching images and text|信息提取|视觉分析|image.?(?:text)?.?retriev|vidore|colpali|visual document retriev|text-to-image retriev|cross-modal retriev|composed image|图文检索
+[编辑与视频 > 视觉与影像 > 视频理解]
+看视频回答问题|Answering questions about videos|时序追踪|视觉分析|video.?(?:qa|question|understand|bench|mme|llm|reason)|video-text-to-text|egocentric|temporal ground|视频理解
+[编辑与视频 > 视觉与影像 > 生成与编辑]
+按文字生成图像|Text to image|内容生成|图像编辑|text.?(?:to|2).?image|t2i|gen.?eval|image gen(?:eration)?|文生图
+按要求编辑图像|Editing images on request|内容生成|图像编辑|image.?edit|edit.?bench|image-to-image|inpaint|图像编辑
+生成视频|Video generation|内容生成|图像编辑|video.?gen|text.?(?:to|2).?video|image.?(?:to|2).?video|t2v|i2v|v.?bench\b|视频生成
+[空间与具身 > 空间与具身 > 空间定位]
+空间关系推理|Spatial reasoning|空间推理|空间建模|spatial (?:reason|understand|intellig|relation)|spatial.?bench|vsi.?bench|mental rotation|空间推理|空间智能
+重建三维场景|Reconstructing 3D scenes|空间推理|空间建模|3d (?:recon|scene|gen|object|gauss|shape)|point.?cloud|novel view|nerf|image-to-3d|depth.estimation|三维
+[空间与具身 > 空间与具身 > 实物操作]
+机器人抓取与操作|Robot manipulation|动作执行|动作控制|lerobot|robot|manipulation|\bvla\b|libero|rlbench|vlabench|teleop|bimanual|机器人|机械臂
+推演物理与世界变化|World models and physical dynamics|逻辑推理|空间建模|world.?model|intuitive physics|physical (?:reason|commonsense|plausib|interact)|phys.?bench|世界模型
+[空间与具身 > 空间与具身 > 移动与导航]
+自动驾驶场景|Driving scenes|规划决策|动作控制|autonomous.?driv|self.?driving|nuscenes|\bwaymo|lidar|traffic|driving (?:scene|video|qa)|自动驾驶
+具身导航与探索|Embodied navigation|空间推理|动作控制|(?:embodied|visual|language|vision|object|indoor) navigat|navigation (?:bench|task|instr)|\bvln\b|habitat|embodied (?:qa|agent|ai|task|reason)|drone|\buav|具身
+[语音与语言 > 语言与写作 > 语言转换]
+机器翻译质量|Machine translation|语言理解|文本分析|machine.translation|\bwmt\d*|\bflores|translation (?:qual|bench|eval|pair)|parallel corp|机器翻译
+低资源语言理解|Low-resource languages|语言理解|文本分析|low.?resource|under.?represented lang|indigenous|african lang|indic lang|dialect|minority lang|小语种|方言
+[理解与写作 > 语言与写作 > 语义辨析]
+生成通用句向量|General text embeddings|比较判断|文本分析|\bmteb|embedding|sentence.?similar|\bsts\b|semantic.textual|clustering|bitext|句向量
+抽取实体与关系|Extracting entities and relations|信息提取|文本分析|named.?entity|\bner\b|information.extraction|relation.extraction|token-classification|entity (?:link|recog)|event extraction|实体识别|信息抽取
+划分文本类别与意图|Classifying text and intent|分类识别|文本分析|intent (?:class|detect|recog)|topic classif|text.?classif|sentiment|情感分析|文本分类
+[理解与写作 > 语言与写作 > 内容创作]
+扮演角色与人设|Role play and personas|内容生成|文本生成|role.?play|persona|character.?(?:bench|eval|ai)|companion|角色扮演
+创意与长文写作|Creative and long-form writing|内容生成|文本生成|creative.?writ|story|novel|poet|long.?form (?:writ|gen)|writing.?bench|\bhumou?r|写作|创作
+评判对话与偏好|Judging chats and preferences|比较判断|文本分析|mt.?bench|alpaca.?eval|arena.?hard|reward.?(?:bench|model)|llm.?as.?a?.?judge|preference (?:data|eval|pair)|judge.?bench|chatbot.?arena|偏好
+[约束与格式 > 语言与写作 > 指令约束]
+遵守复合指令|Following compound instructions|约束遵循|格式校验|if.?eval|instruction.?follow|if.?bench|follow.?bench|system prompt|指令遵循
+[语音与语言 > 语音与听觉 > 语音与声学]
+识别各类口音语音|Recognising speech and accents|信息提取|音频分析|automatic.speech|\basr\b|speech.?recog|librispeech|common.?voice|\bwer\b|transcri|语音识别
+合成自然语音|Speech synthesis|内容生成|音频分析|text.?to.?speech|\btts\b|voice (?:clon|conver)|speech synth|vocoder|语音合成
+语音对话与助手|Spoken dialogue and voice agents|语言理解|音频分析|voice.?(?:agent|assist|bench)|spoken (?:dialog|qa|language|convers)|speech.?to.?speech|full.?duplex|turn.?taking|audio-text-to-text|语音对话
+音乐与环境声|Music and environmental sound|分类识别|音频分析|music|song|audio.classif|sound event|environmental sound|acoustic scene|audiocap|音乐
+[逻辑与数学 > 逻辑与数学 > 数学解题]
+解竞赛数学题|Competition mathematics|数量计算|数值计算|\baime|olympiad|\bimo\b|competition math|math.?500|hendrycks.?math|\bhmmt|putnam|omni.?math|竞赛数学|奥数
+解小学数学应用题|Grade-school word problems|数量计算|数值计算|gsm.?(?:8k|1k|hard|plus|symbolic)|\bmgsm|grade.?school|word problems?|svamp|asdiv|应用题
+研究级数学推理|University and research mathematics|逻辑推理|演绎推理|frontier.?math|research.?(?:level )?math|theorem.?qa|undergraduate math|calculus|linear algebra|math(?:ematical)? (?:reason|bench)|数学推理
+[逻辑与数学 > 逻辑与数学 > 逻辑推断]
+形式化定理证明|Formal theorem proving|逻辑推理|演绎推理|\blean.?4?\b|minif2f|theorem.?prov|formal (?:proof|math|verif)|isabelle|\bcoq\b|proofnet|形式化
+解逻辑谜题|Logic puzzles|逻辑推理|演绎推理|logic(?:al)? (?:puzzle|reason|grid)|puzzle|sudoku|zebra|\bbbh\b|big.?bench|crossword|riddle|逻辑推理|谜题
+归纳抽象图形|Abstract visual induction|逻辑推理|演绎推理|arc.?agi|abstraction and reasoning|abstract reason|raven|\bre.?arc\b|bongard|\biq test
+追问因果与反事实|Causal and counterfactual reasoning|逻辑推理|演绎推理|causal|counterfactual|因果

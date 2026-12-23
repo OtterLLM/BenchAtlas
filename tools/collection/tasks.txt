@@ -1,0 +1,161 @@
+# Task name | row evidence pattern | optional dataset or modality restriction | optional input field selection
+[日常协作]
+收件箱分流|inbox|classify.{0,18}emails?|triage.{0,12}(mail|messages)|收件箱|邮件分类|邮箱
+撰写邮件与回信|(?:draft|reply|respond|answer|send|write).{0,44}(?:e-?mail|reply|response to|message to)|email.{0,22}draft|回信|邮件.{0,10}草稿@@mt.bench|function.calling|ifeval|infobench|taskbench|gui.world|ifbench|truebench|smol.worldcup|claw|obliq|rhelm|showtellarena|multiverse
+协调会议时间|schedule a project sync|约.{0,30}同步会|(?:schedule|arrange|reschedule|find|set up|book|move|create).{0,55}(?:meeting|appointment|interview|time slot|calendar event)|calendar.{0,38}(?:schedule|meeting|free time|availability)|约.{1,15}开.{0,6}会|会议时间@@taskbench|infobench|claw|showtellarena|s2s.agent|multiverse|enterpriseops|ict
+整理待办事项|to.do list|task list|task tracker|action items|待办|任务清单@@infobench|gdpval|claw|obliq|rhelm
+改签或退订机票|(?:cancel|refund|change|rebook|modif|updat|reschedule).{0,95}(?:flight|airline|passenger|ticket)|(?:flight|airline).{0,95}(?:cancel|refund|reschedule|rebook|chang)|改签|退票@@apigen|eva.bench|vibe|appsci|multiverse|callcenter
+组合出行方案|itinerary|plan.{0,45}(?:trip to|travel route|travel plan|vacation to)|旅行计划|旅游攻略|行程规划
+查询航班与票价|(?:find|check|look for|search|book|cheapest|available).{0,75}flights?\b|flight (?:time|status|price|schedule)|航班@@taskbench|assistantbench|when2call|apigen|webclick|truebench|callcenter|eva.bench|audio.fc|appsci
+跟踪订单状态|order (?:status|tracking)|check.{0,30}(?:delivery|shipment|order status)|track.{0,15}(?:order|shipment|package)|订单状态|查.{0,10}物流
+处理退货退款|refund|退货|退款@@wixqa|appsci|showtellarena|claw|customer|gdpval|callcenter|truebench
+比价与筛选商品|cheapest|lowest price|compare.{0,22}prices|price range|性价比|比价@@placesapi|function.calling|assistantbench|agentsynth|truebench|showtellarena|appsci
+[操作与工具]
+定位界面控件|click\b|tap on|checkbox|button|menu|select.{0,20}(?:date|tab)|minimize|点击|按钮@@screenspot|webclick|gui|android|uxinteract|browser|osworld|agentworld|tau2
+切换应用或窗口|(?:open|close|switch|minimize|launch).{0,28}(?:app|window|gallery|browser|tab|calculator)|打开.{0,15}(?:软件|应用|窗口)@@screenspot|webclick|gui|android|uxinteract|browser|osworld|agentworld
+按条件整理文件|(?:rename|move|copy|delete|find|locate|sort|organize|save).{0,42}(?:file|directory|folder)|(?:file|folder).{0,22}(?:directory|folder)|文件夹|移动文件@@agent|terminal.bench|uxinteract|pinchbench|screenspot|bigcodebench|gdpval|vibe|wixqa|mt.bench
+解压并检索内容|zip file|unzip|\.zip\b|tar\.gz|compressed archive|解压@@agent|terminal.bench|bigcodebench|gdpval
+设置设备参数|fan speed|color.temperature|set.{0,30}(?:brightness|volume|temperature|thermostat)|adjust.{0,30}(?:brightness|volume|temperature)|调节.{0,15}(?:温度|亮度|音量)@@screen|vibe|synthdcb|audio.fc
+澄清缺失参数|clarification.required|ask.for.clarification|missing.required|clarification.needed|missing.parameter|澄清问题
+执行前二次确认|confirmation.required|confirm.before|explicit confirmation|before (?:booking|sending|making a purchase)|征得.{0,8}同意@@audio.fc|tool|agent
+判断何时不调用工具|cannot_answer|no_function|irrelevant_function|irrelevant_tool@@when2call|function.calling|bfcl|tool
+将请求映射到工具链|.+@@microsoft/taskbench@@tool_steps
+编排表格操作|(?:create|build|update|excel|edit|modify|save|format).{0,62}(?:spreadsheet|workbook|worksheet|\.xlsx|excel)|电子表格|工作簿
+制作汇报幻灯片|slides? deck|slide presentation|powerpoint|\.pptx|presentation deck|幻灯片|制作.{0,5}ppt
+[视觉与文档]
+视觉对象计数|object_counting|^count$|how many|number of (?:objects|people)|多少个@@VisIT-Bench|VSI-Bench|CV-Bench|RealworldQA|MathVista|StreamingBench|DatBench|OmniCompass|VQAv2|Video-MME|nuscenes|VibeEval|vstar|mmstar
+辨认物体颜色|what colou?r|which colou?r|the colou?r of|什么颜色@@$visual
+估计实物尺寸|object.size.estimation|(?:size|length|width|height|dimension) of|how (?:large|long|wide|tall)|多高@@spatial|vsi.bench|vis.it|longshot|3D_Benchmark|Video-MME|RealworldQA
+定位前后与远近|^depth$|closer to|farther from|nearest to|closest to|further away|更近|离.{0,14}更远@@$visual
+判断左右方位|left of|right of|on the left|on the right|leftmost|rightmost|左侧|右侧@@$visual
+跨视角匹配|multi.view.reasoning|different views|camera viewpoint|another perspective|不同视角@@$visual
+读图表取数|chartqa|chart.qa|chartxiv|charxiv|bar chart|line chart|pie chart|y.axis|x.axis|柱状图|折线图@@$visual
+读出画面文字|realworld.ocr|what does.{0,24}say|what is written|read the text|what text|what word|what is the name|图片中.{0,12}文字@@$visual
+识别场景与主题|image scene and topic|where (?:is|are) (?:this|these|the people)|what (?:place|type of place|kind of place)@@$visual
+比较两图差异|difference between.{0,28}(?:image|picture)|what changed|what is different|图片.{0,10}不同@@$visual
+[编辑与视频]
+替换画面背景|background.change|^background$|(?:change|replace|modify).{0,16}background|更换背景@@$visual
+添加画面物体|^add$|^add (?:a|an|the) |^insert (?:a|an)|添加@@$edit
+移除画面物体|^remove$|^remove (?:a|an|the)|^erase |去掉|移除|删除@@$edit
+修改图片文字|text editing|^text$|text replace|text modify|text addition|修改文字@@$edit
+转换图像风格|^style$|style reference|in the style of|cartoon style|watercolou?r|oil painting|动漫风格@@$edit
+保留角色身份|character reference|preserv.{0,15}identity|same character|角色一致@@$edit
+识别人物动作|action_antonym|activity does the video|what.{0,20}person doing|action performed|doing in the video|人物动作@@$visual
+跟踪运动物体|moving_attribute|entity persistence tracking|moving object|enter.{0,15}scene|exit.{0,15}scene|物体运动@@$visual
+还原事件先后|event.sequence.ordering|temporal.order|order of events|which happened first|event.ordering|发生顺序
+定位场景切换|scene.transformation.detection|scene.transition|scene.change|镜头切换|场景切换@@$visual
+识别镜头运动|complex.motion|minor.motion|no.motion|camera movement|camera motion|镜头运动@@$visual
+[空间与具身]
+按方向指令导航|^navigate$|^navigation$|return to the starting point|turn (?:left|right) and (?:go|walk)|walk.{0,30}(?:steps|meters) (?:forward|back)|导航到@@bbh|WBench|navigation
+执行直线与转弯|square lap|figure of eight|straight walk|forward walk|backward walk|turn in place|slalom@@locomotion|walk|robot
+适应湿滑地面|wet floor|icy floor|low friction|slippery terrain|湿滑@@locomotion|walk|robot
+识别并抓取物体|pick.up|grasp|pick the|pick a|拿起|抓取@@$body
+按目标放置物品|put.{1,40}(?:in |on |into )|place.{1,40}(?:into |on |in )|put_in|put_on|放在|放入@@$body
+开关抽屉与柜门|open.{0,12}drawer|close.{0,12}drawer|open.{0,15}fridge|close fridge|open.the.door|抽屉|柜门@@$body
+堆叠与重排积木|stack.{0,26}(?:block|cube)|blocks?world|blocks_on|叠放|积木@@$body
+倒入液体或调料|pour|add_condiment|倒入@@$body
+按属性选物|select_painting|painting of style|pick the poker|select.{1,14}(?:fruit|color|shape|toy)|choose the object|select_by@@$body
+估算行驶轨迹|trajectory prediction|predict.{0,30}trajector|predict.{0,15}position|future trajectory|轨迹预测@@$body
+组装家具|assemble (?:stool|chair|drawer|lamp|cabinet|round_table|square_table|desk|one_leg)@@$body
+按颜色按键|push.buttons|push the .*button@@$body
+清扫与收纳|sweep dirt|take umbrella|hanger|dustpan@@$body
+识别交通参与者状态|status|moving|parked@@nuscenes.qa
+[语音与语言]
+语音转写|.+@@$audio@@transcription|transcript|normalized_text|raw_transcription
+识别说话人|speaker identification|speaker verification|same speaker|speaker recognition|who is speaking|说话人
+识别声音事件|sound event|what sound|what (?:is|can).{0,22}hear|audio event|听到了什么@@$audio
+从音效推断物品|instrument|sound of|what object@@mmau.pro
+判断句子合语法|^cola$|grammaticality|grammar acceptability|grammatically (?:correct|acceptable)|语法正确
+检测翻译错误|salient_translation_error_detection|translation error|mistranslation|翻译错误
+翻译陌生语言|new language translation|kalamang|low.resource translation
+指定语言翻译|translate.{0,70}(?:into|to) (?:english|french|arabic|chinese|german|korean|spanish|japanese|italian)|翻译成
+判断同义改写|^mrpc$|^qqp$|paraphrase identification|duplicate questions|semantically equivalent|同义句
+比较句子相似度|^stsb$|semantic.textual.similarity|sentence.similarity|语义相似
+判断词义是否一致|^wic$|word.in.context|same meaning.{0,20}sentence|词义
+消解代词指代|^wsc(?:.fixed)?$|^wnli$|disambiguation_qa|pronoun.{0,30}(?:refer|ambigu)|代词指
+[理解与写作]
+识别评论情感|^sst2$|^sentiment$|sentiment analysis|sentiment classification|情感分类
+区分情绪|^emotion$|emotion recognition|emotion classification|what (?:mood|emotion)|情绪识别
+辨认反讽|^irony$|^snarks$|sarcasm|sarcastic|ironic|反讽|讽刺
+识别观点立场|^stance_|stance detection|stance classification|立场识别
+从前提判断蕴含|^mnli.*$|^rte$|^cb$|^qnli$|^axb$|^axg$|natural.language.inference|entailment|文本蕴含
+区分事实与信念|first.order.belief|second.order.belief|think.{0,50}(?:is the|look for|where)|believe.{0,48}(?:left|put|located)|where will.{0,40}look for@@hi-tom|tombench|theory.of.mind|social
+提炼摘要|summari[sz]e\b|summari[sz]ation|write.{0,28}summary|executive summary|概括|总结|摘要@@ifeval|infobench|claw|taskbench|gdpval|speed.bench|memorybench|graphrag|ragtruth|wildbench|truebench|smol.worldcup|Agent|rubricbench|Gui-360|scholarsearch|summari|pinchbench
+模仿特定文风|write.{0,65}style|shakespearean|write like|in the voice of|文风|语气
+创作诗歌|write.{0,35}(?:poem|sonnet|haiku|limerick)|^poetry$|作诗|写.{0,5}诗
+续写故事|continue.{0,22}story|story completion|续写
+推荐相似作品|movie_recommendation|recommend.{0,25}(?:movie|film|book)|推荐.{0,5}(?:电影|小说)
+[约束与格式]
+限定回答字数|length_constraints:number_words|word_count|(?:at least|less than|at most|exactly|more than|under) \d+ words|字以内|不少于.{0,6}字
+控制段落结构|number_paragraphs|number_sentences|number_highlighted_sections|(?:exactly|at least) \d+ (?:paragraphs|sentences)|段落数量
+禁用特定标点|punctuation:no_comma|count:punctuation|no commas|not use any commas|不要使用.{0,5}标点
+控制关键词出现|keywords:|count:keywords|keyword.frequency|关键词.{0,10}次
+指定首尾文字|startend:|end (?:your|the) (?:answer|response) with|start (?:your|the) (?:answer|response) with|以.{0,8}结尾
+控制大小写|change_case:|all lowercase|all uppercase|capital letters|全大写
+按要求插入占位符|number_placeholders|\d+ placeholders|占位符
+按模式返回 JSON|json_format|^json$|output.{0,24}json|return.{0,24}json|json (?:object|array|schema|format)|json 格式
+按模式返回 YAML|^yaml$|yaml format|in yaml|yaml document
+转义特殊字符|test__escaping__|escape.{0,15}(?:quote|character|newline)|转义字符
+补齐配对括号|dyck_languages|valid parentheses|balanced (?:brackets|parentheses)|括号匹配
+[检索与记忆]
+根据线索查名称|who (?:is|was).{0,50}(?:who|that|which)|what (?:is|was) the (?:full |first |last )?name of.{0,75}(?:who|that|whose|which)|who (?:was|is).{0,80} of the@@multi|hotpot|frames|search|longbench|trivia|rg|wiki|rag|agent|qa
+比较多个实体|^comparison$|which (?:of the (?:two|following) )?.{0,50}(?:earlier|older|younger|higher|faster)|were both|are both@@hotpot|frames|multi|qa
+跨文档串联事实|^bridge$|multi.hop|multiple.documents.qa|multi.document.qa|跨文档
+根据段落回答是非|^boolq$|^boolean questions$|answer (?:with|the question with) yes or no|yes.no question
+抽取原文答案|^squad_v2$|^extractive.qa$|extractive question answering@@squad|reading|qa
+从对话中回忆细节|agent history qa|dialogue history|conversation history|in our previous conversation|what did (?:i|we) (?:tell|ask|say)|之前.{0,8}说过
+复原时间线|temporal_sequences|chronological order|chronologically|order of occurrence|时间顺序
+根据材料找依据|citation_prediction_open|cite the|provide.{0,26}citations|supporting evidence|cite your sources|引用来源
+找出相关文档|^queries$|query.document.relevance|text.retrieval|passage.retrieval|search.relevance@@mteb|retrieval|rag|beir|search|bright|msmarco
+判断答案有无依据|groundedness|fact.checking|factual consistency|supported by the (?:document|passage|context)|claim verification|事实核查
+[逻辑与数学]
+跟踪交换后的归属|tracking_shuffled_objects|swap.{0,60}(?:ball|gift|book|position)|交换后
+根据约束排定顺序|logical_deduction_|rank the following|arrange.{0,28}order|排列顺序
+判断论证有效性|formal_fallacies|logical_fallacies|logically valid|fallacy|逻辑谬误
+求布尔表达式|boolean_expressions|boolean expression|truth value|布尔表达式
+推断事件因果|causal_judgement|causal reasoning|^copa$|causal relationship|effect of this|因果推理
+推算日期与星期|date_understanding|day of the week|what date|which day|星期几
+计算折扣与花费|discount(?:ed)? (?:price|of)|how much money|how much.{0,60}(?:cost|pay|spend|save)|total cost|打折|折扣|总价@@gsm|math|asdiv|aime|agents_medium|assistantbench|easy2hard|processbench|mmlu|truebench|octocoding|gdpval|aime|sciq|movebench|taskbench
+计算速度和路程|miles per hour|kilometers per hour|km/h|how (?:far (?:did|will|can)|many miles|many kilometers)|行驶.{0,12}公里@@gsm|math|aime|asdiv|physics|agents_medium|arc|movebench
+计算抽取概率|probability (?:of|that)|randomly (?:drawn|chosen|selected)|概率
+枚举组合数|how many (?:different |distinct )?(?:ways|combinations|arrangements|permutations)|组合数|排列数
+求角度和边长|measure of.{0,12}angle|length of.{0,12}(?:side|segment)|triangle|三角形|角度是多少@@$math
+求平面面积|area (?:of|enclosed|inside|bounded)|find the area|面积@@$math
+解方程求未知数|solve.{0,25}(?:equation|for x)|roots of|value of .?x\b|解方程@@$math
+[编程与软件]
+排序与去重|sort(?:ed|ing)? (?:a |the |an )?(?:array|numbers|list|elements|tuples)|remove (?:all )?duplicates|unique elements|排序|去重@@$code
+字符串处理|substring|palindrome|reverse.{0,18}string|split.{0,14}string|regular expression|字符串|回文@@$code
+处理列表和数组|(?:given|return|takes?|find|input).{0,25}(?:list|array)\b|数组|列表@@$code
+实现矩阵运算|matrix|matmul|tensor (?:multiplication|contraction)|矩阵@@$code
+分析运行结果|.+@@cruxeval|livecodebench-execute@@code|input
+修复类型错误|dtype|typeerror|type conversion|type mismatch|type casting|type hint|invalid type@@$bug
+处理空值与缺失值|nan\b|null value|missing value|empty (?:array|string|list|dataframe)|none value|is none@@$bug
+修复时间日期处理|datetime|timezone|time zone|timedelta|timestamp|datefield@@$bug
+修复路径与读写|file path|filepath|pathlib|directory|filename|reading.{0,12}file|saving.{0,18}file@@$bug
+修复图形绘制|matplotlib|plotting|axes|plt\.|legend|colorbar|subplot@@$bug
+编写与维护测试|unit tests?|test cases?|pytest|test suite|单元测试@@$code
+编写数据库查询|sql query|sql statement|text.to.sql|write.{0,22}sql|数据库查询
+[金融与行业]
+查阅资产负债表|balance sheet|total assets|current liabilities|net ppne|资产负债表
+从现金流量表取数|cash flow statement|cash flows? from|capital expenditure|free cash flow|现金流
+核算营收与利润|revenues?|gross profit|net income|operating (?:margin|income)|营业收入|净利润@@$finance
+计算同比变化|year.over.year|yoy growth|growth rate|percentage change|同比增长
+估算资产价值|discounted cash flow|net present value|option pricing|fair value|terminal value|估值
+提取合同限制条款|cuad_no.solicit|contract_nli_limited_use|non.compete|non.solicitation|restrictive covenant|竞业限制
+识别合同审计权|cuad_audit_rights|audit rights|right to audit|审计权
+识别商标显著性|^abercrombie$|trademark classification|trademark distinctiveness|商标显著性
+判定管辖与适用法律|applicable law|governing law|jurisdiction|which law|法律适用@@legal|lexam|law|contract
+[AI for Science]
+设计对照实验|control group|experiment.{0,40}variable|controlled experiment|independent variable|对照组
+解释力与运动|kinetic energy|acceleration|velocity|gravitational|momentum|摩擦力|加速度@@$math
+提出研究构想|.+@@6cf/liveideabench@@keywords
+梳理文献中的证据|.+@@yale-nlp/sciarena@@question
+从观测中识别规律|.+@@allenai/discoverybench@@queries
+从观测中检验假说|.+@@nhop/discoverybench@@question
+复现论文研究|.+@@replicationbench-submission/replicationbench@@title
+解读物理实验图像|figure|images?|patterns?|graph|spectr|plot@@yigengx/physcibench@@question
+分析地理空间分布|geospatial analysis|map visualization@@osunlp/scienceagentbench@@subtask_categories
+分析认知与行为信号|psychology and cognitive@@osunlp/scienceagentbench@@domain
+筛选科学数据特征|feature selection|feature engineering@@osunlp/scienceagentbench@@subtask_categories
+估计天体物理参数|hubble|ultralight bosons|dark energy|black hole@@internscience/researchclawbench@@task
+分析地球观测数据|^earth$@@internscience/researchclawbench@@domain

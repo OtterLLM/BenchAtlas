@@ -1,0 +1,170 @@
+#loading {
+  padding: 4rem;
+  text-align: center;
+  font: 600 1.4rem var(--serif);
+}
+.goRepo,
+.underTask {
+  display: block;
+  margin: 9px 0;
+  color: #175b4a;
+  background: #e7dec1;
+  border: 1px solid #bca273;
+  padding: 7px 11px;
+  line-height: 1.45;
+  border-radius: 3px;
+  font-size: 0.89rem;
+}
+.goRepo:hover,
+.underTask:hover {
+  background: #ddd1a7;
+}
+#plotTools,
+#repoBar {
+  background: #f6e8cfe6;
+  box-shadow: 0 1px 3px #8053171c;
+}
+#repoBar {
+  position: absolute;
+  top: 111px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 5px 11px;
+  color: #46351b;
+  font-size: 0.875rem;
+}
+#repoBar button.active {
+  color: #913c21;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: bold;
+}
+#pointCount {
+  font-size: 0.82rem;
+  color: #315754;
+}
+#strata[aria-pressed='true'] {
+  color: #174f54;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#ocean[data-side] #sFoot {
+  bottom: 15px;
+  background: #f5e8c9ed;
+  padding: 4px 8px;
+  border-radius: 2px;
+  gap: clamp(8px, 1.3vw, 20px);
+  box-shadow: 0 1px 3px #4a381e42;
+}
+#ocean[data-side] #sFoot button {
+  white-space: nowrap;
+}
+#ocean[data-side='3d'] #eruption {
+  mask-image: none;
+}
+#ocean[data-side] #sFoot .toolset button {
+  width: 32px;
+  height: 32px;
+}
+#ocean[data-side] .chartTitle {
+  padding-right: 4px;
+  background: #f3e6c56b;
+}
+#ocean[data-side] #sFoot .toolset {
+  margin-left: 0;
+}
+#ocean[data-side] #sFoot #still {
+  margin-left: auto;
+}
+#ocean.repoView #sFoot {
+  background: #f5e8c9ed;
+  padding: 3px 6px;
+  bottom: 16px;
+}
+@media (max-width: 1130px) {
+  #ocean[data-side] #sFoot {
+    font-size: 0.8rem;
+    gap: 9px;
+  }
+  #ocean[data-side] #seaGuide {
+    font-size: 0;
+    gap: 0;
+  }
+}
+@media (max-width: 700px) {
+  #ocean[data-side] #seaDepth {
+    display: none;
+  }
+}
+@media (max-width: 640px) {
+  #plotTools {
+    gap: 8px;
+    padding: 4px 8px;
+  }
+  #nomenclature {
+    gap: 7px;
+  }
+  #repoBar {
+    top: 132px;
+    font-size: 0.79rem;
+    gap: 8px;
+    padding: 4px 7px;
+  }
+  #pointCount {
+    font-size: 0.73rem;
+  }
+  #ocean[data-side] #sFoot {
+    left: 12px;
+    right: 12px;
+    gap: 9px;
+    padding: 3px 5px;
+    bottom: 14px;
+  }
+  #ocean[data-side] #sFoot .toolset button {
+    width: 28px;
+  }
+  #ocean[data-side] #sFoot #still {
+    font-size: 0;
+    gap: 0;
+  }
+}
+@media (max-width: 370px) {
+  #ocean[data-side] #sFoot {
+    gap: 6px;
+  }
+  #ocean[data-side] #sFoot .toolset button {
+    width: 26px;
+  }
+}
+#catalogFilters {
+  display: none;
+}
+.repoView #catalogFilters {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+#catalogFilters label {
+  font-size: 0.84rem;
+  min-width: 0;
+  flex: 1;
+  color: var(--muted);
+}
+#catalogFilters select {
+  display: block;
+  padding: 7px 23px 7px 8px;
+  color: #432f1c;
+  font-size: 0.875rem;
+  appearance: none;
+  border: 1px solid #c5ac80;
+  border-radius: 2px;
+  width: 100%;
+  margin-top: 5px;
+  background: #f4e7ca
+    url("data:image/svg+xml,%3Csvg width='11' height='8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4.5 5L10 1' fill='none' stroke='%23744d2c' stroke-width='1.5'/%3E%3C/svg%3E")
+    no-repeat right 7px center;
+}

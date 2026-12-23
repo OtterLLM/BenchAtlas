@@ -1,0 +1,529 @@
+:root {
+  --paper: #f3e5c6;
+  --text: #392918;
+  --border: #cdb791;
+  --muted: #6f583a;
+  --mint: #166052;
+  --sea: #19574c;
+  --rust: #96381c;
+  --serif: Georgia, 'Songti SC', 'Noto Serif CJK SC', STSong, serif;
+  --bg: #f4e8cc;
+  --raised: #e6d4af;
+  --panel: #f6ebd1;
+}
+body {
+  background: #f3e7ca;
+}
+header {
+  background: linear-gradient(90deg, #efe0bc, #faf1d9 51%, #f1dfbb);
+  border-bottom: 3px double #a8895e;
+}
+.brand {
+  font: 700 1.63rem var(--serif);
+  letter-spacing: -0.045em;
+  color: #412f1b;
+}
+.brand svg {
+  color: var(--rust);
+}
+nav button {
+  color: #574025;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+}
+nav button.active,
+nav button:hover {
+  color: var(--rust);
+  font-weight: 600;
+}
+nav button.active:after {
+  background: var(--rust);
+  bottom: -2px;
+  height: 3px;
+}
+.actions {
+  color: #604323;
+}
+.actions .outline {
+  background: #68412a;
+  color: #fff0c9;
+  border: 1px solid #653b1f;
+  border-radius: 3px;
+}
+#voyage {
+  background: #ecdbb5;
+}
+#sTop .switch,
+.toolset,
+#sModes,
+#perspective {
+  border-radius: 3px;
+  box-shadow: 0 1px 3px #79541d1c;
+  border: 1px solid #957240;
+  background: #f6e9c9e6;
+}
+#sTop .switch button,
+.switch button {
+  border-radius: 2px;
+  color: #624726;
+}
+#sTop .switch .active,
+.switch .active,
+.primary {
+  background: #225548;
+  color: #fff2d0;
+}
+#sTop .switch .active svg {
+  color: inherit;
+}
+#sTop .switch button:not(.active):hover {
+  background: #dcc8a1;
+  color: #482e10;
+}
+#sTop .chartTitle {
+  text-shadow: none;
+}
+.chartTitle h1,
+.oTitle,
+#sHeading strong,
+.modalbar h2,
+h2,
+.intro h1,
+#sYears strong {
+  font-family: var(--serif);
+  font-weight: 700;
+}
+#ocean[data-side] #charted,
+#charted b {
+  color: #604323;
+}
+#ocean[data-side] #sTop {
+  background: none;
+}
+#ocean[data-side] #sFoot {
+  color: #523418;
+  text-shadow: none;
+}
+#sFoot button {
+  font-weight: 500;
+}
+#sFoot button:hover,
+#sFoot #oldCoast[aria-pressed='true'],
+#ventList {
+  color: var(--rust);
+}
+#sFoot .toolset button:hover {
+  background: #edd7ad;
+  color: #53321a;
+}
+#sFoot .toolset {
+  border-radius: 3px;
+  background: #f5e8c9;
+}
+#sFoot {
+  bottom: 22px;
+}
+#sTip {
+  border: 1px solid #8e663d;
+  background: #fcf1d7fa;
+  border-radius: 2px;
+  box-shadow: 0 6px 24px #4c2d1840;
+}
+#sTip b {
+  font: 700 1.22rem var(--serif);
+  overflow-wrap: anywhere;
+}
+#plotTools {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 76px;
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 16px;
+  font-size: 0.825rem;
+  color: #503517;
+  background: #f6e9cf9e;
+  padding: 3px 9px;
+  border-radius: 3px;
+}
+#nomenclature {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  white-space: nowrap;
+}
+#nomenclature button.active {
+  color: var(--rust);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#ocean,
+#modal {
+  --foam: #19574c;
+  --gold: #973415;
+  --violet: #77325b;
+  --sleep: #67543d;
+}
+.oTimeline {
+  border-top: 1px solid #97734b;
+  background: linear-gradient(#e9d8b5, #f6e8c7);
+}
+#sYears button:before,
+#sYears button i {
+  background: #b69b70;
+}
+#sYears .lit:before,
+#sYears button.lit i {
+  background: #7b6643;
+}
+#sYears button.now i {
+  background: var(--rust);
+  outline-color: var(--rust);
+  box-shadow: none;
+}
+#sYears strong {
+  font-size: 1.17rem;
+  font-weight: 600;
+}
+#sYears button.now,
+#sYears button:hover {
+  color: var(--rust);
+}
+#sPlay {
+  color: #fff1c8;
+  background: #904021;
+  box-shadow:
+    0 0 0 2px #f6e9c6,
+    0 0 0 3px #946539;
+}
+#mapLog,
+#inspector {
+  background: linear-gradient(100deg, #ebdbb9, #faf0d6 9%, #f8edd1 91%, #f3e5c6);
+  border-left: 3px double #b39669;
+}
+#seek,
+#modal .search {
+  border-radius: 3px;
+  border: 1px solid #b79466;
+  background: #fffae878;
+  color: #594329;
+}
+#directories {
+  margin: 6px var(--padx) 0;
+  display: flex;
+  align-items: center;
+  font-size: 0.88rem;
+  justify-content: space-around;
+  flex: none;
+  min-height: 32px;
+  border-bottom: 1px solid #ceb78b;
+  padding-bottom: 8px;
+}
+#directories button {
+  position: static;
+  display: inline-flex;
+  color: #6e4022;
+  background: none;
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+  transform: none;
+  height: 24px;
+}
+#directories button:hover {
+  color: var(--sea);
+  text-decoration: underline;
+}
+#directories button + button {
+  border-left: 1px solid #c9aa7e;
+  border-radius: 0;
+  padding-left: 6%;
+}
+#sHeading {
+  margin: 15px 0 10px;
+}
+#sHeading strong {
+  font-size: 1.13rem;
+}
+#sCounters button {
+  padding: 7px 11px;
+  border-radius: 2px;
+  background: #fff7df59;
+  border: 1px solid #c6ae84;
+}
+#sCounters button:hover,
+#sCounters button.on {
+  border-color: var(--oColor);
+  background: #f3dfb9;
+}
+#sCounters strong {
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+#logScroll {
+  scrollbar-color: #ccb286 transparent;
+}
+#oFocus {
+  border-top: 3px double #c4a473;
+  margin-top: 14px;
+  padding-top: 13px;
+}
+.oTitle {
+  margin-top: 6px;
+}
+.oText,
+.oFoot,
+.oSub,
+#scopeLine,
+.relatedO small,
+.snapRev,
+#sampleScope,
+.oList small {
+  color: #695235;
+}
+.oStrip {
+  margin: 10px 0 14px;
+}
+.oStrip i {
+  background: #699286;
+  border-radius: 1px;
+}
+.oStrip .void i {
+  background: #ad9370;
+}
+.oStrip button,
+.oStrip .void {
+  color: #725b39;
+}
+.oStrip button.here {
+  font-weight: 700;
+}
+.oCard {
+  border-radius: 2px;
+  border: 1px solid #c5ac80;
+  background: #fff7e3a8;
+  box-shadow: 0 2px 3px #7b542512;
+}
+.oCard .oSub strong {
+  color: #6a351a;
+}
+.oCard p {
+  font: 600 1.035rem/1.72 var(--serif);
+  color: #432f1b;
+}
+.oLinks button,
+.chip {
+  background: #f6e8c5;
+  color: #614422;
+  border-color: #b99c71;
+  border-radius: 3px;
+}
+.sampleSource b,
+.sampleSource small,
+.relatedO {
+  color: #195749;
+}
+#modal {
+  border-radius: 4px;
+  border: 3px double #8b6940;
+  background: #fbf1d6;
+  box-shadow: 0 25px 110px #472b1c54;
+}
+#modal::backdrop {
+  background: #35250f69;
+  backdrop-filter: none;
+}
+.facets {
+  display: flex;
+  gap: 10px;
+  margin: 9px auto 16px;
+}
+.facets label {
+  min-width: 0;
+  flex: 1;
+  font-size: 0.86rem;
+}
+.facets select {
+  display: block;
+  width: 100%;
+  background: #f5e5c3;
+  border: 1px solid #b99866;
+  border-radius: 2px;
+  padding: 8px;
+  margin-top: 5px;
+}
+#dList small {
+  display: block;
+  font-size: 0.84rem;
+  margin: 4px 0;
+}
+#dList button[data-back],
+.purpose button {
+  color: var(--sea);
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.purpose p {
+  line-height: 1.66;
+  font-size: 0.91rem;
+  margin: 5px auto;
+}
+.purpose {
+  margin: 8px 0 11px;
+}
+.sampleTag {
+  font-size: 1rem;
+  margin: 12px 0;
+}
+.arc a {
+  display: inline-block;
+  padding: 6px 5px;
+}
+.arc summary {
+  color: #603918;
+}
+#modal .fineRow:hover,
+.oList button:hover {
+  background: #eedcb3;
+}
+@media (max-width: 1100px) {
+  #sFoot {
+    gap: 10px;
+  }
+  #sFoot button {
+    gap: 4px;
+  }
+  .brand {
+    font-size: 1.32rem;
+  }
+}
+@media (max-width: 900px) {
+  #mapLog {
+    border: 0;
+  }
+  #plotTools {
+    top: 68px;
+  }
+}
+@media (max-width: 640px) {
+  #plotTools {
+    top: 98px;
+    gap: 10px;
+    font-size: 0.78rem;
+    padding-block: 4px;
+  }
+  #ocean[data-side] #sFoot {
+    bottom: 17px;
+    left: 16px;
+    right: 16px;
+    gap: 10px;
+  }
+  #perspective button svg {
+    display: none;
+  }
+  #sTop {
+    top: 18px;
+    left: 18px;
+    right: 18px;
+  }
+  #ocean[data-side] #perspective {
+    right: 18px;
+    top: 18px;
+  }
+  #ocean[data-side] #sModes {
+    right: 18px;
+    top: 62px;
+  }
+  #ocean[data-side] #sTop {
+    padding: 18px;
+  }
+  .chartTitle h1 {
+    font-size: 1.22rem;
+  }
+  #charted {
+    font-size: 0.77rem;
+  }
+  #sFoot button {
+    white-space: nowrap;
+  }
+  #sFoot .toolset button {
+    width: 32px;
+    height: 32px;
+  }
+  #sPlay {
+    margin-left: 6px;
+  }
+}
+#contributors,
+.repoGoal {
+  color: var(--sea);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  margin: 4px 0 0;
+  text-align: left;
+}
+.repoGoal {
+  display: block;
+}
+#contributors:hover,
+.repoGoal:hover {
+  text-decoration: underline;
+}
+#ridge[data-level='human'] #layerKey span:nth-child(2) i {
+  outline-color: #26587b;
+}
+#voyage canvas:is(#water, #eruption) {
+  mask-image: linear-gradient(
+    transparent 5px,
+    #0003 60px,
+    #000 113px,
+    #000 calc(100% - 70px),
+    #0002 calc(100% - 45px),
+    transparent calc(100% - 6px)
+  );
+}
+@media (max-width: 640px) {
+  #voyage canvas:is(#water, #eruption) {
+    mask-image: linear-gradient(
+      transparent 5px,
+      #0002 104px,
+      #000 140px,
+      #000 calc(100% - 60px),
+      transparent calc(100% - 10px)
+    );
+  }
+}
+.facets select {
+  appearance: none;
+  padding-right: 22px;
+  background: #f5e5c3
+    url("data:image/svg+xml,%3Csvg width='11' height='8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4.5 5L10 1' fill='none' stroke='%23744d2c' stroke-width='1.5'/%3E%3C/svg%3E")
+    no-repeat right 7px center;
+}
+#contributors,
+.repoGoal {
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #1d634e70;
+}
+#sTip p,
+.oText,
+.purpose p {
+  font-size: 1rem;
+}
+#sTip small,
+#plotTools,
+.oStrip button {
+  font-size: 0.875rem;
+}
+@media (max-width: 640px) {
+  #plotTools {
+    font-size: 0.84rem;
+  }
+}

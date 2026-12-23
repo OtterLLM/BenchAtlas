@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f2e4c4" />
+    <meta
+      name="description"
+      content="An antique sea chart of public AI benchmarks: what is being measured, year by year. 公开评测的航海图。"
+    />
+    <title>BenchAtlas · 评测前沿图谱</title>
+    <link rel="icon" href="./img/icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="./fonts/garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/front.css" />
+    <link rel="stylesheet" href="./css/extent.css" />
+    <link rel="stylesheet" href="./css/layers.css" />
+    <link rel="stylesheet" href="./css/ocean.css" />
+    <link rel="stylesheet" href="./css/vellum.css" />
+    <link rel="stylesheet" href="./css/soundings.css" />
+    <link rel="stylesheet" href="./css/voyage.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg
+          viewBox="-25 -25 50 50"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.45"
+          aria-hidden="true"
+        >
+          <circle r="18.5" />
+          <circle r="16" stroke-width=".65" />
+          <path d="M-13-13L0-4 13-13 4 0 13 13 0 4-13 13-4 0Z" fill="#c89a4f" />
+          <path fill="#f8eacb" d="M0-24 5-5 24 0 5 5 0 24-5 5-24 0-5-5Z" />
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M0 0V-24L5-5ZM0 0H24L5 5ZM0 0V24L-5 5ZM0 0H-24L-5-5Z"
+          />
+          <circle r="2" fill="#fff3ce" /></svg
+        >BenchAtlas
+      </div>
+      <nav aria-label="主要视图">
+        <button data-view="ocean" class="active"><i data-icon="coast"></i>前沿地图</button>
+        <button data-view="trends"><i data-icon="chart"></i>趋势分析</button>
+        <button data-view="list"><i data-icon="list"></i>评测目录</button>
+      </nav>
+      <div class="actions">
+        <button id="language" lang="en" title="Switch to English" aria-label="Switch to English">
+          <span data-lang-zh>中</span><span data-lang-en>EN</span>
+        </button>
+        <button id="method" title="数据与方法" aria-label="数据与方法">
+          <i data-icon="book"></i><span>数据与方法</span></button
+        ><button class="outline" id="export" aria-label="导出 CSV" title="导出当前筛选的 CSV">
+          <i data-icon="download"></i><span>导出 CSV</span>
+        </button>
+      </div>
+    </header>
+    <main id="ocean" hidden>
+      <section class="chartDesk">
+        <div id="voyage">
+          <canvas id="graticule" aria-hidden="true"></canvas>
+          <canvas
+            id="water"
+            tabindex="0"
+            role="img"
+            aria-label="任务疆域。地图上每个测点对应一个细任务。点击测点或在右侧搜索，查看评测仓库和题目。"
+          ></canvas>
+          <canvas
+            id="eruption"
+            hidden
+            tabindex="0"
+            aria-label="拖动平移或旋转，滚轮缩放。选择山体查看任务，选择火山口查看仓库。"
+          ></canvas>
+          <canvas id="cosmos" hidden aria-hidden="true"></canvas>
+          <canvas id="toponyms" hidden aria-hidden="true"></canvas>
+          <div id="sTop">
+            <div class="chartTitle">
+              <h1>前沿地图</h1>
+              <div id="charted"></div>
+            </div>
+            <div id="perspective" class="switch" role="group" aria-label="观察角度">
+              <button data-cam="3d">
+                <svg
+                  viewBox="0 0 20 20"
+                  width="17"
+                  height="17"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true"
+                >
+                  <path d="M1 16 7 6l2.8 5L14 4l5 12ZM5 10l2 1 2-1" /></svg
+                >火山侧视</button
+              ><button data-cam="2d"><i data-icon="coast"></i>等高俯视</button>
+            </div>
+            <div id="sModes" class="switch" role="group" aria-label="范围">
+              <button data-o-mode="all">累计疆域</button><button data-o-mode="one">当年活跃</button>
+            </div>
+          </div>
+          <div id="plotTools">
+            <div id="nomenclature" aria-label="地名层级">
+              <button data-grain="0">大洲</button><button data-grain="1">分区</button
+              ><button data-grain="2">任务</button><button data-grain="3">仓库</button>
+            </div>
+            <div id="basis">
+              <button id="screened" aria-pressed="false">题目级筛查</button>
+            </div>
+          </div>
+          <div id="repoBar" hidden>
+            <button data-points="all">全部候选</button>
+            <button data-points="task">所选任务</button>
+            <span id="pointCount"></span>
+          </div>
+          <div id="sTip" hidden></div>
+          <div id="sFoot">
+            <div class="plate">
+            <button id="seaGuide"><i data-icon="help"></i>如何读图</button>
+            <button id="seaDepth">
+              <svg
+                width="22"
+                height="18"
+                viewBox="0 0 22 18"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path
+                  d="M1 5q2-3 5 0t5 0 5 0 5 0M1 10q2-3 5 0t5 0 5 0 5 0M1 15q2-3 5 0t5 0 5 0 5 0"
+                /></svg
+              >数据之海
+            </button>
+            <button id="strata" aria-pressed="true" hidden>历年海床</button>
+            <button id="oldCoast" aria-pressed="false" title="叠加上一年的岸线"><i></i>上年岸线</button>
+            <button id="ventList" hidden></button>
+            </div>
+            <div class="plate">
+            <button id="still" aria-label="暂停动画"><i data-icon="pause"></i>暂停动画</button>
+            <div id="grip" class="toolset" role="group" aria-label="拖动方式">
+              <button data-grip="pan" title="拖动时平移。按住右键或 Shift 可临时旋转">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M9.5 5.5 12 3l2.5 2.5M9.5 18.5 12 21l2.5-2.5M5.5 9.5 3 12l2.5 2.5M18.5 9.5 21 12l-2.5 2.5" /></svg>平移</button
+              ><button data-grip="turn" title="拖动时旋转和俯仰。按住右键或 Shift 可临时平移">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9a8 8 0 1 0 .6 5.5M20 4v5.5h-5.5" /></svg>旋转</button>
+            </div>
+            <div class="toolset" id="zoomer">
+              <button id="seazm" aria-label="缩小地图" title="缩小"><i data-icon="minus"></i></button
+              ><output id="zoomRate" title="滚轮、双指或双击空白处也能缩放">1.0×</output
+              ><button id="seazp" aria-label="放大地图" title="放大"><i data-icon="plus"></i></button
+              ><button id="seafit" aria-label="地图复位" title="复位"><i data-icon="fit"></i></button>
+            </div>
+            </div>
+          </div>
+          <button id="compass" aria-label="罗盘：左右拖动旋转，上下拖动在俯视与侧视之间翻转，点击回正" title="左右拖动旋转，上下拖动在俯视与侧视之间翻转，点击回正">
+            <span id="dial" aria-hidden="true">
+              <svg viewBox="-60 -60 120 120" fill="none" stroke="#a5432a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M-46.8 27A54 54 0 0 1-46.8-27M46.8-27A54 54 0 0 1 46.8 27M-54.4-23.6-46.8-27-45.2-18.8M54.4 23.6 46.8 27 45.2 18.8" />
+              </svg>
+              <svg id="rose" viewBox="-60 -60 120 120">
+                <circle r="46" fill="#f9efd4" stroke="#6f4322" stroke-width="1.8" />
+                <circle r="42" fill="none" stroke="#6f4322" stroke-width="4.5" stroke-dasharray=".8 6.53" />
+                <circle r="38" fill="none" stroke="#6f4322" stroke-width=".8" />
+                <path d="M0 0-21-21-6-14ZM0 0 21-21 14-6ZM0 0 21 21 6 14ZM0 0-21 21-14 6Z" fill="#c3985a" />
+                <path d="M0 0-21-21-14-6ZM0 0 21-21 6-14ZM0 0 21 21 14 6ZM0 0-21 21-6 14Z" fill="#8a5a2c" />
+                <path d="M0 0 7-7 34 0ZM0 0 7 7 0 34ZM0 0-7 7-34 0Z" fill="#17604f" />
+                <path d="M0 0 34 0 7 7ZM0 0 0 34-7 7ZM0 0-34 0-7-7Z" fill="#f3e2b8" stroke="#17604f" stroke-width=".7" />
+                <path d="M0 0 0-34 7-7Z" fill="#cf5f3f" /><path d="M0 0 0-34-7-7Z" fill="#8f2f1c" />
+                <circle r="3.4" fill="#f7ebcd" stroke="#6f4322" />
+                <circle cy="-43" r="8.6" fill="#8f2f1c" stroke="#f9efd4" stroke-width="1.4" />
+                <path d="M-3-39.4V-46.6L3-39.4V-46.6" fill="none" stroke="#fdf3d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+              </svg></span
+            ><small>↔ 旋转　↕ 翻转</small>
+          </button>
+        </div>
+        <div class="oTimeline">
+          <button id="sPlay" aria-label="从最早一年开始播放" title="播放疆域演变">
+            <i data-icon="play"></i>
+          </button>
+          <div id="sYears"></div>
+        </div>
+      </section>
+      <aside id="mapLog">
+        <section id="sampleBadge" aria-label="抽样说明"></section>
+        <button id="seek"><i data-icon="search"></i>搜索任务、评测或题意<kbd>/</kbd></button>
+        <div id="directories">
+          <button id="byFacet">任务分类</button><button id="papers">论文线索</button
+          ><button id="unmapped">自动发现</button>
+        </div>
+        <div id="logScroll">
+          <div id="catalogFilters">
+            <label>元数据领域<select id="repoDomain"></select></label>
+            <label
+              >入选口径<select id="repoScope">
+                <option value="all">全部候选</option>
+                <option value="marked">明确标记</option>
+                <option value="registered">注册评测</option>
+                <option value="official">官方标记</option>
+              </select></label
+            >
+          </div>
+          <div id="sHeading"></div>
+          <div id="sCounters"></div>
+          <p id="scopeLine"></p>
+          <div id="oFocus"></div>
+        </div>
+        <div class="source"><i data-icon="database"></i>Hugging Face<span id="mapStamp"></span></div>
+      </aside>
+    </main>
+
+    <main hidden id="ridge" data-level="bench">
+      <section class="terrain">
+        <div class="land">
+          <div class="intro">
+            <h1>数据之海</h1>
+            <p>从公开数据到人类经验。</p>
+          </div>
+          <div id="scalePicker" role="group" aria-label="缩放观察范围">
+            <button data-level="bench" title="评测任务与年度山脉" aria-pressed="true">
+              <i></i>Bench<span>评测</span>
+            </button>
+            <button data-level="dataset" title="缩远到数据集"><i></i>Dataset<span>数据集</span></button>
+            <button data-level="human" title="缩远到人类经验与探索">
+              <i></i>Human<span>人类</span>
+            </button>
+          </div>
+          <div id="rimMode" class="switch">
+            <button class="active" data-rim="all">累计</button><button data-rim="one">单年新增</button>
+          </div>
+          <div class="disk">
+            <div id="humanPlane" class="outerPlane" inert>
+              <canvas aria-hidden="true"></canvas>
+              <div class="nodes"></div>
+            </div>
+            <div id="dataPlane" class="outerPlane" inert>
+              <canvas aria-hidden="true"></canvas>
+              <div class="nodes"></div>
+            </div>
+            <button id="innerLink" hidden></button>
+          </div>
+          <div id="layerKey" hidden></div>
+          <button id="guide"><i data-icon="help"></i>如何读图</button>
+          <div class="zoomR">
+            <button id="zoomIn" aria-label="放大评测地图" title="放大"><i data-icon="plus"></i></button
+            ><button id="zoomOut" aria-label="缩小评测地图" title="缩小">
+              <i data-icon="minus"></i></button
+            ><button id="recenter" aria-label="复位评测地图" title="复位">
+              <i data-icon="fit"></i>
+            </button>
+          </div>
+        </div>
+        <div id="humanLegend" hidden>
+          <div><b>Human</b><span>留白表示未知，面积不代表占比。</span></div>
+          <div id="humanFilters" role="group" aria-label="筛选人类经验与探索">
+            <button data-hfilter="all">全部</button><button data-hfilter="lived">亲身经验</button
+            ><button data-hfilter="far">间接观测</button>
+          </div>
+        </div>
+        <div class="rTimeline">
+          <button id="rPlay" aria-label="播放年度演变" title="播放年度演变">
+            <i data-icon="play"></i>
+          </button>
+          <div id="rYears"></div>
+        </div>
+      </section>
+      <aside id="inspector">
+        <div id="outerInfo" hidden></div>
+        <div class="source">
+          <i data-icon="database"></i><span id="scaleSource">Hugging Face</span><span id="rStamp"></span>
+        </div>
+      </aside>
+    </main>
+
+    <dialog id="extent" aria-label="学科疏密分布">
+      <div class="xBar">
+        <h2>学科疏密分布</h2>
+        <button id="saveX">导出学科 CSV</button
+        ><button id="closeX" aria-label="关闭学科分布"><i data-icon="close"></i></button>
+      </div>
+      <div class="xScroll">
+        <div class="extentWrap">
+          <div class="extentHead">
+            <div>
+              <h3>从十个方向扩展到 26 个学科</h3>
+              <p>这里按学科重新匹配仓库，独立于外层十组关键词。点选学科查看子学科。</p>
+            </div>
+            <div class="extentControls">
+              <label class="selectWrap"
+                ><select id="scopeTime" aria-label="选择统计年份">
+                  <option value="0">全部年份合计</option></select
+                ><i data-icon="down"></i
+              ></label>
+              <label class="selectWrap"
+                ><select id="scopeBench" aria-label="评测口径">
+                  <option value="3">全部评测候选</option>
+                  <option value="4">仅明确标记</option></select
+                ><i data-icon="down"></i
+              ></label>
+            </div>
+          </div>
+
+          <div class="sheetHead">
+            <div>
+              <p>按列比较同一来源。条长采用平方根刻度。</p>
+              <div id="xSummary"></div>
+              <div class="xWays">
+                <div>
+                  <button data-source-x="hf" aria-pressed="true">Hugging Face</button
+                  ><button data-source-x="oa" aria-pressed="false">OpenAlex</button>
+                </div>
+              </div>
+            </div>
+            <div class="switch" id="volume">
+              <button class="active" data-volume="n">记录数</button
+              ><button data-volume="pct">列内占比</button>
+            </div>
+          </div>
+          <div class="coverageGrid">
+            <section class="matrix">
+              <div class="matrixScroll"><div id="xMatrix" data-source="hf"></div></div>
+              <div class="matrixFoot" id="xFoot"></div>
+            </section>
+            <section class="xSide" id="xSide"></section>
+          </div>
+          <div class="survey" id="survey"></div>
+          <div class="xSources">
+            资料来源　<a href="https://help.openalex.org/data/fields/" target="_blank" rel="noopener"
+              >OpenAlex</a
+            >
+            ·
+            <a
+              href="https://huggingface.co/datasets/cfahlgren1/hub-stats"
+              target="_blank"
+              rel="noopener"
+              >Hugging Face</a
+            >
+            ·
+            <a href="https://gml.noaa.gov/ccgg/trends/data.html" target="_blank" rel="noopener"
+              >NOAA GML</a
+            >
+            · <button data-xmethod>分类、口径与局限</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <main id="app" data-view="list" hidden>
+      <section class="left">
+        <div id="stage">
+          <div id="heading">
+            <div class="heading-text">
+              <h1>评测前沿图谱</h1>
+              <p id="subhead">查阅仓库、来源和议题。</p>
+            </div>
+            <div class="searchbox">
+              <div class="search">
+                <i data-icon="search"></i
+                ><input
+                  id="query"
+                  type="search"
+                  placeholder="搜索评测或发布者"
+                  autocomplete="off"
+                  aria-label="搜索评测或发布者"
+                /><kbd>/</kbd
+                ><button id="clearQuery" aria-label="清除搜索" hidden><i data-icon="close"></i></button>
+              </div>
+              <div id="suggestions" hidden></div>
+            </div>
+          </div>
+          <div id="activeFilters"></div>
+          <div id="readout" hidden></div>
+        </div>
+        <div id="timeline">
+          <div class="timecontrol">
+            <button id="play" aria-label="播放年度变化" title="播放年度变化">
+              <i data-icon="play"></i>
+            </button>
+            <div>
+              <strong id="period"></strong>
+              <div class="switch" id="mode">
+                <button data-mode="all" class="active">累计</button><button data-mode="one">当年</button>
+              </div>
+            </div>
+          </div>
+          <div id="years" role="group" aria-label="按创建年份筛选，柱高表示每月新增数量"></div>
+        </div>
+      </section>
+      <aside>
+        <div id="overview">
+          <div class="between">
+            <h2>数据概览</h2>
+            <label class="selectWrap"
+              ><i data-icon="filter"></i
+              ><select id="scope" aria-label="评测入选口径">
+                <option value="all">全部候选</option>
+                <option value="marked">明确标记</option>
+                <option value="registered">注册评测</option>
+                <option value="official">官方标记</option>
+                <option value="uniq">合并同名</option></select
+              ><i data-icon="down"></i
+            ></label>
+          </div>
+          <div id="metrics">
+            <div><strong id="total"></strong><span>评测仓库</span></div>
+            <div><strong id="owners"></strong><span>发布者</span></div>
+          </div>
+        </div>
+        <div id="domains">
+          <div class="between">
+            <h2>领域分布</h2>
+            <div class="switch" id="distMode">
+              <button data-dist="n" class="active">数量</button><button data-dist="pct">占比</button>
+            </div>
+          </div>
+          <div id="ranks"></div>
+        </div>
+        <div class="source"><i data-icon="database"></i>Hugging Face<span id="stamp"></span></div>
+      </aside>
+    </main>
+    <dialog id="modal">
+      <div class="modalbar">
+        <h2></h2>
+        <button id="close" aria-label="关闭"><i data-icon="close"></i></button>
+      </div>
+      <div id="modalbody"></div>
+    </dialog>
+    <div id="toast" hidden role="status"></div>
+    <p id="loading" role="status">正在展开海图…</p>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
