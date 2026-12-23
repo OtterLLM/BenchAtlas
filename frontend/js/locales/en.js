@@ -3,7 +3,6 @@
 // {n} inserts a value, {n|repository|repositories} picks the singular or plural form.
 export default {
   // Shell
-  'BenchAtlas · 评测前沿图谱': 'BenchAtlas · A chart of AI evaluation',
   评测前沿图谱: 'A chart of AI evaluation',
   主要视图: 'Main views',
   前沿地图: 'Frontier map',

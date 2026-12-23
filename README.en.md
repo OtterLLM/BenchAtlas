@@ -2,7 +2,7 @@
 
 [中文](README.md)
 
-BenchAtlas draws public evaluation datasets as a sea chart. You can watch benchmarks accumulate, spread and meet, then go back to the repository and the question behind any point. It covers evaluation repositories on Hugging Face from 2022 to today. Years are repository creation years. The interface switches between Chinese and English.
+BenchAtlas draws public evaluation datasets as a sea chart. You can watch benchmarks accumulate, spread and meet, then go back to the repository and the question behind any point. It covers evaluation repositories on Hugging Face from 2022 to today. Years are repository creation years. The interface opens in English; switch with “中 / EN” at the top right and the choice is remembered, or add `?lang=zh` to the address for Chinese.
 
 ## Run it locally
 

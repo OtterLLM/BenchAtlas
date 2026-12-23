@@ -26,6 +26,16 @@ body {
   font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
 }
+/* The markup is written in Chinese. Wait for js/i18n.js to set the language before showing it. */
+html:not([data-lang]) body {
+  visibility: hidden;
+  animation: show-anyway 0s 5s forwards;
+}
+@keyframes show-anyway {
+  to {
+    visibility: visible;
+  }
+}
 button,
 input,
 select {

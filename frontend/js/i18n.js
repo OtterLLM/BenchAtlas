@@ -1,6 +1,7 @@
 // Chinese source text doubles as the message key. English lives in locales/en.js for the
 // interface and in api/v1/i18n/en.json for names and summaries that come from the database.
 const KEY = 'benchatlas-lang'
+// English unless the address or an earlier choice says otherwise.
 function preferred() {
   const asked = new URLSearchParams(location.search).get('lang')
   if (asked === 'zh' || asked === 'en') return asked
@@ -8,7 +9,7 @@ function preferred() {
     const saved = localStorage.getItem(KEY)
     if (saved === 'zh' || saved === 'en') return saved
   } catch {}
-  return /^zh/i.test(navigator.language || '') ? 'zh' : 'en'
+  return 'en'
 }
 const lang = preferred()
 const en = lang === 'en'
