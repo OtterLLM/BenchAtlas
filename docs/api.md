@@ -1,6 +1,6 @@
 # BenchAtlas 数据接口
 
-[返回运行说明](../README.md)
+[返回首页](../README.zh.md)
 
 从项目目录运行 `python start.py`。接口前缀为 `http://127.0.0.1:19980/api/v1/`，返回结构为第 2 版（`"api": 2`）。GET 返回 UTF-8 JSON，HEAD 仅返回响应头。非法分页或年度参数返回 400，找不到路径、分块或任务时返回 404。
 

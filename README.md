@@ -1,63 +1,189 @@
-# BenchAtlas · 评测前沿图谱
+<div align="center">
 
-[English](README.en.md)
+<img src="frontend/img/icon.svg" width="84" alt="">
 
-在同一张海图上观察公开评测如何积累、延伸和交汇，再回到具体仓库和题目核对。数据覆盖 2022 年至今的 Hugging Face 评测仓库，年份取自仓库创建日期。界面默认英文，可用右上角的“中 / EN”切换，选择会被记住；在网址后加 `?lang=zh` 可直接打开中文版。
+# BenchAtlas
 
-## 本地运行
+### What are we testing AI on, and where is that frontier moving?
 
-需要 Python 3.10 或更高版本。网站本身没有第三方依赖。在含有 `start.py` 的目录里运行：
+<a href="README.md"><img src="https://img.shields.io/badge/EN-9c3c20?style=for-the-badge" alt="EN"></a>
+<a href="README.zh.md"><img src="https://img.shields.io/badge/ZH-cdbb95?style=for-the-badge" alt="ZH"></a>
 
-```sh
-python start.py
+[**Open the live atlas**](https://otterllm.github.io/BenchAtlas/) &nbsp;·&nbsp;
+[Index your benchmark](#for-benchmark-authors-how-to-get-indexed) &nbsp;·&nbsp;
+[Contribute](#contribute) &nbsp;·&nbsp;
+[How it works](#how-it-works)
+
+[![Live atlas](https://img.shields.io/badge/live-otterllm.github.io%2FBenchAtlas-1d6354?style=flat-square)](https://otterllm.github.io/BenchAtlas/)
+[![Crawl: daily](https://img.shields.io/badge/crawl-daily-1d6354?style=flat-square)](#always-current)
+[![Terrain: weekly](https://img.shields.io/badge/terrain-weekly-1d6354?style=flat-square)](#always-current)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-9c3c20?style=flat-square)](#contribute)
+[![Pipeline status](https://img.shields.io/github/actions/workflow/status/OtterLLM/BenchAtlas/atlas.yml?branch=main&style=flat-square&label=pipeline)](https://github.com/OtterLLM/BenchAtlas/actions/workflows/atlas.yml)
+
+<a href="https://otterllm.github.io/BenchAtlas/"><img src="docs/media/land-grows.gif" width="720" alt="The map from 2022 to 2026: land grows as evaluation repositories accumulate, and new fields appear in red"></a>
+
+</div>
+
+## Why an atlas
+
+Every benchmark is a question someone thought worth measuring. A score tells you how one model answered it. Put the questions side by side and you can see where people are looking, what has just appeared, and what has gone quiet.
+
+That picture is getting hard to see. We count 9,790 evaluation repositories created on Hugging Face in 2025, and 28,005 in 2026 up to 22 December. No one can read them all, and a list sorted by downloads shows only the most popular.
+
+BenchAtlas reads their metadata and a sample of their questions, then draws them as a sea chart. Similar tasks lie close together. A mountain rises as more publishers take on the same task. Play the years to watch the land grow, or zoom in until you reach a single repository and the questions behind it.
+
+<table>
+<tr>
+<td width="50%"><a href="docs/media/zoom-to-repository.gif"><img src="docs/media/zoom-to-repository.gif" alt="Hovering a region of the map, then zooming through its tasks down to one repository"></a></td>
+<td width="50%"><a href="docs/media/side-view.gif"><img src="docs/media/side-view.gif" alt="The map tips over into a side view, with the terrain of earlier years below the water"></a></td>
+</tr>
+<tr>
+<td><b>From a field to a repository.</b> Hover a region, zoom into its tasks, and open any repository.</td>
+<td><b>Earlier years lie on the seabed.</b> Tip the map over to compare the terrain year by year.</td>
+</tr>
+</table>
+
+## Always current
+
+**We crawl Hugging Face every day and redraw the terrain every week.** Between two redraws every place keeps its position, so you can find it again.
+
+| | Every day | Every Sunday |
+| --- | :---: | :---: |
+| Find new and changed evaluation repositories | ✓ | ✓ |
+| Read sample questions and add repositories to the map | ✓ | ✓ |
+| Learn again what each task looks like, and look for new fields | | ✓ |
+| Redraw the terrain | | ✓ |
+
+## For benchmark authors: how to get indexed
+
+There is no form to fill in. If your benchmark is a public dataset on Hugging Face, the daily crawl can find it by itself. Three things make that reliable and help it land in the right place.
+
+**1. Add the `benchmark` tag.** This is the surest signal. Without it we rely on the repository name (`…Bench`) or a sentence in the card such as “a benchmark for…”, and may miss you. An [`eval.yaml`](https://huggingface.co/docs/hub/eval-results#registering-a-benchmark) file works too.
+
+**2. Say what you test in the first two sentences of the card.** We read the name, the tags and only the opening of the description.
+
+**3. Make the questions readable.** Keep the repository ungated and check that the Dataset Viewer shows your rows. Put questions in a column such as `question`, `prompt`, `instruction` or `problem`, and in a `test` split. We preview up to 100 rows from the start of the split, for up to three configurations, so shuffle rows that are sorted by topic.
+
+A dataset card that does all this:
+
+```markdown
+---
+tags:
+  - benchmark
+configs:
+  - config_name: default
+    data_files:
+      - split: test
+        path: test.jsonl
+---
+
+# SheetFixBench
+
+SheetFixBench is a benchmark for repairing broken spreadsheet formulas.
+Each question gives a sheet and a wrong formula, and asks for the correct one.
 ```
 
-浏览器打开 [前沿地图](http://127.0.0.1:19980/) 或 [火山侧视](http://127.0.0.1:19980/#volcano)。默认端口 19980，可用 `--port` 更改。启动后断网也可查图，题目原文、来源仓库和文献链接需要联网。按 Ctrl+C 停止服务。
+**Check the result.** After the next daily run, open the [atlas](https://otterllm.github.io/BenchAtlas/), press <kbd>/</kbd> and search for your repository name.
 
-如果是从 git 克隆而没有 `database/atlas.sqlite3`，先用 `python -m pipeline pull` 取回最近一版（需要登录过的 `gh`）。
+| What the atlas says | What it means | What to do |
+| --- | --- | --- |
+| Passed instance-level screening | Your questions match a task on the map | Nothing, you are set |
+| Did not pass | Placed by the card alone | Check the Viewer and the column names |
+| Unplaced | The card and the questions say too little | Rewrite the first two sentences |
+| No result | Not recognised as an evaluation | Add the `benchmark` tag |
 
-## 用三个动作读图
+Good to know:
 
-1. **比较年份**　播放时间轴，或切到“火山侧视”点击水下某一年的山脊。各年使用同一把高度标尺。
-2. **逐层放大**　地名从大洲变为分区和任务，放大到 4.2 倍进入仓库层。每个光点是一个仓库，下载和点赞越多越大，也越先标出名字；继续放大会亮起更多。
-3. **加上题目级筛查**　右侧面板最上方的“抽样”印章说明有多少候选仓库通过了题目级（instance-level）筛查、多少未通过、多少未归类。点亮工具栏的“+ 题目级筛查”，就只留下具体题目对得上任务的仓库，再比较地形。
+- Changes to the card are picked up by the next daily run.
+- Questions are read once. If we could not read them, we try again after 30 days. If you changed them after we read them, [open an issue](https://github.com/OtterLLM/BenchAtlas/issues/new).
+- For safety, security, medicine and similar topics we do not index questions. The card alone decides the place.
+- Is your benchmark in the wrong place, or is its field missing from the map? [Open an issue](https://github.com/OtterLLM/BenchAtlas/issues/new) with the repository link, or send a pull request.
 
-拖动平移，滚轮或双指缩放。左右拖动左上角的罗盘可以旋转地图，上下拖动可以在等高俯视和火山侧视之间翻转，点一下回正；也可以把底部的拖动方式从“平移”切到“旋转”。两种视角操作相同。按住右键或 Shift 拖动，会临时换成另一种。
+## Contribute
 
-## 数据范围
+**Pull requests are welcome.** Most of what shapes the map sits in plain text files, so a fix is often a single line.
 
-2026-12-22 的快照从 1,197,502 份可见数据集元数据中筛出 42,250 个评测候选仓库。其中 31,480 个（75%）参与地形计算：
+| You want to | Edit | Takes effect |
+| --- | --- | --- |
+| Add a field that is missing from the map | [`tools/collection/landmarks.txt`](tools/collection/landmarks.txt) | Next weekly run, for every repository |
+| Add or correct a rule for a specific task | [`tools/collection/tasks.txt`](tools/collection/tasks.txt) | Repositories read after the merge |
+| Improve the English name of a task | [`database/en.json`](database/en.json) | Next daily run |
+| Improve the site | [`frontend/`](frontend/) | On merge |
+| Improve the crawler or the classifier | [`pipeline/`](pipeline/) | Next daily run |
 
-| 题目级筛查 | 仓库数 | 含义 |
+A field is one line under the closest heading in `landmarks.txt`: Chinese name, English name, capability, method, and a pattern to look for in names, tags and descriptions. This is the entry for machine translation:
+
+```text
+机器翻译质量|Machine translation|语言理解|文本分析|machine.translation|\bwmt\d*|\bflores|translation (?:qual|bench|eval|pair)|parallel corp|机器翻译
+```
+
+If you do not write Chinese, leave those parts in English and say so in the pull request.
+
+Run `python -m unittest discover -s tests` before you open the pull request.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A["Hugging Face<br/>1,197,502 datasets"] --> B["Evaluation candidates<br/>42,250"]
+    B --> C["Sample rows<br/>read from 30,749"]
+    C --> D["Match to tasks and fields<br/>287 places"]
+    D --> E["Terrain<br/>31,480 repositories"]
+```
+
+Snapshot of 22 December 2026. The [live atlas](https://otterllm.github.io/BenchAtlas/) always shows the latest numbers.
+
+Every repository on the map carries the evidence that put it there:
+
+| Instance-level screening | Repositories | Evidence |
 | --- | ---: | --- |
-| 通过：规则命中 | 7,225 | 手写规则匹配到样本行 |
-| 通过：题意相近 | 5,290 | 样本行接近由规则种子学出的任务原型，或数据卡点名且题目可以佐证 |
-| 未通过 | 18,965 | 没有可读的题目，或题目对不上任何任务，按名称、标签和简介归类 |
+| Passed: rule match | 7,225 | A hand-written rule matched sampled rows |
+| Passed: close in meaning | 5,290 | Sampled rows are close to known questions of the same task |
+| Did not pass | 18,965 | Name, tags and description only |
 
-其余 10,770 个信息不足，未归类，只在仓库层显示，不抬高山体。流水线读到了 30,749 个仓库的样本行。地图呈现的是公开评测仓库的分布，不衡量模型能力、研究价值或人类全部兴趣。详见[制图方法](docs/methods.md)。
+The other 10,770 candidates say too little to be placed. They appear as single points and raise no land. Switch on “+ Instance-level screening” in the atlas to see the terrain without the third row.
 
-## 自动更新
+**What the map does not tell you.** It shows where public evaluation repositories on Hugging Face are. It does not measure how capable models are or how much a topic matters. Open water can mean that no one has asked, that answers are hard to score, or that the data is not public. Years are repository creation years. Placement is automatic: in a blind check, a language model judged 104 of 128 “close in meaning” matches correct, and no person has reviewed that check.
+
+Read more (in Chinese): [methods](docs/methods.md) · [pipeline and storage](docs/pipeline.md) · [API](docs/api.md) · [research notes](docs/RESEARCH.md)
+
+## Run it locally
+
+The site needs Python 3.10 or later and no other packages. The second command fetches the latest data and needs a logged-in [`gh`](https://cli.github.com/).
 
 ```sh
-pip install -r pipeline/requirements.txt
-python -m pipeline daily      # 爬取、抽样、归类，海岸线不动
-python -m pipeline weekly     # 另外重学原型、发现新地标、重排坐标
-python -m pipeline site       # 生成可部署到 GitHub Pages 的 dist/
+git clone https://github.com/OtterLLM/BenchAtlas.git && cd BenchAtlas
+python -m pipeline pull
+python start.py            # http://127.0.0.1:19980
 ```
 
-`.github/workflows/atlas.yml` 按每日和每周运行同样的命令。存储方案、首次发布步骤和取舍见[数据流水线与存储](docs/pipeline.md)。
+To run the crawler or host your own copy, see [pipeline and storage](docs/pipeline.md).
 
-## 模块分工
+<details>
+<summary>Repository layout</summary>
 
-| 路径 | 职责 |
+| Path | Contents |
 | --- | --- |
-| `frontend/` | HTML、CSS、原生 ES 模块。数据请求集中在 `js/api.js`，界面译文在 `js/locales/en.js`。 |
-| `backend/` | 只读 HTTP 服务与查询，只用标准库。见 [API 说明](docs/api.md)。 |
-| `pipeline/` | 爬取、抽样、挖掘、布局、质量闸门、状态存取、静态导出。 |
-| `database/` | `atlas.sqlite3` 为运行时唯一数据源，由流水线生成。`schema.sql` 定义结构，JSON 为人工标注、地名和译名。 |
-| `tools/collection/` | 任务规则、地标词表、人工核对记录，以及流水线调用的识别脚本。 |
-| `tests/` | 快照不变量、接口、译文覆盖、流水线逻辑。 |
+| `frontend/` | The site: HTML, CSS and native ES modules, no build step |
+| `backend/` | Read-only HTTP server and queries, standard library only |
+| `pipeline/` | Crawl, sample, classify, lay out, check, store and export |
+| `database/` | Schema, place names, translations and hand-written notes |
+| `tools/collection/` | Rules for tasks and fields, and review records |
+| `tests/` | Data invariants, HTTP interface, translations, pipeline logic |
 
-运行测试：`python -m unittest discover -s tests`。未安装流水线依赖时，相应测试会跳过。
+</details>
 
-元数据底表的 Apache-2.0 许可见 [DATA-LICENSE.txt](DATA-LICENSE.txt)。本站只保存题目的行号、归类结果和人工摘述，不分发原文。原文的使用条件以来源仓库为准。字体为 IM Fell English 与 EB Garamond 的拉丁字符子集，许可见 [OFL.txt](frontend/fonts/OFL.txt)。
+## Citation
+
+```bibtex
+@misc{benchatlas2026,
+  title        = {BenchAtlas: A Living Map of AI Evaluation},
+  author       = {{OtterLLM}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/OtterLLM/BenchAtlas}}
+}
+```
+
+## Credits and data terms
+
+Dataset metadata comes from [cfahlgren1/hub-stats](https://huggingface.co/datasets/cfahlgren1/hub-stats), under [Apache-2.0](DATA-LICENSE.txt). BenchAtlas publishes row numbers, classifications and short summaries, never the original question text, which stays under the terms of its own repository. The typefaces are IM Fell English and EB Garamond, under the [Open Font License](frontend/fonts/OFL.txt).
