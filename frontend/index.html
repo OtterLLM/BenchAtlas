@@ -6,10 +6,74 @@
     <meta name="theme-color" content="#f2e4c4" />
     <meta
       name="description"
-      content="An antique sea chart of public AI benchmarks: what is being measured, year by year. 公开评测的航海图。"
+      content="Interactive sea chart and searchable catalogue of 42,000+ public AI and LLM benchmarks on Hugging Face, mapped by task and year. 公开 AI 与大模型评测航海图与目录。"
     />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="google-site-verification" content="EtGOZrb_8Mkm3-pQwMerppBtdSdl5n3_OR8F68Cvdvs" />
-    <title>BenchAtlas</title>
+    <title>BenchAtlas — Interactive Map &amp; Catalogue of Public AI Benchmarks</title>
+    <link rel="canonical" href="https://otterllm.github.io/BenchAtlas/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BenchAtlas" />
+    <meta property="og:title" content="BenchAtlas — Interactive Map &amp; Catalogue of Public AI Benchmarks" />
+    <meta
+      property="og:description"
+      content="Explore 42,000+ public AI and LLM evaluation datasets from Hugging Face on an interactive sea chart, organised by capability, task, and year. 公开 AI 评测航海图。"
+    />
+    <meta property="og:url" content="https://otterllm.github.io/BenchAtlas/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="BenchAtlas — Interactive Map &amp; Catalogue of Public AI Benchmarks" />
+    <meta
+      name="twitter:description"
+      content="Explore 42,000+ public AI and LLM evaluation datasets from Hugging Face on an interactive sea chart, mapped by task and year."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "BenchAtlas",
+            "alternateName": ["公开评测的航海图", "BenchAtlas AI Benchmark Map"],
+            "url": "https://otterllm.github.io/BenchAtlas/",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "All",
+            "inLanguage": ["en", "zh-CN"],
+            "description": "An interactive antique sea chart and searchable catalogue of over 42,000 public AI and LLM benchmarks on Hugging Face, mapped by task, capability, and year.",
+            "author": {
+              "@type": "Organization",
+              "name": "OtterLLM",
+              "url": "https://github.com/OtterLLM/BenchAtlas"
+            }
+          },
+          {
+            "@type": "Dataset",
+            "name": "BenchAtlas Public AI & LLM Benchmark Catalogue",
+            "description": "Curated and continuously updated index of over 42,000 public artificial intelligence and large language model evaluation datasets from Hugging Face, classified into fine-grained tasks, capabilities, and scientific domains from 2022 onwards.",
+            "url": "https://otterllm.github.io/BenchAtlas/",
+            "license": "https://github.com/OtterLLM/BenchAtlas/blob/main/DATA-LICENSE.txt",
+            "creator": {
+              "@type": "Organization",
+              "name": "OtterLLM",
+              "url": "https://github.com/OtterLLM"
+            },
+            "inLanguage": ["en", "zh-CN"],
+            "temporalCoverage": "2022/..",
+            "keywords": [
+              "AI benchmarks",
+              "LLM evaluation",
+              "NLP benchmarks",
+              "multimodal benchmarks",
+              "AI for Science",
+              "Hugging Face datasets",
+              "大模型评测",
+              "AI评测基准"
+            ]
+          }
+        ]
+      }
+    </script>
     <link rel="icon" href="./img/icon.svg" type="image/svg+xml" />
     <link rel="preload" href="./fonts/garamond.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="./css/style.css" />
@@ -428,6 +492,14 @@
     </dialog>
     <div id="toast" hidden role="status"></div>
     <p id="loading" role="status">正在展开海图…</p>
+    <noscript>
+      <p>
+        BenchAtlas is an interactive map, trend analyzer, and searchable directory of over 42,000 public AI and LLM
+        evaluation benchmarks on Hugging Face (2022–present), covering reasoning, coding, mathematics, multimodal
+        understanding, agents, and AI for Science across 26 academic disciplines. Source code and documentation are
+        available at <a href="https://github.com/OtterLLM/BenchAtlas">github.com/OtterLLM/BenchAtlas</a>.
+      </p>
+    </noscript>
     <script type="module" src="./js/main.js"></script>
   </body>
 </html>
