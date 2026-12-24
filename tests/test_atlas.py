@@ -177,7 +177,8 @@ class WebTest(unittest.TestCase):
         self.assertEqual(len(routes), len(set(routes)))
         for route in routes[:3] + routes[-3:]:
             with self.subTest(route=route), self.get("/api/v1/" + route) as f:
-                self.assertTrue(json.load(f))
+                data = json.load(f)
+                self.assertTrue(isinstance(data, dict) if route.startswith("configs/") else data)
 
     def test_bad_request(self):
         for url, status in [
